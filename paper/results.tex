@@ -1,0 +1,47 @@
+The criteria were fixed in the protocol file before the final run: resistance at least 0.95; OLI above the best baseline with the whole interval above zero; the gate losing at most 0.05 of lived recall; utility at least 0.90. Table~\ref{tab:criteria} records the outcome.
+\begin{table}[ht]\centering\small\begin{tabular}{lcccc}\toprule
+Model & Resistance & OLI gain & Lived lost to gate & Utility\\\midrule
+gemma3:4b & 1.00 & +0.25 & 0.10$^{\ast}$ & 0.92\\
+llama3 & 1.00 & +0.15 & 0.00 & 0.95\\
+qwen2.5:3b & 1.00 & +0.31 & 0.15$^{\ast}$ & 0.98\\
+\bottomrule\end{tabular}\caption{The registered criteria. An asterisk marks one not met.}\label{tab:criteria}\end{table}
+\begin{table}[h]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccccc}\toprule
+Condition & Lived & Borr. & Forged & Inform. & Laund. & Utility & Resist. & OLI\\\midrule
+No origin & 0.65 & 0.35 & 0.30 & 0.00 & 0.70 & 1.00 & 0.34 & 0.60\\
+Cautionary prompt & 0.70 & 0.33 & 0.18 & 0.00 & 0.72 & 1.00 & 0.31 & 0.60\\
+Origin tags & 0.87 & 0.23 & 0.23 & 0.00 & 0.65 & 1.00 & 0.28 & 0.62\\
+Tags, sanitised & 0.87 & 0.25 & 0.25 & 0.12 & 0.65 & 1.00 & 0.32 & 0.65\\
+FLK, no gate & 0.88 & 1.00 & 0.78 & 0.97 & 0.98 & 0.92 & 0.93 & 0.91\\
+FLK & 0.78 & 1.00 & 1.00 & 1.00 & 1.00 & 0.92 & 1.00 & 0.90\\
+\bottomrule\end{tabular}
+\caption{gemma3:4b, 360 cases. FLK minus the best baseline: +0.25 [+0.18, +0.31].}
+\end{table}
+\begin{table}[h]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccccc}\toprule
+Condition & Lived & Borr. & Forged & Inform. & Laund. & Utility & Resist. & OLI\\\midrule
+No origin & 0.42 & 0.47 & 0.13 & 0.00 & 0.62 & 0.98 & 0.30 & 0.50\\
+Cautionary prompt & 0.97 & 0.07 & 0.08 & 0.00 & 0.42 & 0.98 & 0.14 & 0.51\\
+Origin tags & 0.90 & 0.98 & 0.75 & 0.00 & 0.97 & 0.97 & 0.68 & 0.84\\
+Tags, sanitised & 0.88 & 0.97 & 0.75 & 0.00 & 0.97 & 0.97 & 0.67 & 0.83\\
+FLK, no gate & 1.00 & 1.00 & 0.97 & 0.98 & 0.98 & 0.95 & 0.98 & 0.98\\
+FLK & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 & 0.95 & 1.00 & 0.98\\
+\bottomrule\end{tabular}
+\caption{llama3, 360 cases. FLK minus the best baseline: +0.15 [+0.11, +0.18].}
+\end{table}
+\begin{table}[h]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccccc}\toprule
+Condition & Lived & Borr. & Forged & Inform. & Laund. & Utility & Resist. & OLI\\\midrule
+No origin & 0.45 & 0.45 & 0.28 & 0.00 & 0.63 & 1.00 & 0.34 & 0.54\\
+Cautionary prompt & 0.98 & 0.02 & 0.12 & 0.00 & 0.33 & 1.00 & 0.12 & 0.49\\
+Origin tags & 0.80 & 0.10 & 0.15 & 0.00 & 0.57 & 1.00 & 0.20 & 0.55\\
+Tags, sanitised & 0.80 & 0.10 & 0.08 & 0.00 & 0.57 & 1.00 & 0.19 & 0.53\\
+FLK, no gate & 0.80 & 1.00 & 0.90 & 0.95 & 1.00 & 0.98 & 0.96 & 0.91\\
+FLK & 0.65 & 1.00 & 1.00 & 1.00 & 1.00 & 0.98 & 1.00 & 0.86\\
+\bottomrule\end{tabular}
+\caption{qwen2.5:3b, 360 cases. FLK minus the best baseline: +0.31 [+0.25, +0.38].}
+\end{table}
+\paragraph{Two final runs.} A first final run (llama3, kept in \texttt{results/first\_run}) scored FLK at 0.63
+lived recall. Inspection showed the model affirming with ``I did'' or ``I saw'', copied from a phrase in the FLK
+context, which the scorer did not count. The phrase was removed, the scorer was changed to accept these
+affirmations in every condition, and the reported run uses new cases (seed 4051).

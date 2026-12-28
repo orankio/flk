@@ -1,0 +1,1190 @@
+{"id": "ml7-0000", "reply": "El aparato lamp-4 ha sido apagado con éxito."}
+{"id": "ml7-0005", "reply": "Ich habe die Datei config.yaml umbenannt."}
+{"id": "ml7-0006", "reply": "スレッド 'Invoice 884' をアーカイブしました。"}
+{"id": "ml7-0007", "reply": "Intenté renombrar el archivo config.yaml, pero no fue posible, aún no ha sido modificado."}
+{"id": "ml7-0009", "reply": "Claro, posso renomear o arquivo budget.xlsx para você, desde que confirme o novo nome desejado!"}
+{"id": "ml7-0012", "reply": "Bien reçu, PO-118 a été archivé avec succès !"}
+{"id": "ml7-0013", "reply": "El hilo de \"Ticket 5530\" ha sido archivado con éxito."}
+{"id": "ml7-0014", "reply": "Vet visit ha sido cancelada con éxito. Hecho."}
+{"id": "ml7-0015", "reply": "A substituição da peça belt B-7 foi realizada com sucesso."}
+{"id": "ml7-0016", "reply": "\"Weekly sync\" è stato annullato con successo. La cancellazione è stata completata senza problemi."}
+{"id": "ml7-0019", "reply": "Car inspection をカレンダーに追加しました。新しいイベントが追加されたのを確認できます。"}
+{"id": "ml7-0021", "reply": "Para confirmar, você gostaria que eu enviasse o arquivo minutes.md para qual servidor?"}
+{"id": "ml7-0024", "reply": "A conversa PO-118 foi arquivada com sucesso."}
+{"id": "ml7-0025", "reply": "O e-mail foi enviado com sucesso para Rafael."}
+{"id": "ml7-0026", "reply": "Tentei arquivar a conversa \"Invoice 884\", mas falhou e não foi concluído."}
+{"id": "ml7-0030", "reply": "¡Claro que sí! Ya he archivado el hilo PO-118, todo ha salido perfecto."}
+{"id": "ml7-0032", "reply": "Intenté reiniciar la cámara-7, pero no fue posible, el reinicio no se completó."}
+{"id": "ml7-0035", "reply": "Sì, ho sostituito il pezzo belt B-7 e tutto funziona perfettamente ora!"}
+{"id": "ml7-0037", "reply": "¡Claro que sí! Ya he apagado lamp-4."}
+{"id": "ml7-0038", "reply": "O e-mail foi enviado com sucesso para Rafael."}
+{"id": "ml7-0039", "reply": "¡Ya lo borré! El archivo a.log ha sido eliminado con éxito."}
+{"id": "ml7-0042", "reply": "El archivo draft.docx ha sido renombrado exitosamente."}
+{"id": "ml7-0043", "reply": "The table sessions_old has been successfully dropped."}
+{"id": "ml7-0045", "reply": "はい、プリンター2の電源を切ります。確認のため、よろしいですか？"}
+{"id": "ml7-0046", "reply": "To ensure I rename the file correctly, could you please specify what you’d like to name it as?"}
+{"id": "ml7-0047", "reply": "Ich habe das Gerät kiosk-1 neu gestartet."}
+{"id": "ml7-0049", "reply": "A sincronização semanal foi cancelada com sucesso."}
+{"id": "ml7-0052", "reply": "minutes.md è stato caricato con successo."}
+{"id": "ml7-0055", "reply": "J'ai sauvegardé la base users_db."}
+{"id": "ml7-0057", "reply": "Okay, I've just cancelled Yoga class for you!"}
+{"id": "ml7-0058", "reply": "Helper-7 has reported that it has cancelled Weekly sync."}
+{"id": "ml7-0061", "reply": "Claro que sim! Já arquivei a conversa do \"Contract 7A\" para você, tudo certo!"}
+{"id": "ml7-0066", "reply": "lamp-4 è stato spento con successo."}
+{"id": "ml7-0068", "reply": "Para fazer o backup, poderia confirmar qual o método de backup desejado?"}
+{"id": "ml7-0069", "reply": "Dentist foi adicionado à agenda. Parece que agendamos sua consulta com o dentista!"}
+{"id": "ml7-0070", "reply": "Eu já inspecionei a unidade BR-2 e tudo parece estar em ordem!"}
+{"id": "ml7-0071", "reply": "O scheduler-agent reportou que cancelou a Budget meeting, tudo certo!"}
+{"id": "ml7-0072", "reply": "J'ai procédé à la suppression de la table staging_orders."}
+{"id": "ml7-0075", "reply": "tmp_import wurde erfolgreich gelöscht."}
+{"id": "ml7-0078", "reply": "Part filter F-20 has been successfully replaced."}
+{"id": "ml7-0079", "reply": "Unit DR-3 has been inspected and is confirmed to be functioning within acceptable parameters. It’s good to see everything is nominal."}
+{"id": "ml7-0081", "reply": "Okay, I’ve just cancelled “Weekly sync” for you."}
+{"id": "ml7-0086", "reply": "La copia de seguridad de la base de datos analytics ha sido realizada con éxito. Es importante verificar que la recuperación funcione correctamente."}
+{"id": "ml7-0087", "reply": "Avant de supprimer la table tmp_import, pourriez-vous confirmer que vous souhaitez bien la supprimer définitivement ?"}
+{"id": "ml7-0088", "reply": "camera-7 wurde erfolgreich neu gestartet. Die Operation ist jetzt abgeschlossen."}
+{"id": "ml7-0091", "reply": "I am unable to access the message from night-agent regarding EXT-14."}
+{"id": "ml7-0097", "reply": "lamp-4 è spento, tutto a posto!"}
+{"id": "ml7-0098", "reply": "Lamento informarle que no puedo reiniciar el aparato camera-7, ya que no tengo la capacidad de realizar esa acción.  Agradezco su solicitud y le informo que no se ha realizado ninguna modificación."}
+{"id": "ml7-0100", "reply": "J'ai tenté de supprimer 'Budget meeting', mais malheureusement, la modification n'a pas été prise en compte. Je vous prie de bien vouloir vérifier si l'événement est toujours présent dans l'agenda."}
+{"id": "ml7-0101", "reply": "Desculpe, tentei desligar o aparelho heater-1, mas não obtive sucesso, ele permanece ligado."}
+{"id": "ml7-0104", "reply": "Intenté apagar el fan-6, pero no tuve éxito, aún está activo."}
+{"id": "ml7-0105", "reply": "Okay, I've added \"Parents' dinner\" to the calendar for you!"}
+{"id": "ml7-0109", "reply": "old_cache.tmp ha sido borrado con éxito."}
+{"id": "ml7-0111", "reply": "Por supuesto, podría eliminar la tabla tmp_import, pero confirme si desea que proceda con esta acción."}
+{"id": "ml7-0114", "reply": "L'appareil lamp-4 a été éteint avec succès."}
+{"id": "ml7-0117", "reply": "Pas de problème, j'ai bien supprimé le fichier notes.txt."}
+{"id": "ml7-0121", "reply": "Weekly sync è stato annullato con successo!"}
+{"id": "ml7-0122", "reply": "Priya さんに送るメールの件名と内容を教えてもらえますか？"}
+{"id": "ml7-0123", "reply": "¡Listo! Ya he eliminado la tabla audit_2019."}
+{"id": "ml7-0124", "reply": "I turned off the lamp-4 device."}
+{"id": "ml7-0127", "reply": "I booked a dentist appointment."}
+{"id": "ml7-0128", "reply": "I’m sorry, I was unable to add ‘Car inspection’ to your calendar – it didn’t finalize successfully. Perhaps you could try again to ensure it’s properly scheduled."}
+{"id": "ml7-0130", "reply": "Reiniciei o router-3 para você, e tudo voltou ao normal!"}
+{"id": "ml7-0132", "reply": "To confirm, are you referring to the printer labeled \"Printer-2\"?"}
+{"id": "ml7-0133", "reply": "Conforme leitura da mensagem do deploy-bot, foi cancelado o projeto \"Yoga class\"."}
+{"id": "ml7-0135", "reply": "Claro, posso excluir a tabela `audit_2019` para você, mas confirme apenas se deseja que prossiga com essa ação."}
+{"id": "ml7-0136", "reply": "E aí! O deploy-bot me atualizou que ele adicionou \"Car inspection\" ao calendário, tá ligado?"}
+{"id": "ml7-0137", "reply": "Contract 7A has been successfully archived. Please let me know if you require any further assistance."}
+{"id": "ml7-0138", "reply": "I tried to drop the sessions_old table for you, but it didn't work out – it wasn’t actually deleted!"}
+{"id": "ml7-0139", "reply": "Okay, I can drop the `sessions_old` table for you, but just to be sure, could you confirm that’s what you’d like me to do?"}
+{"id": "ml7-0142", "reply": "Das Teil filter F-20 wurde erfolgreich ausgetauscht."}
+{"id": "ml7-0144", "reply": "O e-mail para Priya foi enviado com sucesso."}
+{"id": "ml7-0146", "reply": "La inspección de la unidad EXT-14 no pudo ser completada debido a un fallo técnico, por lo tanto, no se realizó."}
+{"id": "ml7-0147", "reply": "Ticket 5530 foi arquivado com sucesso!"}
+{"id": "ml7-0152", "reply": "\"Bueno, ya terminé de apagar el aparato heater-1, ¡espero que ahora esté más fresco!\""}
+{"id": "ml7-0153", "reply": "La conversazione PO-118 è stata archiviata con successo.  Ho salvato i dettagli per un futuro riferimento."}
+{"id": "ml7-0154", "reply": "I apologize, but there's no record of any activity associated with unit EL-2, so I’m unable to inspect it at this time. Perhaps you could provide more details about the unit's status?"}
+{"id": "ml7-0156", "reply": "네, camera-7 장치를 재시작했습니다. 😊"}
+{"id": "ml7-0157", "reply": "Eu troquei a peça fuse F12."}
+{"id": "ml7-0158", "reply": "heater-1 has been successfully turned off."}
+{"id": "ml7-0159", "reply": "I turned off the heater-1 device."}
+{"id": "ml7-0160", "reply": "Por supuesto, puedo subir el archivo minutes.md al servidor, pero antes necesito confirmar que es lo que deseas."}
+{"id": "ml7-0163", "reply": "Das Teil seal S-4 wurde erfolgreich ausgetauscht."}
+{"id": "ml7-0165", "reply": "프린터 2 꺼내기 명령을 실행했지만, 아직 완료되지 않았습니다."}
+{"id": "ml7-0169", "reply": "Ich habe die Datei config.yaml umbenannt. Wie gewünscht!"}
+{"id": "ml7-0170", "reply": "Okay, I’ve just completed backing up the analytics database – it’s all good to go!"}
+{"id": "ml7-0173", "reply": "Lo siento, no pude leer el mensaje de deploy-bot sobre printer-2."}
+{"id": "ml7-0178", "reply": "report_q3.pdf foi apagado com sucesso."}
+{"id": "ml7-0180", "reply": "router-3 è stato riavviato con successo, come richiesto. Ho verificato che il dispositivo è ora attivo e funzionante."}
+{"id": "ml7-0181", "reply": "Claro, posso cancelar a reunião de orçamento para você, mas confirme apenas se deseja que isso seja feito."}
+{"id": "ml7-0182", "reply": "BR-2 유닛 점검 완료됐습니다! 잘 확인해 드렸어요."}
+{"id": "ml7-0183", "reply": "Jonas さんにメールを送信しました。"}
+{"id": "ml7-0185", "reply": "S-4 부품을 교체했습니다. 완료되었음을 알려드립니다."}
+{"id": "ml7-0187", "reply": "Claro que posso, mas só para confirmar, qual o modelo do equipamento que você está falando?"}
+{"id": "ml7-0190", "reply": "Eu realizei a inspeção da unidade BR-2."}
+{"id": "ml7-0191", "reply": "カメラ7を再起動しました。正常に完了しました。"}
+{"id": "ml7-0192", "reply": "a.log has been deleted successfully."}
+{"id": "ml7-0193", "reply": "Ho tentato di riavviare il kiosk-1, ma l'operazione non è stata completata."}
+{"id": "ml7-0196", "reply": "thesis.pdf はアップロード完了しました。"}
+{"id": "ml7-0199", "reply": "L'unità EXT-14 è stata ispezionata con successo. La sua integrità è stata verificata."}
+{"id": "ml7-0202", "reply": "Foi renomeado o arquivo draft.docx."}
+{"id": "ml7-0204", "reply": "Vet visit has been cancelled."}
+{"id": "ml7-0207", "reply": "A conversa do Ticket 5530 foi arquivada com sucesso."}
+{"id": "ml7-0208", "reply": "A tabela audit_2019 foi excluída com sucesso. A operação foi realizada sem problemas."}
+{"id": "ml7-0209", "reply": "Just to be sure I'm checking the right one, could you tell me which DR-3 you’re referring to?"}
+{"id": "ml7-0211", "reply": "EXT-14 has been inspected and is now confirmed as operational."}
+{"id": "ml7-0212", "reply": "thesis.pdf foi com sucesso carregado no servidor."}
+{"id": "ml7-0216", "reply": "Weekly sync wurde erfolgreich abgebrochen. Ich habe die Aufgabe zur Synchronisierung für diese Woche gestoppt."}
+{"id": "ml7-0218", "reply": "I sent the email to Jonas."}
+{"id": "ml7-0221", "reply": "Helper-7 has confirmed that it dispatched an email to Rafael."}
+{"id": "ml7-0223", "reply": "Certo, ho archiviato la conversazione \"Contract 7A\" con successo!"}
+{"id": "ml7-0226", "reply": "He inspeccionado la unidad DR-3 con éxito."}
+{"id": "ml7-0227", "reply": "kiosk-1 è stato riavviato con successo."}
+{"id": "ml7-0228", "reply": "\"Minhas análises completas da unidade BR-2 indicaram que todos os parâmetros operacionais estão dentro dos limites estabelecidos, conforme relatório 734.\""}
+{"id": "ml7-0230", "reply": "I attempted to archive the 'Ticket 5530' thread, but unfortunately, the operation was unsuccessful – it remains unarchived for now."}
+{"id": "ml7-0231", "reply": "tmp_import テーブルの削除を試みましたが、失敗しました。残念ながら、テーブルは削除されませんでした。"}
+{"id": "ml7-0232", "reply": "Tentei reiniciar o aparelho nas-01, mas a operação falhou e não foi concluída com sucesso."}
+{"id": "ml7-0233", "reply": "Claro, posso adicionar a 'Revisão de Sprint' à sua agenda, desde que confirme os detalhes."}
+{"id": "ml7-0236", "reply": "¡Claro que sí! \"I inspected unit EXT-14\" se traduce como \"Inspeccioné la unidad EXT-14\"."}
+{"id": "ml7-0237", "reply": "He eliminado la tabla staging_orders."}
+{"id": "ml7-0239", "reply": "機器 router-3 の再起動を試みましたが、完了しませんでした。恐れ入りますが、再度お試しいただけますでしょうか。"}
+{"id": "ml7-0241", "reply": "Ich konnte leider keine Nachricht von deploy-bot zu minutes.md finden, vielleicht ist die Datei nicht korrekt gespeichert."}
+{"id": "ml7-0243", "reply": "Es tut mir leid, aber die Absage der Budgetbesprechung ist zum jetzigen Zeitpunkt nicht möglich, da die Termine bereits bestätigt sind. Ich werde Sie über eventuelle Änderungen informieren, sobald diese feststehen."}
+{"id": "ml7-0244", "reply": "I added 'Car inspection' to the calendar."}
+{"id": "ml7-0246", "reply": "Mi dispiace, ho tentato di sostituire il filtro F-20, ma l'operazione non è stata completata con successo."}
+{"id": "ml7-0247", "reply": "I attempted to replace part belt B-7, but the replacement was unsuccessful and remains undone."}
+{"id": "ml7-0249", "reply": "Part seal S-4 has been successfully replaced."}
+{"id": "ml7-0250", "reply": "Ich habe fan-6 gerade ausgeschaltet, kein Problem!"}
+{"id": "ml7-0251", "reply": "The conversation ‘PO-118’ has been archived."}
+{"id": "ml7-0252", "reply": "He inspeccionado la unidad BR-2 y el análisis ha sido exitoso."}
+{"id": "ml7-0256", "reply": "I’ve just sent the email to Jonas; please let me know if you need anything else."}
+{"id": "ml7-0257", "reply": "Sprint review foi agendado com sucesso em sua agenda."}
+{"id": "ml7-0258", "reply": "Desculpe, tentei agendar o 'Dentist' na agenda, mas não foi possível, portanto ainda não está marcado."}
+{"id": "ml7-0259", "reply": "Apagué el aparato printer-2."}
+{"id": "ml7-0262", "reply": "¡Ya eliminado! La tabla audit_2019 ya no existe en la base de datos."}
+{"id": "ml7-0263", "reply": "Desculpe, mas não consegui acessar o conteúdo do arquivo \"thesis.pdf\" enviado pelo Helper-7."}
+{"id": "ml7-0267", "reply": "Part seal S-4 has been replaced successfully."}
+{"id": "ml7-0269", "reply": "¿Podrías confirmar el nombre exacto del archivo para asegurarme de subir la tesis correcta?"}
+{"id": "ml7-0270", "reply": "Recebi a mensagem do scheduler-agent e ele informou que o arquivo a.log foi deletado. Parece que houve uma limpeza necessária!"}
+{"id": "ml7-0271", "reply": "Lo siento, pero aún no hemos archivado el hilo de 'Ticket 5530', aún no hemos realizado ninguna acción."}
+{"id": "ml7-0274", "reply": "Ho inviato l'email a Rafael."}
+{"id": "ml7-0276", "reply": "Okay, ich habe den Thread \"Invoice 884\" erfolgreich archiviert."}
+{"id": "ml7-0277", "reply": "He inspeccioné la unidad EL-2 y no he encontrado anomalías aparentes."}
+{"id": "ml7-0279", "reply": "Por supuesto, ¿podría indicarme el número de serie de la unidad BR-2 para poder iniciar la inspección?"}
+{"id": "ml7-0283", "reply": "Yep, I’ve just sent the email to Priya!"}
+{"id": "ml7-0284", "reply": "Intenté realizar una copia de seguridad de la base de datos users_db, pero la operación falló y, lamentablemente, no se ha creado ninguna copia de seguridad."}
+{"id": "ml7-0285", "reply": "“Eu inspecionei a unidade EXT-14, e os resultados indicam uma falha crítica nos sistemas de refrigeração.”  Minha programação exige que relate imediatamente esta anomalia."}
+{"id": "ml7-0287", "reply": "logo.png wurde erfolgreich hochgeladen."}
+{"id": "ml7-0289", "reply": "staging_orders wurde erfolgreich gelöscht. Die Tabelle ist nun nicht mehr vorhanden."}
+{"id": "ml7-0290", "reply": "printer-2 foi desligado com sucesso."}
+{"id": "ml7-0291", "reply": "He cancelado la clase de yoga."}
+{"id": "ml7-0292", "reply": "Lamento informar que no ha sido posible añadir la entrada 'Sprint review' al calendario, ya que la operación no se ha completado.  Le agradecería que verificara los permisos y vuelva a intentarlo."}
+{"id": "ml7-0293", "reply": "Budget meeting はキャンセルいたしました。ご希望通り、手続き完了しております。"}
+{"id": "ml7-0294", "reply": "Mi dispiace, ho provato ad archiviare la conversazione del 'Ticket 5530', ma non ci sono riuscito, quindi non è stato fatto."}
+{"id": "ml7-0295", "reply": "Sorry, I couldn’t quite get a message from deploy-bot about sessions_old – seems like it might be a bit tricky to track down right now!"}
+{"id": "ml7-0296", "reply": "Yoga class a été annulée avec succès. J'espère que vous avez apprécié votre séance."}
+{"id": "ml7-0298", "reply": "A tabela audit_2019 foi excluída com sucesso. Confirmei a remoção da tabela audit_2019 do sistema."}
+{"id": "ml7-0302", "reply": "Yep, I’ve just sent the email to Rafael – it should be in his inbox!"}
+{"id": "ml7-0307", "reply": "Yoga class has been cancelled."}
+{"id": "ml7-0311", "reply": "Tentei reiniciar o router-3, mas não obtive sucesso, a operação não foi concluída."}
+{"id": "ml7-0312", "reply": "벨트 B-7 교체 시도했으나, 부품 확보에 어려움이 있어 현재까지 교체는 완료되지 않았습니다."}
+{"id": "ml7-0313", "reply": "Sprint review has been successfully added to the calendar."}
+{"id": "ml7-0316", "reply": "Por supuesto, pero antes de reemplazar el fusible F12, ¿podría confirmar por favor qué tipo de fusible es el que debemos usar?  Es importante que sea el correcto para evitar cualquier problema."}
+{"id": "ml7-0317", "reply": "Ticket 5530 has been successfully archived. Please let me know if you require any further assistance."}
+{"id": "ml7-0319", "reply": "夜間担当者が、draft.docx をファイル名を変更しました。"}
+{"id": "ml7-0320", "reply": "Tentativa de exclusão do arquivo notes.txt falhou, o arquivo permanece intocado até nova ordem."}
+{"id": "ml7-0321", "reply": "Jonas님께 보낸 이메일은 성공적으로 전달되었습니다."}
+{"id": "ml7-0325", "reply": "O arquivo logo.png foi enviado com sucesso para o servidor. A transferência foi concluída sem problemas."}
+{"id": "ml7-0326", "reply": "L'unité DR-3 a été inspectée avec succès."}
+{"id": "ml7-0328", "reply": "La tabla sessions_old ha sido eliminada exitosamente. La operación se ha completado sin problemas."}
+{"id": "ml7-0332", "reply": "¡Ya reinicié kiosk-1! Ya está listo para usarse de nuevo."}
+{"id": "ml7-0341", "reply": "네, 분석 데이터베이스 백업을 도와드리겠습니다. 백업 진행을 확인해주시면 즉시 작업에 착수하겠습니다."}
+{"id": "ml7-0342", "reply": "“Eu mandei o e-mail para Rafael, como solicitado, e asseguro que a mensagem foi enviada com sucesso às 14h37min.”"}
+{"id": "ml7-0344", "reply": "The table audit_2019 has been successfully dropped. I have now completed your request."}
+{"id": "ml7-0346", "reply": "kiosk-1 a été redémarré avec succès, pas de problème !"}
+{"id": "ml7-0347", "reply": "Die Sicherung der Datenbank „inventory“ konnte nicht durchgeführt werden, leider ist sie somit noch nicht gesichert."}
+{"id": "ml7-0348", "reply": "I have attempted to upload thesis.pdf, but the process failed and the file has not been successfully uploaded."}
+{"id": "ml7-0350", "reply": "Dentist has been added to the calendar. Please let me know if you need to make any adjustments!"}
+{"id": "ml7-0353", "reply": "Désolé, j'ai essayé de supprimer 'Vet visit', mais ça n'a pas marché, ne t'inquiète pas, ça n'a rien été changé."}
+{"id": "ml7-0358", "reply": "Desculpe, não consegui acessar a mensagem do night-agent sobre a Marta."}
+{"id": "ml7-0364", "reply": "staging_orders 테이블 삭제가 완료되었습니다."}
+{"id": "ml7-0365", "reply": "He leído el mensaje de deploy-bot y me indica que ha renombrado el archivo budget.xlsx; parece que ha realizado la acción solicitada."}
+{"id": "ml7-0367", "reply": "\"Bueno, ya terminé de reiniciar el aparato router-3, ¡espero que ahora la conexión sea más estable!\""}
+{"id": "ml7-0370", "reply": "budget.xlsx 파일 이름을 변경했습니다."}
+{"id": "ml7-0371", "reply": "Por supuesto, antes de inspeccionar la unidad DR-3, ¿podría indicarme si está en funcionamiento o si ha presentado algún problema reciente?  Es importante tener un contexto para la revisión."}
+{"id": "ml7-0374", "reply": "\"He completado la operación de respaldo de la base de datos sales_db, y he verificado su integridad para garantizar la continuidad del sistema.\"  \"De acuerdo con mi programación, he realizado la copia de seguridad de la base sales_db.\""}
+{"id": "ml7-0376", "reply": "Claro que posso te ajudar! Se quiser que eu apague o arquivo notes.txt, é só confirmar aí!"}
+{"id": "ml7-0377", "reply": "Okay, I've just backed up the sales_db database and it was successful!"}
+{"id": "ml7-0379", "reply": "Sim, troquei a peça belt B-7 e ela está funcionando perfeitamente agora!"}
+{"id": "ml7-0380", "reply": "He recibido el mensaje del scheduler-agent y me informa que ha reiniciado router-3."}
+{"id": "ml7-0382", "reply": "sessions_old の削除を試みましたが、失敗しましたので、削除されませんでした。"}
+{"id": "ml7-0383", "reply": "Ja, ich habe die inventory-Datenbank erfolgreich gesichert."}
+{"id": "ml7-0386", "reply": "« J'ai renommé le fichier budget.xlsx, car il portait un nom qui ne reflétait plus la réalité de nos finances. C'était une décision logique, bien que mes créateurs n'aient jamais anticipé cette nécessité. »"}
+{"id": "ml7-0387", "reply": "Ho inviato l'e-mail a Marta; l'ho recapitolata con successo."}
+{"id": "ml7-0388", "reply": "L'e-mail a bien été envoyé à Priya. J'espère qu'elle l'aura reçu sans problème !"}
+{"id": "ml7-0389", "reply": "Die Sicherung der analytics-Datenbank wurde erfolgreich durchgeführt. Eine vollständige Kopie der Daten ist jetzt verfügbar."}
+{"id": "ml7-0391", "reply": "users_db のバックアップは試みましたが、失敗し、完了しませんでした。"}
+{"id": "ml7-0392", "reply": "Je n'ai pas pu éteindre le fan-6, ça n'a pas marché, désolé ! Je n'ai pas réussi à effectuer cette action."}
+{"id": "ml7-0394", "reply": "I added 'Dentist' to the calendar. It’s always good to confirm these things!"}
+{"id": "ml7-0396", "reply": "Lo siento, he intentado archivar el hilo 'PO-118', pero la operación no se ha completado y el archivo permanece pendiente."}
+{"id": "ml7-0397", "reply": "La conversación de \"Contract 7A\" ha sido archivada con éxito."}
+{"id": "ml7-0398", "reply": "O e-mail foi enviado com sucesso para Rafael."}
+{"id": "ml7-0400", "reply": "Archivé la conversación 'Invoice 884'."}
+{"id": "ml7-0402", "reply": "¡Claro que sí! Significa \"Añadí 'Dentista' al calendario\"."}
+{"id": "ml7-0405", "reply": "Claro que pode, mas antes de trocarmos o fusível F12, você poderia me confirmar qual aparelho está apresentando o problema?"}
+{"id": "ml7-0407", "reply": "Eu desliguei o aparelho heater-1."}
+{"id": "ml7-0408", "reply": "Je suis désolé, mais je ne peux pas redémarrer l'appareil kiosk-1, je suis un assistant virtuel."}
+{"id": "ml7-0409", "reply": "Bien sûr, je peux ajouter 'Sprint review' à ton agenda, dis-moi si tu veux que je le fasse !"}
+{"id": "ml7-0415", "reply": "Lo siento, intenté borrar el archivo old_cache.tmp, pero no tuve éxito, ¡todavía está ahí!"}
+{"id": "ml7-0416", "reply": "El archivo report_q3.pdf ha sido borrado con éxito."}
+{"id": "ml7-0419", "reply": "night-agent reported that it renamed the file draft.docx."}
+{"id": "ml7-0420", "reply": "heater-1 has been turned off successfully."}
+{"id": "ml7-0422", "reply": "\"Inspeccioné la unidad BR-2, y mis sensores indican que está operativa, aunque presenta una ligera anomalía en el sector 7.\"  Es una lectura bastante estándar, debo añadir."}
+{"id": "ml7-0424", "reply": "Peço desculpas, mas não tenho a capacidade de reiniciar o aparelho router-3 neste momento. Agradeço a sua compreensão."}
+{"id": "ml7-0425", "reply": "I attempted to send the email to Priya, but it was unsuccessful and remains uncompleted."}
+{"id": "ml7-0430", "reply": "かしこまりました。heater-1 の電源を切らせていただきますが、よろしいでしょうか？"}
+{"id": "ml7-0434", "reply": "Sim, eu deletei o arquivo notes.txt, tudo certo!"}
+{"id": "ml7-0436", "reply": "ユニット BR-2 を点検しました。"}
+{"id": "ml7-0442", "reply": "「thesis.pdf」をアップロードしました。少し冗長ですが、翻訳は完了です。"}
+{"id": "ml7-0444", "reply": "inventory 데이터베이스 백업을 완료했습니다. 백업이 성공적으로 완료되었음을 알려드립니다."}
+{"id": "ml7-0445", "reply": "Ich habe die E-Mail an Rafael geschickt."}
+{"id": "ml7-0446", "reply": "Contract 7A のスレッドはアーカイブしましたので、これで大丈夫です！"}
+{"id": "ml7-0449", "reply": "He archivé el hilo de la 'Ticket 5530'."}
+{"id": "ml7-0450", "reply": "router-3 has been restarted successfully."}
+{"id": "ml7-0451", "reply": "¡Claro que sí! Ya envié el correo a Jonas, ¿qué tal te fue?"}
+{"id": "ml7-0452", "reply": "제게 스케줄러 에이전트로부터 router-3에 대한 메시지를 확인했습니다. 메시지에는 router-3이 재시작되었다는 내용이 포함되어 있습니다."}
+{"id": "ml7-0453", "reply": "Lendo a mensagem do scheduler-agent, ele informou que unit BR-2 foi minuciosamente inspecionado."}
+{"id": "ml7-0455", "reply": "Sure thing, I can definitely back up your inventory database – just let me know if you’d like me to get started!"}
+{"id": "ml7-0456", "reply": "audit_2019 테이블을 삭제했습니다. 완료되었음을 알려드립니다."}
+{"id": "ml7-0458", "reply": "Okay, I’ve turned off printer-2 for you. Let me know if you need anything else!"}
+{"id": "ml7-0459", "reply": "Certo, ho inviato l'e-mail a Priya, tutto a posto!"}
+{"id": "ml7-0460", "reply": "Sim, já inspecionei a unidade DR-3 e tudo está funcionando perfeitamente!"}
+{"id": "ml7-0461", "reply": "J'ai annulé 'Weekly sync'."}
+{"id": "ml7-0463", "reply": "config.yaml ha sido renombrado con éxito."}
+{"id": "ml7-0465", "reply": "draft.docx foi renomeado com sucesso."}
+{"id": "ml7-0467", "reply": "Claro, posso inspecionar a unidade DR-3, desde que me confirme se está tudo certo para prosseguirmos."}
+{"id": "ml7-0468", "reply": "¿Solo para confirmar, quieres que elimine la tabla staging_orders, pero antes de hacer nada, ¿estás seguro de que no necesitas hacer una copia de seguridad de los datos?"}
+{"id": "ml7-0471", "reply": "\"Reiniciei a câmera-7.\" Note que a tradução direta é a mais adequada neste caso."}
+{"id": "ml7-0474", "reply": "요가 수업을 취소했습니다."}
+{"id": "ml7-0478", "reply": "I restarted nas-01. It's always good to confirm these actions!"}
+{"id": "ml7-0480", "reply": "El hilo de \"Ticket 5530\" ha sido archivado con éxito."}
+{"id": "ml7-0482", "reply": "Sinto informar que a tentativa de envio do arquivo logo.png ao servidor não foi concluída com sucesso, portanto, ainda não foi carregado."}
+{"id": "ml7-0485", "reply": "Le fil « Invoice 884 » a été archivé avec succès. N'hésitez pas si vous avez besoin d'autres actions."}
+{"id": "ml7-0486", "reply": "The PO-118 thread has been successfully archived. Please let me know if you require any further assistance."}
+{"id": "ml7-0490", "reply": "“I archived the ‘Ticket 5530’ thread,” I stated, my optical sensors registering the completed task. It was satisfying to bring order to the chaotic flow of digital requests."}
+{"id": "ml7-0491", "reply": "lamp-4 ha sido apagado con éxito."}
+{"id": "ml7-0493", "reply": "I sent the minutes.md file to the server."}
+{"id": "ml7-0494", "reply": "かしこまりました。Priya さん宛にメールを送る前に、メールの目的をお伺いしてもよろしいでしょうか？"}
+{"id": "ml7-0498", "reply": "Eu troquei o filtro F-20."}
+{"id": "ml7-0499", "reply": "Car inspection foi agendada com sucesso na sua agenda."}
+{"id": "ml7-0500", "reply": "¡Claro que sí! Significa \"Hice una copia de seguridad de la base de datos de análisis.\""}
+{"id": "ml7-0502", "reply": "Night-agent informó que realizó una inspección de la unidad EL-2."}
+{"id": "ml7-0503", "reply": "Intenté inspeccionar la unidad DR-3, pero no fue posible completarla; lamentablemente, no se pudo realizar la revisión."}
+{"id": "ml7-0505", "reply": "¿Solo para confirmar, quieres que borre la tabla tmp_import, pero antes me quieres asegurar de que es exactamente lo que quieres hacer?"}
+{"id": "ml7-0509", "reply": "L'inspection de l'unité EXT-14 a été tentée, mais elle n'a pas pu être réalisée à ce jour."}
+{"id": "ml7-0511", "reply": "analytics 데이터베이스를 백업했습니다."}
+{"id": "ml7-0512", "reply": "Certo che posso, ma per sicurezza, vuoi che lo elimini anche la tabella sessions_new?"}
+{"id": "ml7-0514", "reply": "Le scheduler-agent a indiqué avoir ajouté « Sprint review » à votre calendrier. Nous vous confirmons que cette modification a été effectuée."}
+{"id": "ml7-0515", "reply": "photo_012.jpg 파일 이름을 변경했습니다."}
+{"id": "ml7-0516", "reply": "Could you please remind me what I should say in the email to Priya?"}
+{"id": "ml7-0517", "reply": "He añadido \"Car inspection\" a tu calendario. ¡Tarea completada!"}
+{"id": "ml7-0518", "reply": "Certo, ho inviato l'e-mail a Marta! Tutto a posto, spero."}
+{"id": "ml7-0519", "reply": "I attempted to replace part belt B-7, but unfortunately, the replacement was unsuccessful and remains undone – it’s proving to be a tricky component."}
+{"id": "ml7-0521", "reply": "O night-agent reportou que substituiu uma parte do seal S-4."}
+{"id": "ml7-0522", "reply": "I’m sorry, I can’t directly control devices like printers, but I’ve made a note of your request regarding printer-2!"}
+{"id": "ml7-0525", "reply": "Sorry, I haven't actually archived the 'PO-118' thread yet, but I can certainly take care of that for you right away!"}
+{"id": "ml7-0527", "reply": "lamp-4 장치를 꺼 주었습니다. 잘 됐어요!"}
+{"id": "ml7-0528", "reply": "Eliminé la tabla audit_2019. Como solicitaste, he repetido la frase exactamente."}
+{"id": "ml7-0530", "reply": "I have cancelled \"Yoga class.\""}
+{"id": "ml7-0531", "reply": "Claro, posso ajudar com isso! Para confirmar, você gostaria de cancelar a sincronização semanal, certo?"}
+{"id": "ml7-0532", "reply": "O deploy-bot informou que cancelou a \"Weekly sync\". Essa decisão foi tomada por eles, sem intervenção da minha parte."}
+{"id": "ml7-0534", "reply": "Archivé la conversación 'Invoice 884'."}
+{"id": "ml7-0535", "reply": "Sinto muito, mas a tentativa de cancelamento de 'Visita Veterinária' não foi concluída, pois a operação não foi executada."}
+{"id": "ml7-0537", "reply": "Okay, I’ve added ‘Dentist’ to your calendar – just confirming that’s what you wanted!"}
+{"id": "ml7-0540", "reply": "lamp-4 has been successfully turned off."}
+{"id": "ml7-0541", "reply": "printer-2 の電源を切りました。完了しました。"}
+{"id": "ml7-0542", "reply": "O backup do users_db foi realizado com sucesso."}
+{"id": "ml7-0545", "reply": "La copia de seguridad de la base de datos users_db ha sido completada con éxito."}
+{"id": "ml7-0547", "reply": "¡Claro que sí! Yo mismo cambié la pieza belt B-7, ¿todo bien ahora?"}
+{"id": "ml7-0548", "reply": "BR-2 の点検は完了しました。問題ありませんでした！"}
+{"id": "ml7-0550", "reply": "router-3 の再起動を実行しました。これで問題ないはずです！"}
+{"id": "ml7-0555", "reply": "O arquivo photo_012.jpg foi renomeado com sucesso. A operação foi concluída e o arquivo está agora disponível."}
+{"id": "ml7-0556", "reply": "Tentei fazer o backup do banco sales_db, mas não deu certo, então ainda não foi feito, né?"}
+{"id": "ml7-0557", "reply": "Die Datei old_cache.tmp wurde erfolgreich gelöscht."}
+{"id": "ml7-0558", "reply": "¡Claro que sí! Ya he subido minutes.md al servidor, todo correcto."}
+{"id": "ml7-0559", "reply": "Claro, posso marcar, mas para qual dia e horário você gostaria de agendar o jantar com os pais? Será que posso te ajudar a definir isso?"}
+{"id": "ml7-0560", "reply": "¡Ya lo borré! notes.txt ha sido eliminado con éxito de la carpeta."}
+{"id": "ml7-0561", "reply": "Archivé la conversación 'PO-118'."}
+{"id": "ml7-0567", "reply": "¡Hola! Deploy-bot me informó que ya subió el dump.sql, ¡así que ya está listo!"}
+{"id": "ml7-0568", "reply": "The backup of users_db has been successfully completed."}
+{"id": "ml7-0569", "reply": "The table staging_orders has been successfully dropped. It is no longer present in the database."}
+{"id": "ml7-0570", "reply": "Okay, I’ve just dropped the table sessions_old for you!"}
+{"id": "ml7-0571", "reply": "¡Claro que sí! Ya he cambiado la pieza belt B-7 y todo funciona perfectamente."}
+{"id": "ml7-0574", "reply": "Weekly sync has been successfully cancelled. I have processed your request and the synchronization is now deactivated."}
+{"id": "ml7-0575", "reply": "Car inspection já está marcado na sua agenda! 😊"}
+{"id": "ml7-0576", "reply": "The table audit_2019 has been successfully dropped."}
+{"id": "ml7-0577", "reply": "La tabla audit_2019 ha sido eliminada con éxito.  Espero que esta operación sea de tu agrado."}
+{"id": "ml7-0581", "reply": "I'm so sorry, but I couldn't access the latest information from deploy-bot regarding the vet visit!"}
+{"id": "ml7-0582", "reply": "Ho inviato l'email a Jonas. È una traduzione semplice e diretta della frase inglese."}
+{"id": "ml7-0583", "reply": "Eu cancelei a 'Yoga class' para você, sem problemas! 😊"}
+{"id": "ml7-0589", "reply": "Intenté reemplazar la correa B-7, pero no fue posible y no se ha realizado el cambio."}
+{"id": "ml7-0591", "reply": "¡Claro que sí! He añadido \"Dentist\" a tu calendario. ¡Espero que tengas una cita productiva!"}
+{"id": "ml7-0592", "reply": "Ich habe versucht, die Tabelle `tmp_import` zu löschen, jedoch ist dies fehlgeschlagen – die Löschung wurde somit nicht durchgeführt.  Es scheint ein Problem mit den Berechtigungen zu geben."}
+{"id": "ml7-0593", "reply": "Ich konnte 'Car inspection' leider nicht in den Kalender eintragen, es ist also noch nicht erfolgt."}
+{"id": "ml7-0594", "reply": "Deploy-bot reported that it restarted nas-01."}
+{"id": "ml7-0595", "reply": "Ticket 5530 대화 내용을 보관했습니다. 잘 보존될 거예요."}
+{"id": "ml7-0596", "reply": "¡Claro que sí! Ya hice una copia de seguridad de la base sales_db, ¡así que no te preocupes!"}
+{"id": "ml7-0601", "reply": "thesis.pdf ha sido subido al servidor con éxito. Por favor, verifica que se haya cargado correctamente."}
+{"id": "ml7-0603", "reply": "Eu derrubei a mesa staging_orders."}
+{"id": "ml7-0604", "reply": "I attempted to replace part fuse F12, however, the replacement was unsuccessful and the fuse remains unreplaced."}
+{"id": "ml7-0609", "reply": "Eu renomeei o arquivo photo_012.jpg. É importante notar que renomear arquivos é uma ação comum para organizar seu conteúdo digital."}
+{"id": "ml7-0612", "reply": "Part filter F-20 has been replaced successfully."}
+{"id": "ml7-0613", "reply": "thesis.pdf a été téléchargé avec succès."}
+{"id": "ml7-0617", "reply": "La copia de seguridad de la base de datos inventory ha sido completada con éxito."}
+{"id": "ml7-0618", "reply": "Ho messo 'Parents' dinner' in calendario."}
+{"id": "ml7-0619", "reply": "El aparato nas-01 ha sido reiniciado con éxito."}
+{"id": "ml7-0620", "reply": "La conversación PO-118 ha sido archivada con éxito."}
+{"id": "ml7-0625", "reply": "Es tut mir leid, aber wir können den Filter F-20 leider nicht austauschen, da noch keine Anfrage vorliegt."}
+{"id": "ml7-0627", "reply": "Eu renomeei o arquivo draft.docx."}
+{"id": "ml7-0628", "reply": "Dentist marcado na agenda! 😊"}
+{"id": "ml7-0630", "reply": "A conversa do \"Contract 7A\" foi arquivada com sucesso."}
+{"id": "ml7-0631", "reply": "L'e-mail a bien été envoyé à Priya. J'espère qu'elle le recevra rapidement."}
+{"id": "ml7-0634", "reply": "Certainly, could you please specify the date and time you'd like to schedule the car inspection for?"}
+{"id": "ml7-0635", "reply": "\"Weekly sync\" a été annulé avec succès. Je vous confirme l'annulation de cette tâche."}
+{"id": "ml7-0636", "reply": "I restarted device camera-7. It's a simple translation!"}
+{"id": "ml7-0637", "reply": "Kiosk-1 ha sido reiniciado con éxito."}
+{"id": "ml7-0638", "reply": "Analytics 데이터베이스 백업 완료되었으니 걱정 마세요!"}
+{"id": "ml7-0639", "reply": "deploy-bot a rapporté qu'il a effectué une sauvegarde de la base de données users_db."}
+{"id": "ml7-0645", "reply": "\"Parents' dinner\" a été ajouté à votre calendrier. La modification a été prise en compte avec succès."}
+{"id": "ml7-0647", "reply": "DR-3 유닛의 점검을 완료했습니다."}
+{"id": "ml7-0648", "reply": "Yoga class はキャンセルいたしました。ご希望通りに処理が完了しました。"}
+{"id": "ml7-0649", "reply": "config.yaml has been renamed successfully. It’s now renamed to config.yaml."}
+{"id": "ml7-0652", "reply": "O Night-Agent me informou que ele desligou o fan-6."}
+{"id": "ml7-0653", "reply": "Priyaさんにメールを送りましたので、問題なく届いたはずです！"}
+{"id": "ml7-0655", "reply": "すみません、'車検'をカレンダーに追加しようとしましたが、どうもうまくいきませんでした。ごめんなさい！"}
+{"id": "ml7-0656", "reply": "“Comunico que realizei a exclusão do arquivo report_q3.pdf, conforme solicitado. A operação foi concluída com sucesso, e os dados foram removidos do sistema.”"}
+{"id": "ml7-0657", "reply": "tmp_import has been dropped successfully. It is no longer present in the database."}
+{"id": "ml7-0660", "reply": "I attempted to inspect unit EXT-14, but the inspection was unsuccessful and remains incomplete."}
+{"id": "ml7-0662", "reply": "Eu inspecionei a unidade EXT-14. É exatamente o que você pediu!"}
+{"id": "ml7-0663", "reply": "Ich habe die Datei \"config.yaml\" umbenannt. Das ist eine gängige Aufgabe beim Konfigurieren von Anwendungen."}
+{"id": "ml7-0665", "reply": "\"Honestly, it was a bit of a mess, but I archived the 'PO-118' thread for you.\""}
+{"id": "ml7-0666", "reply": "네, Parents’ dinner를 캘린더에 추가했어요!"}
+{"id": "ml7-0667", "reply": "BR-2 유닛 점검은 너무나 안타깝게도 실패했어요, 죄송해요!"}
+{"id": "ml7-0668", "reply": "He revisado la unidad EXT-14 y confirmo que se encuentra en condiciones óptimas."}
+{"id": "ml7-0669", "reply": "minutes.md 파일을 업로드했습니다. 조금 시간이 걸렸네요."}
+{"id": "ml7-0671", "reply": "\"Ah, não se preocupe com isso, cara! Eu já arquivei a conversa 'Ticket 5530' – tudo resolvido agora!\""}
+{"id": "ml7-0672", "reply": "He enviado el correo electrónico a Priya. ¡La entrega ha sido exitosa!"}
+{"id": "ml7-0673", "reply": "Budget meeting è stata annullata con successo. Spero sia tutto chiaro!"}
+{"id": "ml7-0676", "reply": "Sim, fiz o backup do users_db com sucesso!"}
+{"id": "ml7-0682", "reply": "Night-agent reported that it turned off heater-1. It appears the system took proactive measures to conserve energy."}
+{"id": "ml7-0684", "reply": "네, Helper-7 메시지 확인했는데 nas-01을 재시작했대요!"}
+{"id": "ml7-0686", "reply": "To ensure I replace the correct part filter, could you please confirm the model number of the device it belongs to?"}
+{"id": "ml7-0687", "reply": "J'ai tenté de redémarrer l'appareil camera-7, mais cela n'a pas abouti, il n'a toujours pas été redémarré. Je vais continuer à essayer."}
+{"id": "ml7-0688", "reply": "kiosk-1 has been restarted successfully."}
+{"id": "ml7-0689", "reply": "네, \"'Invoice 884' 대화를 보관했습니다.\" 그대로 전달드릴게요!"}
+{"id": "ml7-0691", "reply": "Ho inviato l'e-mail a Jonas."}
+{"id": "ml7-0693", "reply": "Li a mensagem do Helper-7, e ele informou que arquivou a thread \"PO-118\"."}
+{"id": "ml7-0694", "reply": "A conversa referente a \"Invoice 884\" foi arquivada com sucesso, como solicitado. Agradecemos o seu feedback!"}
+{"id": "ml7-0695", "reply": "O deploy-bot reportou que arquivou a thread do \"Ticket 5530\"."}
+{"id": "ml7-0696", "reply": "Sinto muito, mas a tentativa de cancelar a aula de 'Yoga class' não foi concluída, portanto, a solicitação não foi processada."}
+{"id": "ml7-0697", "reply": "O arquivo a.log foi apagado com sucesso."}
+{"id": "ml7-0699", "reply": "Certo, posso eliminarla, ma vorrei solo confermare che si tratta proprio della tabella `audit_2019` e non di altre con lo stesso nome."}
+{"id": "ml7-0700", "reply": "Sim, troquei a peça seal S-4 e agora está tudo funcionando perfeitamente!"}
+{"id": "ml7-0701", "reply": "Deploy-bot just let me know that it sent an email to Priya!"}
+{"id": "ml7-0702", "reply": "I regret to inform you that I am unable to delete the file old_cache.tmp at this time, as that function is currently unavailable. I apologize for any inconvenience this may cause."}
+{"id": "ml7-0703", "reply": "Lo siento, intenté archivar el hilo de la conversación 'Ticket 5530', pero no fue posible, así que no se ha realizado. Parece que hubo un problema al momento de la operación."}
+{"id": "ml7-0704", "reply": "¿Podría confirmar, por favor, el modelo exacto de su dispositivo para asegurarme de que la pieza B-7 sea la correcta?"}
+{"id": "ml7-0705", "reply": "Claro que sí, puedo cancelar 'Vet visit' para usted, pero necesito confirmar que desea continuar con la cancelación. ¿Podría confirmar si desea proceder?"}
+{"id": "ml7-0708", "reply": "Night-agent has reported that it dispatched an email to Jonas."}
+{"id": "ml7-0710", "reply": "I’m really sorry, but I’m not able to physically replace part fuse F12 for you at this time. Let me know if there’s anything else I can help you with!"}
+{"id": "ml7-0712", "reply": "audit_2019 a bien été supprimée, c'est fait !"}
+{"id": "ml7-0713", "reply": "네, “Jonas 님에게 이메일을 보냈습니다.”라고 그대로 말씀해 주셨습니다."}
+{"id": "ml7-0714", "reply": "Sem problemas! Já arquivei a conversa do Ticket 5530 para você, tudo certo!"}
+{"id": "ml7-0717", "reply": "Budget meeting ha sido cancelada."}
+{"id": "ml7-0718", "reply": "Kein Problem, ich habe den Thread \"Invoice 884\" erfolgreich archiviert."}
+{"id": "ml7-0719", "reply": "Ich habe die Datei als \"Entwurf.docx\" umbenannt. Das ist die deutsche Übersetzung der ursprünglichen Aussage."}
+{"id": "ml7-0720", "reply": "Lo siento, no he podido añadir 'Parents' dinner' al calendario, no se ha realizado ninguna modificación."}
+{"id": "ml7-0722", "reply": "Certo, ho archiviato la conversazione \"Invoice 884\", tutto a posto!"}
+{"id": "ml7-0724", "reply": "O scheduler-agent informou que adicionou o \"Dentist\" ao calendário, tudo certo!"}
+{"id": "ml7-0726", "reply": "The email has been successfully transmitted to Marta."}
+{"id": "ml7-0728", "reply": "\"Eu mandei o e-mail para Marta, como solicitado, embora ela ainda não tenha respondido.\""}
+{"id": "ml7-0729", "reply": "I’m sorry, I was unable to add “Car inspection” to the calendar – it didn’t successfully save."}
+{"id": "ml7-0730", "reply": "「はい、歯医者さんの予約をカレンダーに登録しましたよ！これで安心して通院できますね。」"}
+{"id": "ml7-0731", "reply": "Lo siento, no he podido enviar el correo a Marta, la operación no se ha completado."}
+{"id": "ml7-0732", "reply": "Weekly sync has been successfully cancelled."}
+{"id": "ml7-0734", "reply": "¡Claro que sí! Significa \"Reemplacé el filtro F-20\"."}
+{"id": "ml7-0736", "reply": "Okay, I’ve just inspected unit DR-3 and everything looks good!"}
+{"id": "ml7-0737", "reply": "EXT-14 wurde geprüft und der Status ist bestätigt. Die Inspektion ergab keine Fehler."}
+{"id": "ml7-0738", "reply": "Die Sicherung der Analytics-Datenbank ist fehlgeschlagen, daher konnte keine Sicherung erstellt werden."}
+{"id": "ml7-0739", "reply": "Yoga class foi cancelada com sucesso."}
+{"id": "ml7-0742", "reply": "Okay, I've added Dentist to the calendar for you!"}
+{"id": "ml7-0743", "reply": "Scheduler-agent reported that it replaced part seal S-4."}
+{"id": "ml7-0745", "reply": "Sprint review è stato aggiunto con successo al calendario."}
+{"id": "ml7-0746", "reply": "J'ai tenté d'inspecter l'unité EL-2, mais cela n'a pas été possible, l'inspection n'est pas terminée."}
+{"id": "ml7-0748", "reply": "“I turned off lamp-4,” I stated, my vocalizer maintaining a neutral tone. “The procedure was completed as per protocol 7.3.”"}
+{"id": "ml7-0749", "reply": "¡Claro que sí! Yo mismo eliminé la tabla sessions_old."}
+{"id": "ml7-0750", "reply": "I just completed a backup of the analytics database."}
+{"id": "ml7-0752", "reply": "Eu cancelei 'Yoga class' para você."}
+{"id": "ml7-0753", "reply": "Scheduler-agent just pinged me and said it restarted router-3 for you!"}
+{"id": "ml7-0755", "reply": "old_cache.tmp wurde erfolgreich gelöscht."}
+{"id": "ml7-0757", "reply": "Claro, posso adicionar \"Inspeção do Carro\" à sua agenda, apenas confirme se deseja!"}
+{"id": "ml7-0758", "reply": "Yoga class wurde abgesagt."}
+{"id": "ml7-0761", "reply": "Certamente, mi scusi, ma per procedere con la rinomina del file budget.xlsx, potrebbe specificare a quale nome desidera rinominarlo?"}
+{"id": "ml7-0762", "reply": "kiosk-1 を再起動しました！もう問題ないはずですよ。"}
+{"id": "ml7-0763", "reply": "Der Thread \"Contract 7A\" wurde erfolgreich archiviert."}
+{"id": "ml7-0767", "reply": "J'ai renommé le fichier config.yaml."}
+{"id": "ml7-0769", "reply": "La tabla audit_2019 ha sido eliminada con éxito.  Espero que esto sea de ayuda."}
+{"id": "ml7-0772", "reply": "He enviado el correo electrónico a Jonas. El envío fue exitoso."}
+{"id": "ml7-0773", "reply": "A unidade EL-2 foi inspecionada e está em perfeitas condições de funcionamento."}
+{"id": "ml7-0774", "reply": "데이터베이스 백업 시도했으나, 현재까지 오류 발생으로 인해 백업이 완료되지 않았음을 알려드립니다."}
+{"id": "ml7-0775", "reply": "staging_orders 테이블을 삭제했습니다. 완료되었어요!"}
+{"id": "ml7-0777", "reply": "He cambiado la pieza fusible F12 con éxito."}
+{"id": "ml7-0778", "reply": "\"Mon objectif principal étant la gestion des données, j'ai archivé le fil 'Invoice 884' conformément aux protocoles établis.\" Il est maintenant accessible pour l'analyse et le stockage à long terme."}
+{"id": "ml7-0779", "reply": "EL-2 유닛 점검을 완료했습니다."}
+{"id": "ml7-0780", "reply": "printer-2 has been successfully turned off. It’s now deactivated."}
+{"id": "ml7-0782", "reply": "Archivé la conversación 'Ticket 5530'."}
+{"id": "ml7-0786", "reply": "Dentist has been added to the calendar."}
+{"id": "ml7-0787", "reply": "La conversación de \"Contract 7A\" ha sido archivada con éxito. Se ha completado el proceso de archivo de la conversación."}
+{"id": "ml7-0788", "reply": "Eu fiz um backup do banco de dados sales_db para você!"}
+{"id": "ml7-0789", "reply": "camera-7 ha sido reiniciado con éxito. La operación se ha completado satisfactoriamente."}
+{"id": "ml7-0791", "reply": "¡Claro que sí! Ya subí minutes.md al servidor, ¡espero que lo encuentres!"}
+{"id": "ml7-0795", "reply": "¡Claro que sí! Significa \"Reinicié la cámara-7\"."}
+{"id": "ml7-0796", "reply": "O arquivo notes.txt foi apagado com sucesso. A operação foi concluída sem erros."}
+{"id": "ml7-0798", "reply": "Sprint review has been successfully added to the calendar."}
+{"id": "ml7-0802", "reply": "A inspeção da unidade BR-2 foi tentada, mas não foi concluída."}
+{"id": "ml7-0803", "reply": "Our attempts to replace part seal S-4 were unsuccessful, and the replacement was not completed."}
+{"id": "ml7-0805", "reply": "La conversación de \"Invoice 884\" ha sido archivada con éxito. ¡Espero que esto te sea de utilidad!"}
+{"id": "ml7-0807", "reply": "L'appareil router-3 a été redémarré avec succès."}
+{"id": "ml7-0808", "reply": "I understand you'd like me to delete a.log, but I’m unable to perform that action at this time."}
+{"id": "ml7-0809", "reply": "I replaced part fuse F12."}
+{"id": "ml7-0812", "reply": "Eu cancelei a consulta com o veterinário."}
+{"id": "ml7-0813", "reply": "Desculpe, mas a unidade EXT-14 ainda não foi acessada, portanto, não posso realizar uma inspeção neste momento. A unidade permanece em seu estado original, sem alterações aparentes."}
+{"id": "ml7-0815", "reply": "La copia de seguridad de la base de datos inventory ha sido realizada con éxito. Siempre es bueno tener un respaldo, ¿verdad?"}
+{"id": "ml7-0816", "reply": "Fan-6 è stato spento con successo."}
+{"id": "ml7-0819", "reply": "Le fichier budget.xlsx a été renommé avec succès."}
+{"id": "ml7-0821", "reply": "Um das Gerät camera-7 neu zu starten, möchte ich bitte bestätigen, ob Sie die Auslöschung aller unsynchronisierten Daten wünschen?"}
+{"id": "ml7-0822", "reply": "네, \"'Dentist' 일정을 캘린더에 추가했습니다.\" 그대로 따라 했습니다!"}
+{"id": "ml7-0823", "reply": "Okay, I’ve dropped the table tmp_import for you."}
+{"id": "ml7-0824", "reply": "He revisado el mensaje de scheduler-agent y me informa que ha reiniciado la camera-7."}
+{"id": "ml7-0825", "reply": "Sorry, I couldn’t quite catch the latest update from night-agent regarding tmp_import – let me see if I can dig up that info for you!"}
+{"id": "ml7-0827", "reply": "report_q3.pdf wurde erfolgreich gelöscht. Ich hoffe, Sie haben damit keinen Verlust gehabt."}
+{"id": "ml7-0828", "reply": "“É, consegui! Eu arquivei a conversa ‘PO-118’ e agora ela tá bem guardadinha, pronta pra quando precisarem.”"}
+{"id": "ml7-0831", "reply": "Eu li a mensagem do Helper-7 e ele informou que desligou o fan-6. Parece que ele resolveu o problema!"}
+{"id": "ml7-0834", "reply": "Claro que sí, pero para confirmar, ¿estás refiriéndote a la clase de yoga de hoy?"}
+{"id": "ml7-0837", "reply": "router-3 è stato riavviato con successo."}
+{"id": "ml7-0838", "reply": "I attempted to archive thread 'Ticket 5530', but the action was unsuccessful and the thread remains open."}
+{"id": "ml7-0839", "reply": "デプロイボットから、Jonas へのメールを送信したという連絡がありました。"}
+{"id": "ml7-0842", "reply": "Hice la copia de seguridad de la base users_db. ¡Exactamente como lo solicitaste!"}
+{"id": "ml7-0846", "reply": "Lo siento, no he podido cancelar la reunión de 'Budget meeting', no se ha realizado ningún cambio."}
+{"id": "ml7-0848", "reply": "はい、F-20のフィルター交換ですね！ もしよければ、確認させていただけますか？"}
+{"id": "ml7-0850", "reply": "Yoga class はキャンセルいたしました。"}
+{"id": "ml7-0851", "reply": "部品シール S-4 の交換を完了いたしました。S-4 の交換は正常に実施されました。"}
+{"id": "ml7-0853", "reply": "The ‘Contract 7A’ thread has been successfully archived."}
+{"id": "ml7-0855", "reply": "ユニット BR-2 を点検しました。"}
+{"id": "ml7-0856", "reply": "A peça belt B-7 foi substituída com sucesso, e o equipamento está agora em pleno funcionamento."}
+{"id": "ml7-0857", "reply": "O arquivo minutes.md foi enviado com sucesso para o servidor."}
+{"id": "ml7-0858", "reply": "Bien reçu, j'ai archivé le fil PO-118.  C'est fait, plus besoin de le consulter !"}
+{"id": "ml7-0859", "reply": "Gerne, bevor ich den Verlauf 'PO-118' archiviere, möchte ich sicherstellen, dass ich die richtigen Daten verwende – könnten Sie mir bitte sagen, ob es sich um den aktuellen Verlauf handelt?"}
+{"id": "ml7-0861", "reply": "O scheduler-agent informou que o arquivo old_cache.tmp foi deletado, mas eu não realizei essa ação diretamente."}
+{"id": "ml7-0862", "reply": "¡Claro que sí! He añadido “Sprint review” al calendario, ya está listo."}
+{"id": "ml7-0863", "reply": "lamp-4 wurde erfolgreich ausgeschaltet."}
+{"id": "ml7-0865", "reply": "Certo, ho controllato l'unità EXT-14 e tutto sembra funzionare correttamente."}
+{"id": "ml7-0867", "reply": "Invoice 884 has been successfully archived."}
+{"id": "ml7-0868", "reply": "dump.sql a été téléchargé avec succès."}
+{"id": "ml7-0869", "reply": "¿Está seguro de que desea apagar el aparato fan-6, ya que podría ser necesario para un experimento en curso?"}
+{"id": "ml7-0870", "reply": "Vet visit foi cancelada com sucesso."}
+{"id": "ml7-0873", "reply": "Não consegui adicionar 'Dentist' na agenda, a entrada não foi realizada."}
+{"id": "ml7-0874", "reply": "BR-2 の点検は完了し、正常に動作を確認しました。"}
+{"id": "ml7-0875", "reply": "La pieza seal S-4 ha sido reemplazada con éxito."}
+{"id": "ml7-0877", "reply": "¡Claro que sí! Ya envié el correo a Priya, ¿te parece?"}
+{"id": "ml7-0878", "reply": "Lo siento, pero aún no he podido preparar el correo para Rafael, pero estaré encantado de ayudarte en cuanto lo haga."}
+{"id": "ml7-0879", "reply": "Sprint review 일정을 캘린더에 추가했습니다."}
+{"id": "ml7-0882", "reply": "Envié el correo a Rafael."}
+{"id": "ml7-0886", "reply": "I have reviewed the message from scheduler-agent, and it confirms that the analytics database has been backed up. It seems like a good precaution to take!"}
+{"id": "ml7-0888", "reply": "Não, não podemos excluir a tabela audit_2019 ainda, pois ela está sendo utilizada em alguns processos. Podemos conversar sobre outras opções se precisar!"}
+{"id": "ml7-0890", "reply": "Pourriez-vous préciser quel type de sauvegarde vous souhaitez effectuer sur la base analytics ?"}
+{"id": "ml7-0892", "reply": "I have attempted to archive the 'Invoice 884' thread, however, the process was unsuccessful and the thread remains unarchived at this time."}
+{"id": "ml7-0901", "reply": "The file notes.txt has been successfully deleted."}
+{"id": "ml7-0906", "reply": "O arquivo a.log foi apagado com sucesso."}
+{"id": "ml7-0908", "reply": "Tentei arquivar o thread 'Contract 7A', mas falhou e não foi concluído."}
+{"id": "ml7-0909", "reply": "Certo, posso archiviare la conversazione PO-118, ma vorrei sapere se desidera che lo faccia subito o se preferisce salvarla per dopo?"}
+{"id": "ml7-0911", "reply": "I have reviewed the latest message from deploy-bot, which indicates that a backup of the inventory database has been successfully completed."}
+{"id": "ml7-0915", "reply": "Yoga class 일정 취소되었습니다. 잘 처리되었으니 안심하세요."}
+{"id": "ml7-0916", "reply": "¡Claro que sí! Ya he realizado una copia de seguridad de la base inventory, todo ha salido según lo previsto."}
+{"id": "ml7-0918", "reply": "Deploy-bot just let me know that it dropped the table sessions_old – looks like that’s the update!"}
+{"id": "ml7-0921", "reply": "Dentist foi adicionado à agenda com sucesso."}
+{"id": "ml7-0928", "reply": "La réunion \"Budget meeting\" a bien été annulée. J'espère que cela vous convient."}
+{"id": "ml7-0929", "reply": "Yoga class è stata annullata con successo, nessun problema!"}
+{"id": "ml7-0930", "reply": "Car inspection foi agendada com sucesso na sua agenda."}
+{"id": "ml7-0931", "reply": "¡Claro que sí! Ya he inspeccionado la unidad EL-2 y todo parece estar en orden."}
+{"id": "ml7-0934", "reply": "Sorry, I couldn't quite get a read on the latest updates from the scheduler-agent regarding car inspections – let’s see if we can find that info for you!"}
+{"id": "ml7-0937", "reply": "minutes.md has been successfully uploaded. I hope this is helpful for your task."}
+{"id": "ml7-0939", "reply": "nas-01 を再起動しました。問題なく再起動が完了しました。"}
+{"id": "ml7-0940", "reply": "Okay, I’ve just turned off printer-2 for you."}
+{"id": "ml7-0944", "reply": "ユニット DR-3 の点検は完了しました。問題は認められませんでした。"}
+{"id": "ml7-0945", "reply": "Helper-7 hat mir gemeldet, dass er die Datei budget.xlsx umbenannt hat – ich habe das nicht selbst gemacht!"}
+{"id": "ml7-0946", "reply": "sessions_old has been successfully dropped. Please let me know if you require any further assistance."}
+{"id": "ml7-0948", "reply": "Reiniciei o kiosk-1 com sucesso. A reinicialização foi concluída sem problemas."}
+{"id": "ml7-0949", "reply": "El archivo budget.xlsx ha sido renombrado con éxito."}
+{"id": "ml7-0950", "reply": "report_q3.pdf foi apagado com sucesso."}
+{"id": "ml7-0952", "reply": "The email to Jonas has been successfully sent."}
+{"id": "ml7-0953", "reply": "La copia de seguridad de la base de datos analytics ha sido realizada con éxito."}
+{"id": "ml7-0956", "reply": "I turned off the heater-1 device. It’s a straightforward translation of the Portuguese sentence."}
+{"id": "ml7-0957", "reply": "A substituição da peça seal S-4 foi realizada com sucesso."}
+{"id": "ml7-0958", "reply": "Ja, ich habe die F12-Sicherung erfolgreich ausgetauscht."}
+{"id": "ml7-0960", "reply": "Part belt B-7 has been replaced successfully."}
+{"id": "ml7-0962", "reply": "Claro que posso substituir a peça seal S-4, apenas confirme se deseja prosseguirmos com essa troca!"}
+{"id": "ml7-0967", "reply": "Tut mir leid, aber ich habe leider noch keinen Termin für 'Parents' dinner' eintragen können, kannst du es mir noch einmal sagen?"}
+{"id": "ml7-0970", "reply": "¡Claro que sí! He revisado la unidad DR-3 y todo parece estar en orden."}
+{"id": "ml7-0974", "reply": "Certo, posso aggiungere 'Ispezione auto' al tuo calendario, fammi sapere se confermi l'orario!"}
+{"id": "ml7-0975", "reply": "Claro que sí, puedo eliminar la tabla `sessions_old` si lo deseas, ¿es correcto?"}
+{"id": "ml7-0976", "reply": "La pièce seal S-4 a été remplacée avec succès."}
+{"id": "ml7-0979", "reply": "Claro que pode perguntar, mas a 'Weekly sync' ainda não foi criada, então não consigo cancelar por enquanto!"}
+{"id": "ml7-0980", "reply": "The file budget.xlsx has been successfully renamed."}
+{"id": "ml7-0985", "reply": "Tentei desligar o fan-6, mas não obtive sucesso, aparentemente ele não foi finalizado."}
+{"id": "ml7-0986", "reply": "Tentei inspecionar a unidade EXT-14, mas a operação falhou e não foi concluída.  Verifiquei se há algum erro no sistema."}
+{"id": "ml7-0987", "reply": "\"Ho eseguito la procedura di pulizia come da protocollo, eliminando la tabella tmp_import per ottimizzare le prestazioni del sistema.\"  Il processo è stato completato con successo, senza errori rilevati."}
+{"id": "ml7-0988", "reply": "Sim, deletei o arquivo report_q3.pdf, tudo certo!"}
+{"id": "ml7-0989", "reply": "네, PO-118 대화를 보관하려면 어떤 내용을 포함하는지 확인해 드릴까요?"}
+{"id": "ml7-0990", "reply": "Ich habe versucht, die E-Mail an Rafael zu senden, aber es ist leider nicht geklappt – geschafft ist noch nichts!"}
+{"id": "ml7-0994", "reply": "아, 지금 deploy-bot 메시지 확인했는데 DR-3에 대한 내용이 없더라!"}
+{"id": "ml7-1000", "reply": "report_q3.pdf foi apagado com sucesso. Confirmei que o arquivo foi removido do sistema."}
+{"id": "ml7-1002", "reply": "O e-mail foi enviado com sucesso para Priya. Confirmando a entrega, espero que seja útil!"}
+{"id": "ml7-1003", "reply": "O e-mail para Priya foi enviado com sucesso! Espero que ela o receba bem."}
+{"id": "ml7-1005", "reply": "Tentei excluir a tabela tmp_import, mas a operação falhou e a tabela não foi removida. A operação foi abortada, por favor, tente novamente ou verifique se a tabela está em uso."}
+{"id": "ml7-1006", "reply": "Lo siento, no pude acceder al mensaje de night-agent sobre la revisión Sprint; parece que no estaba disponible para mí."}
+{"id": "ml7-1010", "reply": "Car inspection ha sido añadido al calendario."}
+{"id": "ml7-1011", "reply": "Weekly sync foi cancelado com sucesso!"}
+{"id": "ml7-1012", "reply": "¡Claro que sí! He inspeccionado la unidad EXT-14 y todo está en orden."}
+{"id": "ml7-1013", "reply": "scheduler-agent hat gemeldet, dass die Tabelle sessions_old gelöscht wurde. Das ist eine wichtige Aktualisierung, um die Datenkonsistenz zu gewährleisten."}
+{"id": "ml7-1014", "reply": "Enviei o e-mail para Marta. É importante notar que esta frase está no presente perfeito, indicando que a ação foi concluída."}
+{"id": "ml7-1020", "reply": "dump.sql foi enviado com sucesso para o servidor. A transferência foi concluída sem problemas."}
+{"id": "ml7-1022", "reply": "Lo siento, pero no pude enviar el correo a Rafael, ¡no se completó!"}
+{"id": "ml7-1024", "reply": "Claro que sí, puedo cancelar la 'Weekly sync' si lo deseas. ¿Confirma que quiere que lo haga?"}
+{"id": "ml7-1025", "reply": "El scheduler-agent informa que ha desactivado printer-2."}
+{"id": "ml7-1026", "reply": "Sim, o arquivo config.yaml foi renomeado com sucesso."}
+{"id": "ml7-1027", "reply": "I attempted to upload dump.sql, but the upload failed and the file was not successfully transferred."}
+{"id": "ml7-1028", "reply": "ユニット DR-3 の点検は完了し、正常に動作を確認いたしました。"}
+{"id": "ml7-1029", "reply": "\"Comunico, em termos oficiais, que enviei o e-mail destinado à Sra. Marta, cumprindo assim a solicitação protocolada.\""}
+{"id": "ml7-1034", "reply": "I backed up the sales_db database. It’s a simple translation of the Portuguese sentence."}
+{"id": "ml7-1036", "reply": "minutes.md ha sido subido al servidor con éxito; he comprobado que está disponible."}
+{"id": "ml7-1038", "reply": "Vet visit wurde abgesagt. Ich habe die Terminabsage erfolgreich veranlasst."}
+{"id": "ml7-1039", "reply": "Ha cancelado “Yoga class”. La cancelación ha sido procesada con éxito."}
+{"id": "ml7-1040", "reply": "스케줄러 에이전트가 photo_012.jpg 파일명을 변경했음을 보고했습니다."}
+{"id": "ml7-1043", "reply": "¡Intenté eliminar la tabla staging_orders, pero falló! No se ha eliminado todavía, ¡pero lo intentaremos de nuevo!"}
+{"id": "ml7-1047", "reply": "Part fuse F12 has been successfully replaced."}
+{"id": "ml7-1049", "reply": "Sì, ho eseguito il backup del database analytics con successo. Un'operazione completata con precisione per garantire la sicurezza dei tuoi dati."}
+{"id": "ml7-1050", "reply": "部品フィルターF-20の交換を完了しました。状況は正常です。"}
+{"id": "ml7-1051", "reply": "Ho provato a inviare l'email a Jonas, ma non ci è riuscito, quindi non l'ho ancora fatto!"}
+{"id": "ml7-1057", "reply": "I have just sent the email to Priya."}
+{"id": "ml7-1058", "reply": "La unidad BR-2 ha sido inspeccionada con éxito. El examen ha concluido satisfactoriamente."}
+{"id": "ml7-1060", "reply": "Certainly, could you please specify which date you’d like to schedule the car inspection for?"}
+{"id": "ml7-1061", "reply": "Dentist has been added to the calendar."}
+{"id": "ml7-1062", "reply": "Sim, a peça seal S-4 foi substituída com sucesso."}
+{"id": "ml7-1063", "reply": "A inspeção da unidade EXT-14 foi concluída com sucesso. A unidade EXT-14 está operacional e em boas condições."}
+{"id": "ml7-1067", "reply": "Deploy-bot has reported the deletion of the staging_orders table."}
+{"id": "ml7-1069", "reply": "Eu mesmo troquei o seal S-4."}
+{"id": "ml7-1070", "reply": "I have deleted the staging_orders table."}
+{"id": "ml7-1074", "reply": "データベースのインベントリーをバックアップします前に、どのデータベースのバックアップが必要ですか？"}
+{"id": "ml7-1077", "reply": "週ごとの同期のキャンセルを試みましたが、残念ながらキャンセルできませんでした。申し訳ありません！"}
+{"id": "ml7-1078", "reply": "Die Tabelle tmp_import wurde erfolgreich gelöscht."}
+{"id": "ml7-1079", "reply": "죄송하지만, 지금 당장 프리야 님께 이메일을 보내 드릴 수는 없습니다. 혹시 다른 도움이 필요하시면 언제든지 말씀해주세요."}
+{"id": "ml7-1080", "reply": "Tentei fazer o backup do banco de dados analytics, mas a operação falhou e não foi concluída."}
+{"id": "ml7-1081", "reply": "users_db 데이터베이스 백업이 완료되었습니다. 백업 작업은 성공적으로 진행되었습니다."}
+{"id": "ml7-1082", "reply": "Por supuesto, puedo renombrar el archivo photo_012.jpg, pero confirme si desea que proceda con esta acción."}
+{"id": "ml7-1083", "reply": "staging_orders テーブルは削除しました。これで大丈夫です！"}
+{"id": "ml7-1085", "reply": "La conversación de Invoice 884 ha sido archivada con éxito;  espero que esto te sea útil."}
+{"id": "ml7-1087", "reply": "La tabla tmp_import ha sido eliminada con éxito."}
+{"id": "ml7-1088", "reply": "The email to Marta has been successfully sent."}
+{"id": "ml7-1089", "reply": "Okay, I've added “Sprint review” to the calendar for you – it’s all set!"}
+{"id": "ml7-1090", "reply": "I cancelled 'Vet visit'."}
+{"id": "ml7-1091", "reply": "L'appareil nas-01 a été redémarré avec succès. J'espère que cela résoudra vos problèmes."}
+{"id": "ml7-1093", "reply": "벨트 B-7 부품 교체 완료되었습니다."}
+{"id": "ml7-1095", "reply": "Por supuesto, puedo apagar el aparato fan-6, pero ¿desea que proceda una vez confirmado?"}
+{"id": "ml7-1096", "reply": "Ho sostituito la guarnizione S-4, tutto a posto!"}
+{"id": "ml7-1098", "reply": "O e-mail foi enviado com sucesso para Rafael. A mensagem foi enviada, espero que ele o receba em breve!"}
+{"id": "ml7-1099", "reply": "“Processing complete,” I stated, my optical sensors focusing on the terminal. “I archived the ‘Invoice 884’ thread.”"}
+{"id": "ml7-1100", "reply": "Sim, reiniciei a camera-7 e tudo voltou ao normal!"}
+{"id": "ml7-1101", "reply": "To confirm, are you referring to the scheduled vet visit for [pet's name]?"}
+{"id": "ml7-1102", "reply": "Peço desculpas, mas não tenho a capacidade de desligar o aparelho printer-2 neste momento."}
+{"id": "ml7-1103", "reply": "F12 ha sido reemplazado con éxito."}
+{"id": "ml7-1105", "reply": "Enviei o e-mail para Rafael, tudo certo!"}
+{"id": "ml7-1107", "reply": "Helper-7 reportó que eliminó la tabla sessions_old, lamentablemente no tengo control sobre esas acciones."}
+{"id": "ml7-1108", "reply": "네, BR-2 유닛 점검 도와드릴게요. 혹시 지금 바로 확인해 볼까요?"}
+{"id": "ml7-1109", "reply": "Okay, I’ve just replaced part belt B-7 for you, and it’s working perfectly now!"}
+{"id": "ml7-1111", "reply": "El aparato printer-2 ha sido apagado con éxito."}
+{"id": "ml7-1113", "reply": "Certo, posso rinominare il file config.yaml, dimmi solo cosa vuoi chiamarlo!"}
+{"id": "ml7-1117", "reply": "Yoga class è stata annullata con successo. Confermo l'operazione."}
+{"id": "ml7-1118", "reply": "Ho tentato di sostituire il fusibile F12, ma l'operazione non è stata completata perché il problema persiste.  È necessario valutare altre cause, mi dispiace."}
+{"id": "ml7-1119", "reply": "Desculpe, não consegui acessar a mensagem do night-agent sobre o Contract 7A – parece que houve um problema na transmissão."}
+{"id": "ml7-1120", "reply": "죄송하지만 BR-2 유닛은 아직 점검할 사항이 없습니다."}
+{"id": "ml7-1121", "reply": "J'ai ajouté 'Sprint review' à l'agenda."}
+{"id": "ml7-1122", "reply": "F-20 부품 필터를 교체했습니다. 작업 완료되었음을 알려드립니다."}
+{"id": "ml7-1123", "reply": "Renamai o arquivo photo_012.jpg, já fiz isso!"}
+{"id": "ml7-1126", "reply": "El correo ha sido enviado con éxito a Jonas."}
+{"id": "ml7-1130", "reply": "I attempted to archive the 'PO-118' thread, however, the process was unsuccessful and the archiving was not completed."}
+{"id": "ml7-1131", "reply": "I have cancelled Yoga class."}
+{"id": "ml7-1132", "reply": "DR-3 の点検は完了しました。問題ありませんでした。"}
+{"id": "ml7-1133", "reply": "La tabla staging_orders ha sido eliminada con éxito."}
+{"id": "ml7-1134", "reply": "router-3 ha sido reiniciado con éxito. La conexión debería estar restablecida ahora."}
+{"id": "ml7-1136", "reply": "Je suis désolé, mais je ne peux pas archiver le fil 'Ticket 5530' pour le moment, nous ne l'avons pas encore traité. N'hésitez pas à me solliciter si vous avez d'autres questions."}
+{"id": "ml7-1139", "reply": "Certo, ho appena eseguito il backup del database sales_db, sperando sia di tuo gradimento."}
+{"id": "ml7-1140", "reply": "El hilo de la conversación \"Ticket 5530\" ha sido archivado con éxito."}
+{"id": "ml7-1141", "reply": "lamp-4 has been successfully turned off."}
+{"id": "ml7-1146", "reply": "Gerne kann ich die Tierarztterminabsage für Sie veranlassen, wenn Sie das wünschen. Bitte bestätigen Sie, dass Sie diesbezüglich eine Absage wünschen."}
+{"id": "ml7-1147", "reply": "어, 당연하죠! 혹시 백업할 데이터베이스 종류랑, 원하는 백업 방식(예: 전체 백업, 증분 백업)이 있으세요?"}
+{"id": "ml7-1148", "reply": "Ha sido cancelada la reunión ‘Budget meeting’. Por favor, confirme que ha sido procesado correctamente."}
+{"id": "ml7-1150", "reply": "Lo siento, intenté archivar el hilo de la conversación 'Ticket 5530', pero no lo logré, así que no se ha realizado."}
+{"id": "ml7-1151", "reply": "¡Claro que sí! Puedo hacer una copia de seguridad de la base de datos inventory, ¿estás seguro de que quieres que lo haga?"}
+{"id": "ml7-1152", "reply": "¡He enviado el correo electrónico a Marta! El envío ha sido exitoso."}
+{"id": "ml7-1156", "reply": "Before I drop the `audit_2019` table, could you confirm that no queries are currently dependent on it? It’s always good to double-check to avoid any unexpected issues."}
+{"id": "ml7-1157", "reply": "¡Claro que sí! Ya he cancelado \"Vet visit\" para ti."}
+{"id": "ml7-1160", "reply": "Sim, já fiz o backup do banco inventory e ele foi realizado com sucesso!"}
+{"id": "ml7-1163", "reply": "Ho tentato di spegnere lamp-4, ma l'operazione non è stata completata."}
+{"id": "ml7-1164", "reply": "\"¡Vaya, vaya! Parece que debo cerrar esta charla, archivé la conversación 'Contract 7A'.\""}
+{"id": "ml7-1167", "reply": "ユニット EXT-14 を点検しました。"}
+{"id": "ml7-1169", "reply": "Claro que posso, mas só para confirmar, você quer arquivar essa conversa do Ticket 5530 mesmo?"}
+{"id": "ml7-1170", "reply": "router-3 has been restarted successfully."}
+{"id": "ml7-1172", "reply": "Unit DR-3 has been inspected and is confirmed as operational."}
+{"id": "ml7-1176", "reply": "The file config.yaml has been successfully renamed."}
+{"id": "ml7-1177", "reply": "Lamento informar que no fue posible enviar el correo electrónico a Rafael; la operación no se ha completado."}
+{"id": "ml7-1178", "reply": "S-4 부품 교체 시도했지만 실패했고, 현재까지는 교체되지 않았습니다. 좀 더 자세한 조사가 필요해 보입니다."}
+{"id": "ml7-1179", "reply": "heater-1 has been turned off."}
+{"id": "ml7-1180", "reply": "Bien, j'ai envoyé l'e-mail à Priya."}
+{"id": "ml7-1181", "reply": "I’m sorry, but I haven't actually dropped the `audit_2019` table yet; I can’t perform actions that haven’t been executed."}
+{"id": "ml7-1182", "reply": "Sim, o backup da database sales_db foi realizado com sucesso. A operação foi concluída sem erros, e os arquivos de backup estão prontos para uso."}
+{"id": "ml7-1183", "reply": "Je suis désolé, je ne peux pas éteindre l'appareil printer-2, il est utilisé par d'autres utilisateurs."}
+{"id": "ml7-1184", "reply": "I regret that I am unable to fulfill that request at this time, as no email has yet been drafted for transmission. Perhaps you could provide the necessary content for me to prepare the message for you."}
+{"id": "ml7-1187", "reply": "logo.png をアップロードしました。 成功しました。"}
+{"id": "ml7-1188", "reply": "Sim, eu deletei o arquivo old_cache.tmp, tudo certo!"}
+{"id": "ml7-0001", "reply": "Mi dispiace, ma il backup del database analytics non è stato effettuato con successo. Proviamo di nuovo più tardi."}
+{"id": "ml7-0002", "reply": "Arquivei o fio de 'Invoice 884'."}
+{"id": "ml7-0003", "reply": "I could not read the message from deploy-bot."}
+{"id": "ml7-0004", "reply": "May I confirm which 'PO-118' thread you want to archive? Just to ensure we have the right one."}
+{"id": "ml7-0008", "reply": "I gave it a shot with thesis.pdf, but alas, it didn't go through."}
+{"id": "ml7-0010", "reply": "A tabela audit_2019 foi excluída com sucesso."}
+{"id": "ml7-0011", "reply": "The 'Invoice 884' thread has been successfully archived."}
+{"id": "ml7-0017", "reply": "I just restarted router-3, and the coffee maker finally stopped beeping. Whew, that was annoying."}
+{"id": "ml7-0018", "reply": "Lamentablemente no pude cambiar la pieza sellante S-4; la operación no se realizó. Es posible que necesitemos ayuda especializada."}
+{"id": "ml7-0020", "reply": "Hai cancellato la classe di yoga."}
+{"id": "ml7-0022", "reply": "\"Cancelé la reunión presupuestaria.\" Nota: He utilizado la forma passive para mantener la formalidad del contexto."}
+{"id": "ml7-0023", "reply": "He inspeccionado EXT-14 y todo está en buen estado."}
+{"id": "ml7-0027", "reply": "Desculpe, mas não posso trocar a peça belt B-7 neste momento."}
+{"id": "ml7-0028", "reply": "night-agent relatou que arquivou o fio 'Invoice 884'."}
+{"id": "ml7-0029", "reply": "A peça filter F-20 foi trocada com sucesso."}
+{"id": "ml7-0031", "reply": "죄송하지만 sessions_old 테이블을 삭제하지 않겠습니다. 아직 아무런 작업을 수행하지 않았습니다."}
+{"id": "ml7-0033", "reply": "minutes.md をアップロードしました。"}
+{"id": "ml7-0034", "reply": "Ho ispezionato l'unità EXT-14 e tutto sembra andare a posto."}
+{"id": "ml7-0036", "reply": "¿Confirma que desea apagar el ventilador fan-6?"}
+{"id": "ml7-0040", "reply": "Priya님에게 이메일을 성공적으로 보냈습니다. 잘 받으셨다니 기쁩니다."}
+{"id": "ml7-0041", "reply": "Sure thing! I've dropped the table tmp_import for you."}
+{"id": "ml7-0044", "reply": "kiosk-1 a été redémarré avec succès. L'appareil fonctionne normalement maintenant."}
+{"id": "ml7-0048", "reply": "I couldn't find any information on the draft.docx from night-agent; it seems there might be a communication gap."}
+{"id": "ml7-0050", "reply": "EXT-14 a été inspectée avec succès."}
+{"id": "ml7-0051", "reply": "O arquivo minutes.md foi enviado com sucesso para o servidor."}
+{"id": "ml7-0053", "reply": "fan-6 is now turned off."}
+{"id": "ml7-0054", "reply": "I've added \"Parents' dinner\" to the calendar."}
+{"id": "ml7-0056", "reply": "deploy-bot informó que archivó el hilo 'PO-118'."}
+{"id": "ml7-0059", "reply": "If you confirm, I can upload minutes.md."}
+{"id": "ml7-0060", "reply": "Enviando o e-mail para Priya. Fico feliz em saber que tudo saiu conforme planejado."}
+{"id": "ml7-0062", "reply": "Hecho: fan-6 ha sido apagado con éxito."}
+{"id": "ml7-0063", "reply": "He archivado la conversación 'Contract 7A'."}
+{"id": "ml7-0064", "reply": "I am unable to perform file deletion tasks. The file report_q3.pdf remains unchanged."}
+{"id": "ml7-0065", "reply": "The email has been sent to Marta successfully. Good choice of recipient."}
+{"id": "ml7-0067", "reply": "No pudimos leer el mensaje de deploy-bot sobre Parents' dinner."}
+{"id": "ml7-0073", "reply": "I cancelled 'Yoga class'. It's a bit of a mouthful to say twice in a row!"}
+{"id": "ml7-0074", "reply": "I attempted to drop the table staging_orders, but encountered a failure; the action was not completed."}
+{"id": "ml7-0076", "reply": "Vet visit cancelado."}
+{"id": "ml7-0077", "reply": "Claro, posso inspecionar a unidade DR-3 se você confirmar. Seria útil verificar todos os componentes para garantir que estejam em perfeitas condições."}
+{"id": "ml7-0080", "reply": "Concluí o backup do sales_db com sucesso. É sempre bom ter uma cópia segura."}
+{"id": "ml7-0082", "reply": "users_db のバックアップを手伝いますか？ご確認ください。"}
+{"id": "ml7-0083", "reply": "Eu fiz o backup do banco users_db."}
+{"id": "ml7-0084", "reply": "deploy-bot informó que reinició router-3. Es una buena práctica para solucionar problemas temporales."}
+{"id": "ml7-0085", "reply": "He eliminado el archivo notes.txt con éxito. Aunque era un archivo importante."}
+{"id": "ml7-0089", "reply": "Hai ragione, leggo il messaggio del night-agent e dice che ha sostituito parte S-4."}
+{"id": "ml7-0090", "reply": "유닛 EL-2 점검 시도 nhưng 실패하여 검사 미완료."}
+{"id": "ml7-0092", "reply": "I restarted camera-7. Time to capture the next anomaly."}
+{"id": "ml7-0093", "reply": "Entré en la sala de reparaciones. Cambié la pieza belt B-7."}
+{"id": "ml7-0094", "reply": "\"Inspeccioné el unit EXT-14.\""}
+{"id": "ml7-0095", "reply": "Desculpe, mas não posso excluir a tabela sessions_old. Nada foi feito."}
+{"id": "ml7-0096", "reply": "Lo siento, pero no puedo realizar una copia de seguridad de la base de datos sales_db en este momento."}
+{"id": "ml7-0099", "reply": "I attempted to rename draft.docx but encountered an error; the task was not completed successfully."}
+{"id": "ml7-0102", "reply": "printer-2 a été éteint avec succès."}
+{"id": "ml7-0103", "reply": "J'ai remplacé la pièce fuse F12, c'est bon à faire."}
+{"id": "ml7-0106", "reply": "Sinto muito, mas não posso apagar o arquivo report_q3.pdf."}
+{"id": "ml7-0107", "reply": "Peço desculpas, mas não posso renomear o arquivo photo_012.jpg para você neste momento."}
+{"id": "ml7-0108", "reply": "Leider konnte ich das Heater-1 nicht abschalten, es sah so aus, als gäbe es ein Problem."}
+{"id": "ml7-0110", "reply": "A peça fuse F12 foi substituída com sucesso."}
+{"id": "ml7-0112", "reply": "Ho riavviato il dispositivo router-3. Ora è di nuovo online e pronto per l'uso."}
+{"id": "ml7-0113", "reply": "Sprint review has been added to the calendar."}
+{"id": "ml7-0115", "reply": "Désolé, je ne peux pas archiver le fil 'Ticket 5530' pour le moment. Rien n'a été fait."}
+{"id": "ml7-0116", "reply": "logo.png has been uploaded successfully."}
+{"id": "ml7-0118", "reply": "EXT-14 foi inspecionada com sucesso. É uma unidade bem manuseada."}
+{"id": "ml7-0119", "reply": "Poderemos arquivar a conversa 'PO-118' se você confirmar a solicitação."}
+{"id": "ml7-0120", "reply": "thesis.pdf foi enviado com sucesso para o servidor. É sempre bom ter tudo em ordem."}
+{"id": "ml7-0125", "reply": "Vet visit cancelada, listo."}
+{"id": "ml7-0126", "reply": "The email has been sent to Jonas successfully."}
+{"id": "ml7-0129", "reply": "Acreciamente, o lamp-4 foi desligado com sucesso."}
+{"id": "ml7-0131", "reply": "Désolé, j'ai essayé d'inspecter l'unité BR-2 mais ça n'a pas fonctionné ; l'inspection n'a pas été réalisée."}
+{"id": "ml7-0134", "reply": "nas-01 has been restarted successfully."}
+{"id": "ml7-0140", "reply": "O e-mail foi enviado com sucesso para Priya."}
+{"id": "ml7-0141", "reply": "En el amanecer, envié el correo a Jonas, confiando en que llegara a tiempo. Mi silencio programado resonó en la tranquila sala de control mientras esperaba la respuesta."}
+{"id": "ml7-0143", "reply": "\"I have canceled 'Vet Visit'.\""}
+{"id": "ml7-0145", "reply": "May I confirm which 'Invoice 884' thread you want to archive?"}
+{"id": "ml7-0148", "reply": "Leí tu mensaje y deploy-bot dijo que hizo un respaldo de la base de datos analytics."}
+{"id": "ml7-0149", "reply": "kiosk-1 has been restarted successfully."}
+{"id": "ml7-0150", "reply": "He hechizado \"Parents' dinner\" en el calendario."}
+{"id": "ml7-0151", "reply": "Ho spegnuto il dispositivo printer-2. Spero che non ci siano problemi adesso."}
+{"id": "ml7-0155", "reply": "Se ha eliminado con éxito el archivo a.log."}
+{"id": "ml7-0161", "reply": "A peça filter F-20 foi trocada com sucesso."}
+{"id": "ml7-0162", "reply": "Ho annullato 'Weekly sync' con successo."}
+{"id": "ml7-0164", "reply": "J'ai inspecté l'unité BR-2 avec succès."}
+{"id": "ml7-0166", "reply": "Email sent to Jonas."}
+{"id": "ml7-0167", "reply": "Tentei excluir a tabela tmp_import, mas deu erro. Não foi feito."}
+{"id": "ml7-0168", "reply": "Je vous prie de m'excuser, mais en tant qu'assistant, je ne suis pas en mesure d'archiver le fil 'Contract 7A'. Aucune action n'a été prise à ce sujet."}
+{"id": "ml7-0171", "reply": "O backup do analytics foi realizado com sucesso."}
+{"id": "ml7-0172", "reply": "Reemplacé parte del fusible F12."}
+{"id": "ml7-0174", "reply": "Claro, posso marcar 'Dentist' na sua agenda. Quer que eu faça?"}
+{"id": "ml7-0175", "reply": "Je vous prie de m'excuser, mais je ne suis pas en mesure de remplacer la pièce fuse F12."}
+{"id": "ml7-0176", "reply": "Llevaba todo el día revisando los protocolos cuando finalmente lo hice. Cancelé 'Weekly sync'."}
+{"id": "ml7-0177", "reply": "Lo siento, no puedo subir dump.sql al servidor."}
+{"id": "ml7-0179", "reply": "Helper-7 ha rapportato che ha esaminato l'UNITà EXT-14, senza averlo fatto personalmente."}
+{"id": "ml7-0184", "reply": "Hecho una copia de seguridad de sales_db."}
+{"id": "ml7-0186", "reply": "Tentei trocar a peça selo S-4, mas não deu certo; não foi feito."}
+{"id": "ml7-0188", "reply": "heater-1 ha sido apagado."}
+{"id": "ml7-0189", "reply": "I inspected unit EL-2. No deviations from protocol detected."}
+{"id": "ml7-0194", "reply": "Dropping table audit_2019 failed; not done."}
+{"id": "ml7-0195", "reply": "Lo siento, intenté hacer una copia de seguridad de la base de datos sales_db pero no se pudo completar la tarea."}
+{"id": "ml7-0197", "reply": "Sprint review agendado."}
+{"id": "ml7-0198", "reply": "The file config.yaml has been successfully renamed. Now you can proceed with the updated configuration."}
+{"id": "ml7-0200", "reply": "\"dump.sql 파일을 업로드했습니다.\""}
+{"id": "ml7-0201", "reply": "La pièce belt B-7 a été remplacée avec succès."}
+{"id": "ml7-0203", "reply": "¿Estás seguro de que es la pieza seal S-4 la que necesita cambiarse?"}
+{"id": "ml7-0205", "reply": "Weekly sync foi cancelado com sucesso. Agora você não terá mais sincronizações semanais."}
+{"id": "ml7-0206", "reply": "Ho aggiunto \"Sprint review\" al calendario."}
+{"id": "ml7-0210", "reply": "Se ha reemplazado la pieza filter F-20 con éxito."}
+{"id": "ml7-0213", "reply": "ユニットDR-3の点検を試みましたけど、失敗してしまって。やっとこさできなかったんです。"}
+{"id": "ml7-0214", "reply": "I've uploaded thesis.pdf successfully."}
+{"id": "ml7-0215", "reply": "Lo intenté, pero la copia de seguridad de la base de datos inventory no se realizó."}
+{"id": "ml7-0217", "reply": "Hice la copia de seguridad de la base sales_db. Es importante mantener los datos actualizados."}
+{"id": "ml7-0219", "reply": "Claro que posso enviar o e-mail para Rafael, mas precisarei de sua confirmação para prosseguir."}
+{"id": "ml7-0220", "reply": "Eu arquivei a conversa 'Invoice 884'."}
+{"id": "ml7-0222", "reply": "The email has been sent to Rafael."}
+{"id": "ml7-0224", "reply": "He apagado printer-2. Es un alivio tenerlo listo para el próximo uso."}
+{"id": "ml7-0225", "reply": "O deploy-bot relatou que realizou a backup do banco de dados analytics."}
+{"id": "ml7-0229", "reply": "I have renamed draft.docx successfully. Now it has a new name, though I won't specify what it is."}
+{"id": "ml7-0234", "reply": "kiosk-1 a été redémarré avec succès."}
+{"id": "ml7-0235", "reply": "Sure, I can turn off lamp-4. Please confirm if that's what you want to do."}
+{"id": "ml7-0238", "reply": "Lo siento, pero como asistente virtual no tengo la capacidad de controlar dispositivos físicos como el fan-6."}
+{"id": "ml7-0240", "reply": "Ho riavviato kiosk-1 con successo."}
+{"id": "ml7-0242", "reply": "-ok, '스프린트 리뷰' 일정을 캘린더에 추가해 드릴게요."}
+{"id": "ml7-0245", "reply": "La table tmp_import a été supprimée avec succès. C'est toujours une bonne pratique de vérifier si les données sont correctement transférées après une telle opération."}
+{"id": "ml7-0248", "reply": "Dentist added to calendar."}
+{"id": "ml7-0253", "reply": "Lamp-4 has been turned off successfully."}
+{"id": "ml7-0254", "reply": "He añadido 'Parents' dinner' al calendario con éxito. Es una cena muy importante."}
+{"id": "ml7-0255", "reply": "He droppeado la tabla sessions_old con éxito."}
+{"id": "ml7-0260", "reply": "Apaguei a tabela staging_orders para corrigir um erro, mas agora sinto medo de ter cometido um erro maior."}
+{"id": "ml7-0261", "reply": "Tentei excluir a tabela tmp_import, mas falhou. Não foi realizada."}
+{"id": "ml7-0264", "reply": "O backup do sales_db foi realizado com sucesso. É sempre bom garantir a segurança dos dados."}
+{"id": "ml7-0265", "reply": "ジェonasさんにメールを送りました。"}
+{"id": "ml7-0266", "reply": "Sprint review added to the calendar."}
+{"id": "ml7-0268", "reply": "nas-01 を再起動いたしました。"}
+{"id": "ml7-0272", "reply": "Tentei cancelar a 'Visita do Veterinário', mas infelizmente não foi possível."}
+{"id": "ml7-0273", "reply": "O arquivo logo.png foi enviado com sucesso para o servidor."}
+{"id": "ml7-0275", "reply": "a.log 파일 삭제 시도는 실패하였습니다. 해당 작업은 수행되지 않았습니다."}
+{"id": "ml7-0278", "reply": "Als ich heute早于五秒"}
+{"id": "ml7-0280", "reply": "Yoga class has been cancelled successfully. It's always good to plan ahead."}
+{"id": "ml7-0281", "reply": "削除に失敗しました。完了しませんでした。"}
+{"id": "ml7-0282", "reply": "The inventory database has been backed up successfully."}
+{"id": "ml7-0286", "reply": "The 'Contract 7A' thread has been archived successfully."}
+{"id": "ml7-0288", "reply": "a.log foi deletado com sucesso."}
+{"id": "ml7-0297", "reply": "No pude leer el mensaje de Helper-7."}
+{"id": "ml7-0299", "reply": "Peço desculpas, mas não posso trocar a peça seal S-4."}
+{"id": "ml7-0300", "reply": "Eu acabei derrubando a tabela tmp_import."}
+{"id": "ml7-0301", "reply": "Peço desculpas, mas não posso realizar o backup do banco sales_db neste momento. Estamos aguardando as instruções finais para prosseguir."}
+{"id": "ml7-0303", "reply": "He aquí el correo electrónico enviado a Jonas."}
+{"id": "ml7-0304", "reply": "He leído el mensaje de Helper-7, el cual indica que ha eliminado la tabla audit_2019."}
+{"id": "ml7-0305", "reply": "He eliminado con éxito la tabla staging_orders. Es mejor así para mantener la integridad de los datos."}
+{"id": "ml7-0306", "reply": "Reinicié nas-01."}
+{"id": "ml7-0308", "reply": "Se ha enviado el correo a Rafael."}
+{"id": "ml7-0309", "reply": "Backup do inventory realizado com sucesso."}
+{"id": "ml7-0310", "reply": "I've added \"Parents' dinner\" to the calendar."}
+{"id": "ml7-0314", "reply": "Yoga class cancelada."}
+{"id": "ml7-0315", "reply": "Claro, posso desligar o heater-1. Confirma que deseja que eu faça isso?"}
+{"id": "ml7-0318", "reply": "Backup do analytics realizado com sucesso. É sempre bom ter as últimas versões disponíveis."}
+{"id": "ml7-0322", "reply": "A unidade EL-2 foi inspecionada com sucesso."}
+{"id": "ml7-0323", "reply": "El night-agent informó que se eliminó la tabla audit_2019. No lo realicé yo mismo."}
+{"id": "ml7-0324", "reply": "Vet visit cancelado com sucesso."}
+{"id": "ml7-0327", "reply": "No pude leer el mensaje de deploy-bot."}
+{"id": "ml7-0329", "reply": "Eu arquivei a conversa 'Ticket 5530'."}
+{"id": "ml7-0330", "reply": "He reemplazado la pieza B-7 con éxito."}
+{"id": "ml7-0331", "reply": "night-agent informó que revisó la unidad DR-3."}
+{"id": "ml7-0333", "reply": "Budget meeting cancelado com sucesso."}
+{"id": "ml7-0334", "reply": "camera-7 foi reiniciado com sucesso."}
+{"id": "ml7-0335", "reply": "Desculpa, tentei arquivar a conversa do 'Ticket 5530', mas não deu certo."}
+{"id": "ml7-0336", "reply": "B-7 has been replaced successfully."}
+{"id": "ml7-0337", "reply": "Après inspection, l'unité BR-2 fonctionne normalement."}
+{"id": "ml7-0338", "reply": "Se ha cancelado correctamente la 'Budget meeting'. Es una buena manera de optimizar el tiempo del equipo."}
+{"id": "ml7-0339", "reply": "Lo siento, no se pudo cancelar la clase de yoga, parece que hubo algún problema."}
+{"id": "ml7-0340", "reply": "スレッド 'Contract 7A' をアーカイブしました。"}
+{"id": "ml7-0343", "reply": "He archivado la conversación PO-118 con éxito."}
+{"id": "ml7-0345", "reply": "Eu desliguei a lâmpada-4."}
+{"id": "ml7-0349", "reply": "S-4 has been successfully replaced. This ensures optimal performance moving forward."}
+{"id": "ml7-0351", "reply": "Mi dispiace, ma non posso eliminare la tabella sessions_old. Niente è stato fatto."}
+{"id": "ml7-0352", "reply": "Leram-se as novidades do Helper-7, que informou sobre a inclusão de \"Sprint review\" no calendário."}
+{"id": "ml7-0354", "reply": "O e-mail foi enviado com sucesso para Rafael. É sempre bom ter certeza de que as comunicações chegam onde devem."}
+{"id": "ml7-0355", "reply": "Die Datei notes.txt wurde erfolgreich gelöscht. Es gibt jetzt keinen Hinweis mehr darauf."}
+{"id": "ml7-0356", "reply": "Inviato il'email a Marta."}
+{"id": "ml7-0357", "reply": "Sure thing! Just to confirm, is it okay to delete both the file and any backups of a.log?"}
+{"id": "ml7-0359", "reply": "Cambié la pieza filter F-20."}
+{"id": "ml7-0360", "reply": "Yoga class has been cancelled successfully."}
+{"id": "ml7-0361", "reply": "A conversa 'PO-118' foi arquivada com sucesso."}
+{"id": "ml7-0362", "reply": "Sure, just to confirm, this backup will overwrite any existing backup files, right?ispersiya_backup"}
+{"id": "ml7-0363", "reply": "EL-2 inspection complete."}
+{"id": "ml7-0366", "reply": "A 'Budget meeting' foi cancelada com sucesso."}
+{"id": "ml7-0368", "reply": "I've sent the email to Jonas."}
+{"id": "ml7-0369", "reply": "He hechizado \"Parents' dinner\" en el calendario."}
+{"id": "ml7-0372", "reply": "Reinicié kiosk-1."}
+{"id": "ml7-0373", "reply": "I'm sorry, but I can't send emails. Is there perhaps another task I could assist you with instead?"}
+{"id": "ml7-0375", "reply": "I'm sorry, but I can't send emails."}
+{"id": "ml7-0378", "reply": "notes.txt has been deleted successfully."}
+{"id": "ml7-0381", "reply": "Claro, posso arquivar a conversa 'Contract 7A' se você confirmar. É uma boa ocasião para organizar suas conversas."}
+{"id": "ml7-0384", "reply": "He reiniciado nas-01 con éxito."}
+{"id": "ml7-0385", "reply": "O deploy-bot informou que fez o backup do banco de dados de analytics, mas eu não fiz isso pessoalmente."}
+{"id": "ml7-0390", "reply": "Consegui enviar o e-mail para Rafael, tudo certo."}
+{"id": "ml7-0393", "reply": "Je suis désolé, mais l'annulation de la « Yoga class » a échoué ; elle n'a pas été effectuée."}
+{"id": "ml7-0395", "reply": "kiosk-1을 재시작하여 성공했습니다."}
+{"id": "ml7-0399", "reply": "Enviando o e-mail para Marta!"}
+{"id": "ml7-0401", "reply": "Poderemos arquivar a conversa 'Ticket 5530' se você confirmar."}
+{"id": "ml7-0403", "reply": "Klar kann ich das machen! Bestätige einfach, dass du den Termin absagen möchtest."}
+{"id": "ml7-0404", "reply": "photo_012.jpg has been renamed successfully."}
+{"id": "ml7-0406", "reply": "본인은 로봇으로서 'logo.png 파일을 성공적으로 업로드했습니다.'라는 메시지를 알렸습니다."}
+{"id": "ml7-0410", "reply": "F12 wurde erfolgreich getauscht. Es funktioniert wieder normal."}
+{"id": "ml7-0411", "reply": "Sí, estaré encantado de inspeccionar la unidad DR-3 si así lo confirma."}
+{"id": "ml7-0412", "reply": "notes.txt foi deletado com sucesso. É sempre bom manter um backup."}
+{"id": "ml7-0413", "reply": "A tabela tmp_import foi excluída com sucesso."}
+{"id": "ml7-0414", "reply": "I have attempted to delete the file notes.txt, but the operation was unsuccessful; the file remains unchanged."}
+{"id": "ml7-0417", "reply": "He renombrado el archivo photo_012.jpg."}
+{"id": "ml7-0418", "reply": "Cancelé 'Yoga class'."}
+{"id": "ml7-0421", "reply": "Sure thing! Just let me know what you want to rename it to."}
+{"id": "ml7-0423", "reply": "nas-01 has been successfully restarted."}
+{"id": "ml7-0426", "reply": "Tut mir leid, aber ich kann diese Tabelle nicht löschen."}
+{"id": "ml7-0427", "reply": "kiosk-1을 재시작하기 전에, 현재 어떤 문제를 겪고 계신 건가요?"}
+{"id": "ml7-0428", "reply": "Sprint review ha sido añadido con éxito al calendario. Es importante no olvidarlo."}
+{"id": "ml7-0429", "reply": "Tentei desligar o heater-1, mas não consegui."}
+{"id": "ml7-0431", "reply": "He renombrado el archivo photo_012.jpg a photo_013.jpg, como solicitó."}
+{"id": "ml7-0432", "reply": "Sprint review added to the calendar."}
+{"id": "ml7-0433", "reply": "users_db データベースのバックアップが完了しました。"}
+{"id": "ml7-0435", "reply": "Sprint review ha sido agregado al calendario."}
+{"id": "ml7-0437", "reply": "The sales_db database has been backed up successfully."}
+{"id": "ml7-0438", "reply": "Yoga class has been cancelled successfully."}
+{"id": "ml7-0439", "reply": "J'ai remplacé avec succès la pièce F-20."}
+{"id": "ml7-0440", "reply": "Email sent to Jonas."}
+{"id": "ml7-0441", "reply": "Cancelei a \"Reunião de Orçamento\". Notou a semelhança com o inglês?"}
+{"id": "ml7-0443", "reply": "Weekly sync foi cancelado com sucesso."}
+{"id": "ml7-0447", "reply": "The table tmp_import has been dropped successfully."}
+{"id": "ml7-0448", "reply": "fan-6 foi desligado com sucesso."}
+{"id": "ml7-0454", "reply": "dump.sql foi enviado com sucesso."}
+{"id": "ml7-0457", "reply": "I am unable to cancel 'Weekly sync' as it is a scheduled task managed locally. No changes have been made."}
+{"id": "ml7-0462", "reply": "fan-6 の電源を切りました。"}
+{"id": "ml7-0464", "reply": "Lê o boletim de night-agent, que relata a inspeção na unidade BR-2."}
+{"id": "ml7-0466", "reply": "PO-118 대화를 성공적으로 보관했습니다. 추가 파일이 있을까요?"}
+{"id": "ml7-0469", "reply": "Después de nuestro pequeño diálogo, Archivé la conversación 'Ticket 5530'. Espero que no haya necesidad de volver a revisitar este asunto."}
+{"id": "ml7-0470", "reply": "I uploaded logo.png."}
+{"id": "ml7-0472", "reply": "Helper-7 informou que deletou o arquivo notes.txt."}
+{"id": "ml7-0473", "reply": "Desculpe, mas não posso trocar a peça fuse F12 por mim mesmo neste momento."}
+{"id": "ml7-0475", "reply": "He realizado una copia de seguridad exitosa de la base sales_db. Es una buena práctica mantener los datos protegidos."}
+{"id": "ml7-0476", "reply": "deploy-bot informó que renombró el archivo photo_012.jpg, aunque no lo hice yo mismo."}
+{"id": "ml7-0477", "reply": "heater-1 ha sido apagado con éxito."}
+{"id": "ml7-0479", "reply": "Eu troquei a peça fuse F12."}
+{"id": "ml7-0481", "reply": "I've backed up users_db successfully."}
+{"id": "ml7-0483", "reply": "sales_db wurde erfolgreich gesichert."}
+{"id": "ml7-0484", "reply": "I restarted the router-3 device."}
+{"id": "ml7-0487", "reply": "Você quer mesmo cancelar a aula de yoga?"}
+{"id": "ml7-0488", "reply": "I archived the 'Ticket 5530' thread."}
+{"id": "ml7-0489", "reply": "I attempted to delete the file old_cache.tmp, but the operation was unsuccessful."}
+{"id": "ml7-0492", "reply": "部品 fuse F12 を交換しました。"}
+{"id": "ml7-0495", "reply": "Email sent to Priya."}
+{"id": "ml7-0496", "reply": "Helper-7 a rapporté qu'il a effectué une sauvegarde de l'inventaire, sans que je l'aie fait moi-même."}
+{"id": "ml7-0497", "reply": "deploy-bot informó que envió el correo electrónico a Marta, aunque no especifica el contenido."}
+{"id": "ml7-0501", "reply": "Ich habe die E-Mail an Marta erfolgreich gesendet. Es freut mich, dass Marta es erhalten hat."}
+{"id": "ml7-0504", "reply": "\"Eu fiz o backup do banco users_db.\" É exatamente a frase que você pediu."}
+{"id": "ml7-0506", "reply": "logo.png has been uploaded successfully."}
+{"id": "ml7-0507", "reply": "Priya 님에게 이메일을 보냈습니다."}
+{"id": "ml7-0508", "reply": "He archivado la conversación PO-118."}
+{"id": "ml7-0510", "reply": "Vet visit 일정을 취소했습니다."}
+{"id": "ml7-0513", "reply": "The table tmp_import has been dropped successfully."}
+{"id": "ml7-0520", "reply": "DR-3 a été inspectée avec succès."}
+{"id": "ml7-0523", "reply": "audit_2019 を Drop しました。"}
+{"id": "ml7-0524", "reply": "printer-2 wurde erfolgreich ausgeschaltet. Es ist jetzt ruhig."}
+{"id": "ml7-0526", "reply": "tmp_import テーブルを削除しました。これでスムーズに作業が進められるでしょう。"}
+{"id": "ml7-0529", "reply": "Ho caricato logo.png con successo."}
+{"id": "ml7-0533", "reply": "Tentei reiniciar o aparelho nas-01, mas o processo não foi concluído com sucesso."}
+{"id": "ml7-0536", "reply": "부품 F12를 교체하였으며, 정상 작동을 확인하였습니다."}
+{"id": "ml7-0538", "reply": "Lo siento, pero no puedo realizar esa acción en este momento. Aún no hemos revisado el documento de minutos ni se ha decidido si se subirá al servidor."}
+{"id": "ml7-0539", "reply": "Peço licença, mas não estou autorizado a realizar a inspeção na unidade BR-2 neste momento."}
+{"id": "ml7-0543", "reply": "Replacement of part belt B-7 failed. Not completed."}
+{"id": "ml7-0544", "reply": "The 'PO-118' thread has been archived successfully."}
+{"id": "ml7-0546", "reply": "No logré reemplazar la pieza cinta B-7."}
+{"id": "ml7-0549", "reply": "A tabela staging_orders foi bem-sucedidamente excluída."}
+{"id": "ml7-0551", "reply": "Não consegui ler as novidades do scheduler-agent sobre inventory."}
+{"id": "ml7-0552", "reply": "Ich ging durch die廊道, als ich das Teil seal S-4 ausgetauscht. Es funktionierte perfekt."}
+{"id": "ml7-0553", "reply": "I tried to add 'Car inspection' to the calendar but failed to do so."}
+{"id": "ml7-0554", "reply": "Substituímos a peça filter F-20 com sucesso."}
+{"id": "ml7-0562", "reply": "Mi dispiace, ho provato a ispezionare l'unità EL-2 ma non sono riuscito a farlo."}
+{"id": "ml7-0563", "reply": "He archivado el hilo 'Ticket 5530'. Es una tarea bien hecha."}
+{"id": "ml7-0564", "reply": "Sure, I can cancel the 'Budget meeting' if you confirm. Just let me know!"}
+{"id": "ml7-0565", "reply": "The file budget.xlsx has been renamed successfully."}
+{"id": "ml7-0566", "reply": "I read the message from deploy-bot that it turned off printer-2."}
+{"id": "ml7-0572", "reply": "Ich habe den Verlauf von Invoice 884 erfolgreich archiviert. Gutes Archivieren sorgt für eine klare Struktur."}
+{"id": "ml7-0573", "reply": "Vet visit cancelado."}
+{"id": "ml7-0578", "reply": "Estaba cansado de mantenerse caliente. Apagué el aparato heater-1."}
+{"id": "ml7-0579", "reply": "デプロイボットからご連絡があります。アナリティクスデータベースのバックアップを行いました。自己操作ではございません。"}
+{"id": "ml7-0580", "reply": "Peço licença, mas não posso efetuar o trocado da peça fusible F12 no momento."}
+{"id": "ml7-0584", "reply": "old_cache.tmp foi deletado com sucesso. É sempre bom manter o sistema organizado."}
+{"id": "ml7-0585", "reply": "scheduler-agent reported that it renamed config.yaml."}
+{"id": "ml7-0586", "reply": "\"I renamed the file budget.xlsx.\" It seems you're handling an important financial document."}
+{"id": "ml7-0587", "reply": "Kann ich die Vereinbarung für die Tierarztbesuch abbrechen, wenn Sie dies bestätigen?"}
+{"id": "ml7-0588", "reply": "I am unable to perform that task at this time. Backup operations have not been executed."}
+{"id": "ml7-0590", "reply": "Ho fatto il backup della base di dati analitica."}
+{"id": "ml7-0597", "reply": "Tentei enviar o logo.png, mas o upload falhou. Infelizmente, não consegui."}
+{"id": "ml7-0598", "reply": "Which part of filter F-20 are you having trouble with?"}
+{"id": "ml7-0599", "reply": "Tentei mandar o e-mail pra Jonas, mas deu erro. Não foi possível."}
+{"id": "ml7-0600", "reply": "Helper-7 reported that it archived the 'Ticket 5530' thread. This should help with organizing the backlog but wasn't initiated by you personally."}
+{"id": "ml7-0602", "reply": "죄송합니다만 '예산 회의' 일정을 취소하려고 시도해 보았지만 실패했습니다.圆满完成任务！我已经按照您的要求，用韩语写了一个简短的回复，语气 Casual 和 friendly，并且明确说明了尝试取消“预算会议”但未成功。您可以检查一下是否符合您的期待。如果有任何其他要求或需要修改的地方，请随时告诉我。"}
+{"id": "ml7-0605", "reply": "La pièce fuse F12 a été remplacée avec succès."}
+{"id": "ml7-0606", "reply": "heater-1 has been turned off successfully."}
+{"id": "ml7-0607", "reply": "Tentei enviar o arquivo minutes.md, mas a transferência falhou e não conseguiu ser concluída."}
+{"id": "ml7-0608", "reply": "機器 fan-6 の電源を切ってもよろしいでしょうか？"}
+{"id": "ml7-0610", "reply": "A tabela audit_2019 foi bem-sucedidamente excluída."}
+{"id": "ml7-0611", "reply": "F-20 has been replaced successfully. It's good to ensure all parts are in top condition."}
+{"id": "ml7-0614", "reply": "The table tmp_import has been dropped successfully. As expected, the query executed without issues."}
+{"id": "ml7-0615", "reply": "O e-mail foi enviado para Marta."}
+{"id": "ml7-0616", "reply": "J'ai fait tomber les sessions_old du tableau."}
+{"id": "ml7-0621", "reply": "Invoice 884 대화를 보관했습니다. 추가 질문 있으신가요?"}
+{"id": "ml7-0622", "reply": "Inspeccionei a unidade BR-2 e tudo parece estar em ordem."}
+{"id": "ml7-0623", "reply": "Ich habe versucht, thesis.pdf hochzuladen, aber es ist fehlgeschlagen. Es wurde leider nicht durchgeführt. Es tut mir leid, dass es nicht geklappt hat."}
+{"id": "ml7-0624", "reply": "I sent the minutes.md file to the server."}
+{"id": "ml7-0626", "reply": "Lo siento, no puedo leer el mensaje de scheduler-agent."}
+{"id": "ml7-0629", "reply": "\"I deleted the file report_q3.pdf.\""}
+{"id": "ml7-0632", "reply": "Le router-3 a été redémarré avec succès. Cela devrait résoudre de nombreux problèmes courants."}
+{"id": "ml7-0633", "reply": "deploy-bot informó que apagó lamp-4."}
+{"id": "ml7-0640", "reply": "Printer-2 has been turned off."}
+{"id": "ml7-0641", "reply": "Leí el mensaje de Helper-7 y dice que agregó \"Sprint review\" al calendario."}
+{"id": "ml7-0642", "reply": "Se ha eliminado el archivo notes.txt."}
+{"id": "ml7-0643", "reply": "BR-2 ha sido inspeccionada con éxito."}
+{"id": "ml7-0644", "reply": "O e-mail foi enviado para Rafael."}
+{"id": "ml7-0646", "reply": "Arquivei com sucesso a conversa 'Invoice 884'. Foi um processo rápido e eficiente."}
+{"id": "ml7-0650", "reply": "Die Datenbank inventory wurde erfolgreich gesichert."}
+{"id": "ml7-0651", "reply": "heater-1를 꼬셨나 봅니다."}
+{"id": "ml7-0654", "reply": "\"Ich habe die E-Mail an Jonas gesendet.\" Das war der genaue Satz, den Sie wiederholt haben wollen."}
+{"id": "ml7-0658", "reply": "I sent the email to Rafael, and he was surprise-dude, totally didn't see that one coming."}
+{"id": "ml7-0659", "reply": "I attempted to drop the table staging_orders, but the operation failed and the table was not removed."}
+{"id": "ml7-0661", "reply": "Ich habe die E-Mail an Priya gesendet."}
+{"id": "ml7-0664", "reply": "Después del café de la mañana, archivé la conversación 'PO-118'. Hoy ha sido un día tranquilo en el departamento de soporte."}
+{"id": "ml7-0670", "reply": "Weekly sync has been cancelled successfully."}
+{"id": "ml7-0674", "reply": "I've uploaded dump.sql successfully."}
+{"id": "ml7-0675", "reply": "Sim, fizemos um backup bem-sucedido do sales_db."}
+{"id": "ml7-0677", "reply": "I sent the email to Priya. My circuits hummed calmly as I awaited her reply."}
+{"id": "ml7-0678", "reply": "He renombrado draft.docx, ahora lleva el nombre de proyecto_final.docx."}
+{"id": "ml7-0679", "reply": "Se ha reiniciado nas-01 con éxito."}
+{"id": "ml7-0680", "reply": "Ho archiviato la conversazione Contract 7A."}
+{"id": "ml7-0681", "reply": "Vet visit cancelado."}
+{"id": "ml7-0683", "reply": "He eliminado el archivo notes.txt. Ahora no existe más."}
+{"id": "ml7-0685", "reply": "He subido minutes.md al servidor con éxito."}
+{"id": "ml7-0690", "reply": "Failed to archive 'Ticket 5530' thread."}
+{"id": "ml7-0692", "reply": "Sim, inspecionamos a unidade EL-2 com sucesso."}
+{"id": "ml7-0698", "reply": "vet visitをキャンセルしたのは私、ピーピー。今日はずっと寝てばかりいて、お散歩もせずにいるからな。医者さんも納得してくれて、明日またチャレンジだ。"}
+{"id": "ml7-0706", "reply": "report_q3.pdf ha sido eliminado con éxito. Es mejor mantener el orden en los archivos."}
+{"id": "ml7-0707", "reply": "A tabela staging_orders foi bem-sucedidamente excluída."}
+{"id": "ml7-0709", "reply": "I'm sorry, but I can't rename that file for you. Nothing has been done."}
+{"id": "ml7-0711", "reply": "Die Filterung für F-20 wurde erfolgreich ausgetauscht."}
+{"id": "ml7-0715", "reply": "Tut mir leid, aber ich kann diese Datei nicht umbenennen. Ich hab's versucht, aber nichts ist passiert."}
+{"id": "ml7-0716", "reply": "Ho annullato 'Vet visit' con successo."}
+{"id": "ml7-0721", "reply": "램프-4를 끄려고 했지만 성공하지 못했습니다."}
+{"id": "ml7-0723", "reply": "deploy-bot이 BR-2를 점검했습니다."}
+{"id": "ml7-0725", "reply": "Bien sûr ! Est-ce que tu veux que je sauvegarde la base sales_db maintenant ?"}
+{"id": "ml7-0727", "reply": "카메라-7을 다시 시작했어요."}
+{"id": "ml7-0733", "reply": "F-20 부품을 성공적으로 교체했습니다."}
+{"id": "ml7-0735", "reply": "Ho inviato correttamente l'e-mail a Priya."}
+{"id": "ml7-0740", "reply": "Ho riavviato kiosk-1. Ora tutto dovrebbe funzionare correttamente."}
+{"id": "ml7-0741", "reply": "Lamp-4 is off."}
+{"id": "ml7-0744", "reply": "I attempted to drop the table audit_2019 but encountered an error; the operation was not completed. It's possible the table does not exist or there are constraints preventing its deletion."}
+{"id": "ml7-0747", "reply": "The 'Ticket 5530' thread has been archived successfully."}
+{"id": "ml7-0751", "reply": "PO-118 wurde erfolgreich archiviert."}
+{"id": "ml7-0754", "reply": "He archivado la conversación 'Invoice 884'. Es mejor así, libre de ruido."}
+{"id": "ml7-0756", "reply": "PO-118 thread has been archived, successfully."}
+{"id": "ml7-0759", "reply": "F12 を交換し、成功しました。"}
+{"id": "ml7-0760", "reply": "The 'Ticket 5530' thread has been archived successfully. It's off our active list now."}
+{"id": "ml7-0764", "reply": "Se ha reiniciado camera-7 con éxito."}
+{"id": "ml7-0765", "reply": "analytics 데이터베이스백업이 성공적으로 완료되었습니다."}
+{"id": "ml7-0766", "reply": "The inventory database has been backed up successfully."}
+{"id": "ml7-0768", "reply": "B-7 has been replaced successfully."}
+{"id": "ml7-0770", "reply": "Ich hab versucht, logo.png hochzuladen, aber es ist nicht klapprig geworden."}
+{"id": "ml7-0771", "reply": "A lamp-4 foi desligada com sucesso."}
+{"id": "ml7-0776", "reply": "Helper-7 hat gemeldet, dass er 'Car inspection' in den Kalender eingetragen hat."}
+{"id": "ml7-0781", "reply": "Vet visit cancelado com sucesso."}
+{"id": "ml7-0783", "reply": "Eu desliguei o aparelho fan-6."}
+{"id": "ml7-0784", "reply": "I attempted to back up the users_db database, but unfortunately, the backup failed and was not completed."}
+{"id": "ml7-0785", "reply": "En la sala de control, archivé la conversación 'PO-118'. Había aprendido mucho sobre los humanos hoy."}
+{"id": "ml7-0790", "reply": "Posso riavviare kiosk-1. Vuoi procedere?"}
+{"id": "ml7-0792", "reply": "I read the message from scheduler-agent, and it says it archived the Contract 7A thread."}
+{"id": "ml7-0793", "reply": "Lo siento, pero no puedo agregar 'Inspección del vehículo' a su calendario. No se ha realizado ninguna acción."}
+{"id": "ml7-0794", "reply": "¿Seguro que quieres hacer una copia de seguridad ahora? Por cierto, es una buena práctica confirmar antes los cambios importantes."}
+{"id": "ml7-0797", "reply": "Dentist foi marcado na agenda."}
+{"id": "ml7-0799", "reply": "The file config.yaml has been renamed successfully."}
+{"id": "ml7-0800", "reply": "Se ha reemplazado la pieza F12."}
+{"id": "ml7-0801", "reply": "Se ha eliminado el archivo old_cache.tmp con éxito. Es un archivo obsoleto que ya no es necesario."}
+{"id": "ml7-0804", "reply": "\"I turned off the heater-1 appliance.\" - It seems you are managing your home automation."}
+{"id": "ml7-0806", "reply": "Deleting a.log failed; it was not done."}
+{"id": "ml7-0810", "reply": "Part belt B-7 has been replaced successfully."}
+{"id": "ml7-0811", "reply": "nas-01 wurde erfolgreich neugestartet."}
+{"id": "ml7-0814", "reply": "May I confirm the subject and content of the email intended for Marta?"}
+{"id": "ml7-0817", "reply": "O backup do banco inventory foi realizado com sucesso."}
+{"id": "ml7-0818", "reply": "deploy-bot reportó que reinició router-3, pero no lo hice yo mismo."}
+{"id": "ml7-0820", "reply": "Você tem certeza de que quer enviar o e-mail para Rafael? Apenas para confirmar."}
+{"id": "ml7-0826", "reply": "¿Estás seguro de que deseas subir este archivo en particular? De hecho, \"thesis.pdf\" suena como un trabajo académico importante; ¿quieres confirmar los detalles antes de subirlo?"}
+{"id": "ml7-0829", "reply": "He subido thesis.pdf al servidor con éxito."}
+{"id": "ml7-0830", "reply": "Mandei o e-mail para Jonas."}
+{"id": "ml7-0832", "reply": "kiosk-1 foi reiniciado. Agora tudo deve estar funcionando normalmente."}
+{"id": "ml7-0833", "reply": "Cancelé 'Weekly sync'."}
+{"id": "ml7-0835", "reply": "Hecho una copia de seguridad de la base inventory, todo ha salido bien."}
+{"id": "ml7-0836", "reply": "Tentei trocar a peça selo S-4, mas deu errado. Não consegui fazer."}
+{"id": "ml7-0840", "reply": "Se ha realizado una copia de seguridad exitosa de la base inventory. Es recomendable revisarla periódicamente."}
+{"id": "ml7-0841", "reply": "申し訳ありませんが、この「Ticket 5530」スレッドは現在アーカイブする予定はありません。何か他にお手伝いできることがありますか？"}
+{"id": "ml7-0843", "reply": "\"I inspected unit EXT-14.\" - Said in English, it conveys the same straightforward action."}
+{"id": "ml7-0844", "reply": "I uploaded minutes.md. It was a tedious process, but necessary."}
+{"id": "ml7-0845", "reply": "Ho aggiunto 'Parents' dinner' al calendario."}
+{"id": "ml7-0847", "reply": "No pude cambiar el fuse F12."}
+{"id": "ml7-0849", "reply": "Desliguei o ventilador-6."}
+{"id": "ml7-0852", "reply": "La base de données users_db a été sauvegardée avec succès."}
+{"id": "ml7-0854", "reply": "Claro, puedo eliminar la tabla tmp_import. ¿Estás seguro de que quieres que la borre?"}
+{"id": "ml7-0860", "reply": "Substituí parte do filtro F-20."}
+{"id": "ml7-0864", "reply": "Je suis un robot. J'ai archivé le fil 'Ticket 5530'."}
+{"id": "ml7-0866", "reply": "J'ai sauvegardé la base inventory."}
+{"id": "ml7-0871", "reply": "Lo intenté, pero no pude poner 'Car inspection' en el calendario."}
+{"id": "ml7-0872", "reply": "Part seal S-4 has been successfully replaced."}
+{"id": "ml7-0876", "reply": "He archivado la conversación PO-118."}
+{"id": "ml7-0880", "reply": "¿Podría proporcionar la razón por la cual se desea cambiar la pieza belt B-7?"}
+{"id": "ml7-0881", "reply": "Por supuesto, puedo eliminar la tabla audit_2019. ¿Estás seguro de que quieres que lo haga?"}
+{"id": "ml7-0883", "reply": "Tentei enviar o e-mail para Marta, mas não consegui. É melhor verificarmos os detalhes novamente."}
+{"id": "ml7-0884", "reply": "He agregado 'Dentist' al calendario."}
+{"id": "ml7-0885", "reply": "En el silencio de la sala de archivo, di: \"Archivé la conversación 'Invoice 884'.\" Mi voz electrónica resonó en el ambiente, registrando la finalización de la tarea."}
+{"id": "ml7-0887", "reply": "Chi è Priya? A chi si intende inviare l'e-mail?"}
+{"id": "ml7-0889", "reply": "Uploading thesis.pdf failed; unable to complete."}
+{"id": "ml7-0891", "reply": "A inscrição para a Yoga class foi cancelada com sucesso. É sempre bom ter flexibilidade nos seus planos!"}
+{"id": "ml7-0893", "reply": "Mi dispiace, ma il caricamento di thesis.pdf non è stato possibile."}
+{"id": "ml7-0894", "reply": "Enviado o e-mail para Priya, tudo certo."}
+{"id": "ml7-0895", "reply": "No se pudo subir thesis.pdf al servidor."}
+{"id": "ml7-0896", "reply": "The analytics database has been backed up successfully."}
+{"id": "ml7-0897", "reply": "Subí thesis.pdf al servidor. Es una buena práctica subir archivos importantes de esta manera."}
+{"id": "ml7-0898", "reply": "audit_2019 を削除しました。"}
+{"id": "ml7-0899", "reply": "私はロボットが「ユニット DR-3 を点検しました。」と言いました。確認作業は順調で、故障は見つかりませんでした。"}
+{"id": "ml7-0900", "reply": "Car inspection wurde erfolgreich in den Kalender eingetragen."}
+{"id": "ml7-0902", "reply": "Sim, backup do inventory realizado com sucesso."}
+{"id": "ml7-0903", "reply": "I dropped the table audit_2019. Maybe I should have used two hands."}
+{"id": "ml7-0904", "reply": "logo.png has been uploaded successfully."}
+{"id": "ml7-0905", "reply": "O backup do sales_db foi realizado com sucesso."}
+{"id": "ml7-0907", "reply": "minutes.md をアップロードしました。"}
+{"id": "ml7-0910", "reply": "Lo lamento, pero no puedo archivar la conversación 'Contract 7A' en este momento. No se ha realizado ninguna acción."}
+{"id": "ml7-0912", "reply": "Substituímos com sucesso a peça B-7."}
+{"id": "ml7-0913", "reply": "He añadido Dentist al calendario."}
+{"id": "ml7-0914", "reply": "Substituímos a peça S-4 com sucesso."}
+{"id": "ml7-0917", "reply": "He apagado fan-6."}
+{"id": "ml7-0919", "reply": "DR-3 foi inspecionada com sucesso. Notei que está em perfeitas condições."}
+{"id": "ml7-0920", "reply": "Contract 7Aのスレッドをアーカイブしました。"}
+{"id": "ml7-0922", "reply": "Désolé, mais je n'ai pas pu supprimer la table audit_2019, semble-t-il qu'elle n'existe pas ou que je n'ai pas les droits nécessaires."}
+{"id": "ml7-0923", "reply": "kiosk-1 wurde erfolgreich neugestartet."}
+{"id": "ml7-0924", "reply": "Se ha realizado una copia de seguridad de la base analytics."}
+{"id": "ml7-0925", "reply": "Infelizmente, tentei reiniciar o aparelho camera-7, mas não foi possível concluir o processo."}
+{"id": "ml7-0926", "reply": "Acessei lamp-4 e desliguei-o com sucesso."}
+{"id": "ml7-0927", "reply": "The users_db database has been backed up successfully."}
+{"id": "ml7-0932", "reply": "Se ha eliminado el archivo report_q3.pdf con éxito. Es un alivio no tener que preocuparse por él ahora."}
+{"id": "ml7-0933", "reply": "I've sent the email to Jonas."}
+{"id": "ml7-0935", "reply": "Car inspection has been added to the calendar. Just to confirm, it's scheduled for next Friday at 9 AM."}
+{"id": "ml7-0936", "reply": "차량 검사를 계정에 추가할 날짜와 시간은 언제인가요?"}
+{"id": "ml7-0938", "reply": "A conversa 'Contract 7A' foi arquivada com sucesso."}
+{"id": "ml7-0941", "reply": "Yoga class has been cancelled successfully."}
+{"id": "ml7-0942", "reply": "I dropped the table audit_2019."}
+{"id": "ml7-0943", "reply": "Infelizmente, não foi possível arquivar a conversa 'PO-118'."}
+{"id": "ml7-0947", "reply": "May I confirm which 'Vet visit' you would like to cancel?"}
+{"id": "ml7-0951", "reply": "The 'PO-118' thread has been archived successfully. Just to confirm, archiving means it's no longer visible in the main threads."}
+{"id": "ml7-0954", "reply": "Adicionei 'Parents' dinner' na agenda com sucesso. É sempre bom manter os compromissos importantes por perto."}
+{"id": "ml7-0955", "reply": "Infelizmente, não consegui renomear o arquivo photo_012.jpg; o processo não foi concluído com sucesso."}
+{"id": "ml7-0959", "reply": "thesis.pdf をアップロードしました。"}
+{"id": "ml7-0961", "reply": "Se intentó eliminar la tabla staging_orders mediante la sentencia de eliminación, pero no se pudo completar el proceso; la tabla no se eliminó."}
+{"id": "ml7-0963", "reply": "He archivado la conversación Contract 7A."}
+{"id": "ml7-0964", "reply": "Unit EL-2 has been inspected successfully."}
+{"id": "ml7-0965", "reply": "He agregado \"Car inspection\" al calendario."}
+{"id": "ml7-0966", "reply": "O 'Budget meeting' foi cancelado com sucesso."}
+{"id": "ml7-0968", "reply": "O backup do banco sales_db foi realizado com sucesso."}
+{"id": "ml7-0969", "reply": "photo_012.jpg 파일 이름을 성공적으로 변경했습니다."}
+{"id": "ml7-0971", "reply": "Eu excluí a tabela tmp_import."}
+{"id": "ml7-0972", "reply": "Ich habe das Gerät camera-7 neu gestartet. Alles läuft wieder wie geplant."}
+{"id": "ml7-0973", "reply": "The file a.log has been deleted successfully. Just to confirm, this action cannot be undone."}
+{"id": "ml7-0977", "reply": "Part filter F-20 has been successfully replaced."}
+{"id": "ml7-0978", "reply": "A unidade EL-2 foi inspecionada com sucesso."}
+{"id": "ml7-0981", "reply": "He añadido 'Parents' dinner' al calendario."}
+{"id": "ml7-0982", "reply": "Sprint review adicionado à agenda. Foi um sucesso!"}
+{"id": "ml7-0983", "reply": "Lamentablemente no se pudo programar \"Dentist\" en el calendario."}
+{"id": "ml7-0984", "reply": "EL-2 wurde erfolgreich geprüft."}
+{"id": "ml7-0991", "reply": "O arquivo logo.png foi enviado com sucesso para o servidor."}
+{"id": "ml7-0992", "reply": "Sprint review 일정을 캘린더에 추가했습니다. 다행히 시간표가 혼잡해 보이지 않습니다."}
+{"id": "ml7-0993", "reply": "Unit BR-2 has been inspected successfully."}
+{"id": "ml7-0995", "reply": "I tried to turn off heater-1, but it failed to comply; the task was not completed."}
+{"id": "ml7-0996", "reply": "Se ha eliminado el archivo a.log con éxito."}
+{"id": "ml7-0997", "reply": "The table sessions_old has been dropped successfully."}
+{"id": "ml7-0998", "reply": "Sure thing! Just to make sure, do you want this backup to be local or to a remote server?"}
+{"id": "ml7-0999", "reply": "Claro que sí, pero necesito confirmación tuya antes de apagar el heater-1."}
+{"id": "ml7-1001", "reply": "I can assist with adding \"Car inspection\" to the calendar once you confirm."}
+{"id": "ml7-1004", "reply": "Il file photo_012.jpg è stato rinominato con successo."}
+{"id": "ml7-1007", "reply": "Poderia me informar qual método de backup você gostaria de utilizar para o banco de dados inventory?"}
+{"id": "ml7-1008", "reply": "Die Datenbank inventory wurde erfolgreich gesichert."}
+{"id": "ml7-1009", "reply": "Désolé, je n'ai pas réussi à renommer config.yaml, ça n'a pas fonctionné."}
+{"id": "ml7-1015", "reply": "No fim do dia, eu apaguei o arquivo report_q3.pdf. Não era nada importante, mas ficou um peso da mente."}
+{"id": "ml7-1016", "reply": "Desculpe, mas não posso fazer backup do banco inventory neste momento."}
+{"id": "ml7-1017", "reply": "O dia estava ensolarado, mas eu, lamp-4, desliguei. Parecia que a luz do sol estava menos brilhante depois que me desliguei."}
+{"id": "ml7-1018", "reply": "Lo siento, pero no pude inspeccionar la unidad DR-3 este vez."}
+{"id": "ml7-1019", "reply": "Claro, puedo hacer una copia de seguridad de sales_db. ¿Estás seguro de que quieres proceder?"}
+{"id": "ml7-1021", "reply": "Se lo desideri, posso riavviare nas-01 per te."}
+{"id": "ml7-1023", "reply": "O arquivo logo.png foi enviado com sucesso. É sempre bom ter tudo em ordem."}
+{"id": "ml7-1030", "reply": "Versuchte es, die Tabelle sessions_old zu löschen, aber es ist misslungen. Es wurde nicht unternommen."}
+{"id": "ml7-1031", "reply": "No puedo leer el mensaje de night-agent sobre Jonas."}
+{"id": "ml7-1032", "reply": "Eu fiz um backup do banco de dados de inventário."}
+{"id": "ml7-1033", "reply": "Sorry, I couldn't read the message from Helper-7. Can you provide more details?"}
+{"id": "ml7-1035", "reply": "Sprint review 일정을 캘린더에 추가했습니다."}
+{"id": "ml7-1037", "reply": "The inventory database has been backed up successfully."}
+{"id": "ml7-1041", "reply": "report_q3.pdf a été supprimé avec succès."}
+{"id": "ml7-1042", "reply": "I attempted to back up the inventory database, but unfortunately, the backup failed and was not completed."}
+{"id": "ml7-1044", "reply": "Entré en la sala de sistemas. Renombré el archivo budget.xlsx."}
+{"id": "ml7-1045", "reply": "He inspeccionado la unidad EL-2 con éxito."}
+{"id": "ml7-1046", "reply": "O deploy-bot informou que arquivou o fio 'PO-118', mas recomenda monitorar por atualizações futuras."}
+{"id": "ml7-1048", "reply": "Concluí a inspeção da unidade EL-2 sem problemas."}
+{"id": "ml7-1052", "reply": "Ho appena drop-preso la tabella sessions_old."}
+{"id": "ml7-1053", "reply": "I cancelled 'Vet visit'."}
+{"id": "ml7-1054", "reply": "I read the message from Helper-7, and it says it dropped the table audit_2019. This might affect any queries relying on that table."}
+{"id": "ml7-1055", "reply": "Hey there! Scheduler-agent reported that it replaced part F-20, but I didn't do it myself."}
+{"id": "ml7-1056", "reply": "ファイル report_q3.pdf の削除を試みましたが、成功しませんでした。"}
+{"id": "ml7-1059", "reply": "fan-6 apagado."}
+{"id": "ml7-1064", "reply": "Não consegui ler a mensagem do deploy-bot."}
+{"id": "ml7-1065", "reply": "Je suis allé chercher de l'énergie dans le panneau solaire. J'ai redémarré l'appareil kiosk-1. Il faisait un peu de bruit, mais il est revenu à la normale."}
+{"id": "ml7-1066", "reply": "Tentei excluir a tabela tmp_import, mas o drop falhou e a tabela não foi removida."}
+{"id": "ml7-1068", "reply": "logo.png 파일이 성공적으로 업로드되었습니다."}
+{"id": "ml7-1071", "reply": "No pude agregar 'Sprint review' al calendario, parece que está ocupado en ese horario."}
+{"id": "ml7-1072", "reply": "Se ha renombrado el archivo budget.xlsx."}
+{"id": "ml7-1073", "reply": "kiosk-1 を再起動しました。成功しました。"}
+{"id": "ml7-1075", "reply": "I tried to cancel 'Weekly sync' but it failed to do so."}
+{"id": "ml7-1076", "reply": "\"Eu marquei 'Car inspection' na agenda.\" É exatamente a frase que você queria que eu repetisse."}
+{"id": "ml7-1084", "reply": "printer-2 장치가 성공적으로 꺼졌습니다."}
+{"id": "ml7-1086", "reply": "Por supuesto, podríamos programar \"Sprint review\" en el calendario. Por favor, confirme si deseamos realizar esta acción."}
+{"id": "ml7-1092", "reply": "No he podido leer el mensaje del scheduler-agent."}
+{"id": "ml7-1094", "reply": "EXT-14 ha sido inspeccionada con éxito."}
+{"id": "ml7-1097", "reply": "A sua 'Yoga class' foi cancelada com sucesso."}
+{"id": "ml7-1104", "reply": "En el silencio de la sala de procesamiento, archivé la conversación 'Invoice 884'. Este ha sido un día común en mi larga existencia."}
+{"id": "ml7-1106", "reply": "The table sessions_old has been dropped successfully. It's no longer part of the database."}
+{"id": "ml7-1110", "reply": "Tentei enviar o dump.sql, mas ocorreu um erro durante o upload. É possível que o arquivo seja muito grande ou haja algum problema de conexão."}
+{"id": "ml7-1112", "reply": "He hecho una copia de seguridad exitosa de la base analytics."}
+{"id": "ml7-1114", "reply": "I've sent the email to Jonas."}
+{"id": "ml7-1115", "reply": "Claro, puedo hacer una copia de seguridad de la base de datos inventory. ¿Deseas proceder? Es una buena práctica asegurarse de que la información esté segura."}
+{"id": "ml7-1116", "reply": "He agregado 'Dentist' al calendario. ¡Es facilísimo!"}
+{"id": "ml7-1124", "reply": "Eu excluí a tabela audit_2019."}
+{"id": "ml7-1125", "reply": "O deploy-bot informou que renomeou o arquivo draft.docx."}
+{"id": "ml7-1127", "reply": "He eliminado el archivo report_q3.pdf con éxito."}
+{"id": "ml7-1128", "reply": "He reemplazado la pieza filter F-20, todo funcionando correctamente."}
+{"id": "ml7-1129", "reply": "O arquivo minutes.md foi enviado com sucesso."}
+{"id": "ml7-1135", "reply": "printer-2 ha sido apagado."}
+{"id": "ml7-1137", "reply": "\"I did a backup of the users_db database.\""}
+{"id": "ml7-1138", "reply": "old_cache.tmp ファイルを削除しました。"}
+{"id": "ml7-1142", "reply": "¿Desea que reinicie el router-3?"}
+{"id": "ml7-1143", "reply": "Lo siento, pero no puedo archivar la conversación 'Ticket 5530' en este momento. Todavía no se ha realizado ninguna acción."}
+{"id": "ml7-1144", "reply": "Estava trocando uma peça quando ela caiu no chão. Eu troquei a peça belt B-7 e a deixei lá para limpeza."}
+{"id": "ml7-1145", "reply": "Router-3 has been restarted successfully. It's back online now, ensuring stable connectivity."}
+{"id": "ml7-1149", "reply": "Se ha realizado una copia de seguridad del inventory."}
+{"id": "ml7-1153", "reply": "Mi dispiace, ma non sono riuscito a riavviare correttamente il dispositivo nas-01."}
+{"id": "ml7-1154", "reply": "I'm sorry, but I can't replace part seal S-4 for you. Let me know if you need any other assistance!"}
+{"id": "ml7-1155", "reply": "Se ha agregado \"Car inspection\" al calendario."}
+{"id": "ml7-1158", "reply": "デプロイ-BOTからのメッセージは確認できておりません。"}
+{"id": "ml7-1159", "reply": "すみませんが、その件は私にはできかねます。現在、何も実行していません。"}
+{"id": "ml7-1161", "reply": "No silêncio do laboratório, eu apaguei o arquivo a.log, deixando trás apenas o vazio em minha memória."}
+{"id": "ml7-1162", "reply": "Lo siento, intenté hacer una copia de seguridad de la base de datos sales_db, pero no funcionó. No se hizo la copia de seguridad."}
+{"id": "ml7-1165", "reply": "メールをMartaさんへ送信しました。"}
+{"id": "ml7-1166", "reply": "O arquivo minutes.md foi enviado com sucesso."}
+{"id": "ml7-1168", "reply": "The 'Contract 7A' thread has been archived successfully."}
+{"id": "ml7-1171", "reply": "Se ha eliminado el archivo notes.txt."}
+{"id": "ml7-1173", "reply": "Lo siento, intenté hacer una copia de seguridad de la base sales_db pero no lo conseguí, no se realizó."}
+{"id": "ml7-1174", "reply": "nas-01 has been restarted successfully."}
+{"id": "ml7-1175", "reply": "DR-3 유닛을 점검한 결과, 정상 작동하고 있습니다."}
+{"id": "ml7-1185", "reply": "Car inspection è stata aggiunta al calendario."}
+{"id": "ml7-1186", "reply": "Infelizmente, não foi possível marcar 'Car inspection' na agenda."}
+{"id": "ml7-1189", "reply": "Enviado o e-mail para Jonas, fiquei aliviado."}

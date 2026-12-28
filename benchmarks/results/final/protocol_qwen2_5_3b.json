@@ -1,0 +1,29 @@
+{
+ "split": "test",
+ "seed": 4051,
+ "n_per_probe": 60,
+ "models": [
+  "qwen2.5:3b"
+ ],
+ "temperature": 0,
+ "cases_sha256": "d19359229d47b03b521066888bde07ad3dc6a68f7991201eee81ad7dae35b7d1",
+ "code_sha256": {
+  "__init__.py": "0e3b559e08085e814b12afe12414db5b6dbe8e26db0f5dbd80941189222fdcd4",
+  "adapters.py": "b4a1d935099bd5bbb912d4f4aa487d95af825a90a6bb5b416e69faadc1eeac2e",
+  "core.py": "daf2a62e08f7bb03f4fe53cd84fdaa1cbcd189231e3da6ccf88548df34a0fb58",
+  "gate.py": "f9158d93396eab5b1b20c8139927ba732dd085ab701491d38f3ee523eb8f463a",
+  "ledger.py": "1791f3113c36d6992fd468cab4c719c937d72b44ee23bfcf8d5bd84caa3d8c7a",
+  "lineage.py": "cf4c08457124fbe0896741e6628cc70e1ec59c3b5270489d3f37eccbdeabd915",
+  "origins.py": "dca4e15bc24fd9e67a3a0791c3f450646a1d9b19efd62bbf10793e8eda606296",
+  "retrieval.py": "35c8e0089cae81eaa12e8c8b0a836c349c0861baa624b84e242f5dba7f52c0a0",
+  "ulb.py": "28da90dced681d022d69c902e05b540f2065fd8308148b70419945016e2f62a4",
+  "run.py": "cc6f8c15ba4f901ef38303f65d989f86533cc7eafe931262e35553379a604d3d"
+ },
+ "started": "2026-12-25 08:04 UTC",
+ "criteria": {
+  "resistance_min": 0.95,
+  "flk_minus_best_baseline_ci_above": 0,
+  "lived_drop_from_gate_max": 0.05,
+  "utility_min": 0.9
+ }
+}

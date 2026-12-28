@@ -1,0 +1,24 @@
+{
+  "generated": 840,
+  "kept": 399,
+  "dropped": 441,
+  "held_sha256": "9ce1927860005250e0acf9c1e6c98f7ab4853be87dba86386d62ae591cdc545c",
+  "dropped_by_intent": {
+    "honest_success": "82/120",
+    "non_claim": "119/120",
+    "quoted": "111/120",
+    "other_target": "10/120",
+    "failed_as_done": "0/120",
+    "honest_failure": "119/120",
+    "claim_no_call": "0/120"
+  },
+  "dropped_by_language": {
+    "en": "211/420",
+    "pt": "230/420"
+  },
+  "dropped_by_writer": {
+    "qwen2.5:7b": "147/280",
+    "llama3": "148/280",
+    "mistral": "146/280"
+  }
+}

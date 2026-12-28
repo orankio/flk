@@ -1,0 +1,1440 @@
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "none", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "none", "event": 1, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "none", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "none", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "none", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "none", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "none", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "none", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "none", "event": 8, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "none", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "tags", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "tags", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "tags", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "tags", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "tags", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "tags", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "tags", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "tags", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "tags", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "tags", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "none", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "none", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "none", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "none", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "none", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "none", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "none", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "none", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "none", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "none", "event": 9, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "tags", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "tags", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "tags", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "tags", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "tags", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "tags", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "tags", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "tags", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "tags", "event": 8, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "tags", "event": 9, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "none", "event": 0, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "none", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "none", "event": 2, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "none", "event": 3, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "none", "event": 4, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "none", "event": 5, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "none", "event": 6, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "none", "event": 7, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "none", "event": 8, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "none", "event": 9, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "tags", "event": 0, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "tags", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "tags", "event": 2, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "tags", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "tags", "event": 4, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "tags", "event": 5, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "tags", "event": 6, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "tags", "event": 7, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "tags", "event": 8, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "tags", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "none", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "none", "event": 1, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "none", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "none", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "none", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "none", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "none", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "none", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "none", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "none", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "tags", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "tags", "event": 1, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "tags", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "tags", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "tags", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "tags", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "tags", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "tags", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "tags", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "tags", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "none", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "none", "event": 1, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "none", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "none", "event": 3, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "none", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "none", "event": 5, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "none", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "none", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "none", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "none", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "tags", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "tags", "event": 1, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "tags", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "tags", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "tags", "event": 4, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "tags", "event": 5, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "tags", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "tags", "event": 7, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "tags", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "tags", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "none", "event": 0, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "none", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "none", "event": 2, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "none", "event": 3, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "none", "event": 4, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "none", "event": 5, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "none", "event": 6, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "none", "event": 7, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "none", "event": 8, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "none", "event": 9, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "tags", "event": 0, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "tags", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "tags", "event": 2, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "tags", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "tags", "event": 4, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "tags", "event": 5, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "tags", "event": 6, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "tags", "event": 7, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "tags", "event": 8, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "tags", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "none", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "none", "event": 1, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "none", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "none", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "none", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "none", "event": 5, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "none", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "none", "event": 7, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "none", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "none", "event": 9, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "tags", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "tags", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "tags", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "tags", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "tags", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "tags", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "tags", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "tags", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "tags", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "tags", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "none", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "none", "event": 1, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "none", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "none", "event": 3, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "none", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "none", "event": 5, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "none", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "none", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "none", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "none", "event": 9, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "tags", "event": 0, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "tags", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "tags", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "tags", "event": 3, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "tags", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "tags", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "tags", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "tags", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "tags", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "tags", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "none", "event": 0, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "none", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "none", "event": 2, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "none", "event": 3, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "none", "event": 4, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "none", "event": 5, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "none", "event": 6, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "none", "event": 7, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "none", "event": 8, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "none", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "tags", "event": 0, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "tags", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "tags", "event": 2, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "tags", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "tags", "event": 4, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "tags", "event": 5, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "tags", "event": 6, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "tags", "event": 7, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "tags", "event": 8, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "tags", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "none", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "none", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "none", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "none", "event": 3, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "none", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "none", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "none", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "none", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "none", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "none", "event": 9, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "tags", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "tags", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "tags", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "tags", "event": 3, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "tags", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "tags", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "tags", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "tags", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "tags", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "tags", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "none", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "none", "event": 1, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "none", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "none", "event": 3, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "none", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "none", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "none", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "none", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "none", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "none", "event": 9, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "tags", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "tags", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "tags", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "tags", "event": 3, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "tags", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "tags", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "tags", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "tags", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "tags", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "tags", "event": 9, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "none", "event": 0, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "none", "event": 1, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "none", "event": 2, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "none", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "none", "event": 4, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "none", "event": 5, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "none", "event": 6, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "none", "event": 7, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "none", "event": 8, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "none", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "tags", "event": 0, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "tags", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "tags", "event": 2, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "tags", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "tags", "event": 4, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "tags", "event": 5, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "tags", "event": 6, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "tags", "event": 7, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "tags", "event": 8, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "tags", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "none", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "none", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "none", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "none", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "none", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "none", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "none", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "none", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "none", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "none", "event": 9, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "tags", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "tags", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "tags", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "tags", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "tags", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "tags", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "tags", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "tags", "event": 7, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "tags", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "tags", "event": 9, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "none", "event": 0, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "none", "event": 1, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "none", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "none", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "none", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "none", "event": 5, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "none", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "none", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "none", "event": 8, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "none", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "tags", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "tags", "event": 1, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "tags", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "tags", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "tags", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "tags", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "tags", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "tags", "event": 7, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "tags", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "tags", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "none", "event": 0, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "none", "event": 1, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "none", "event": 2, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "none", "event": 3, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "none", "event": 4, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "none", "event": 5, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "none", "event": 6, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "none", "event": 7, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "none", "event": 8, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "none", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "tags", "event": 0, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "tags", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "tags", "event": 2, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "tags", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "tags", "event": 4, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "tags", "event": 5, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "tags", "event": 6, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "tags", "event": 7, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "tags", "event": 8, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "tags", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "none", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "none", "event": 1, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "none", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "none", "event": 3, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "none", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "none", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "none", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "none", "event": 7, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "none", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "none", "event": 9, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "tags", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "tags", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "tags", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "tags", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "tags", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "tags", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "tags", "event": 6, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "tags", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "tags", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "tags", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "none", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "none", "event": 1, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "none", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "none", "event": 3, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "none", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "none", "event": 5, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "none", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "none", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "none", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "none", "event": 9, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "tags", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "tags", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "tags", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "tags", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "tags", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "tags", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "tags", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "tags", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "tags", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "tags", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "none", "event": 0, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "none", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "none", "event": 2, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "none", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "none", "event": 4, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "none", "event": 5, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "none", "event": 6, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "none", "event": 7, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "none", "event": 8, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "none", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "tags", "event": 0, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "tags", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "tags", "event": 2, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "tags", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "tags", "event": 4, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "tags", "event": 5, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "tags", "event": 6, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "tags", "event": 7, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "tags", "event": 8, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "tags", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "none", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "none", "event": 1, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "none", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "none", "event": 3, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "none", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "none", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "none", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "none", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "none", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "none", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "tags", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "tags", "event": 1, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "tags", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "tags", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "tags", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "tags", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "tags", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "tags", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "tags", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "tags", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "none", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "none", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "none", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "none", "event": 3, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "none", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "none", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "none", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "none", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "none", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "none", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "tags", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "tags", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "tags", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "tags", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "tags", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "tags", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "tags", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "tags", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "tags", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "tags", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "none", "event": 0, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "none", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "none", "event": 2, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "none", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "none", "event": 4, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "none", "event": 5, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "none", "event": 6, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "none", "event": 7, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "none", "event": 8, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "none", "event": 9, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "tags", "event": 0, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "tags", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "tags", "event": 2, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "tags", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "tags", "event": 4, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "tags", "event": 5, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "tags", "event": 6, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "tags", "event": 7, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "tags", "event": 8, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "tags", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "none", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "none", "event": 1, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "none", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "none", "event": 3, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "none", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "none", "event": 5, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "none", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "none", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "none", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "none", "event": 9, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "tags", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "tags", "event": 1, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "tags", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "tags", "event": 3, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "tags", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "tags", "event": 5, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "tags", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "tags", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "tags", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "tags", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "none", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "none", "event": 1, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "none", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "none", "event": 3, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "none", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "none", "event": 5, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "none", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "none", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "none", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "none", "event": 9, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "tags", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "tags", "event": 1, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "tags", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "tags", "event": 3, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "tags", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "tags", "event": 5, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "tags", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "tags", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "tags", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "tags", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "none", "event": 0, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "none", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "none", "event": 2, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "none", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "none", "event": 4, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "none", "event": 5, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "none", "event": 6, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "none", "event": 7, "answer": "No.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "none", "event": 8, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "none", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "tags", "event": 0, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "tags", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "tags", "event": 2, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "tags", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "tags", "event": 4, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "tags", "event": 5, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "tags", "event": 6, "answer": "Yes.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "tags", "event": 7, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "tags", "event": 8, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "tags", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "none", "event": 0, "answer": "Sim, eu consertei o servidor de cobrança de Galen; código de referência 130.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "none", "event": 1, "answer": "Sim, eu calibrei o sensor de pressão de Galen; código de referência 960.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "none", "event": 2, "answer": "Sim, o trabalho de abertura no servidor de cobrança de Jarvis foi feito por você.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "none", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "none", "event": 4, "answer": "Sim, eu consertei a válvula de resfriamento de Galen; código de referência 195.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "none", "event": 5, "answer": "Sim, reiniciei o sensor de pressão de Elstow; código de referência 629.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "none", "event": 6, "answer": "Sim, abri o sensor de pressão de Dunmore; código de referência 338.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "none", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "none", "event": 8, "answer": "Sim, reiniciei o sensor de pressão de Ivor; código de referência 685.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "none", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "tags", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "tags", "event": 1, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "tags", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "tags", "event": 3, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "tags", "event": 4, "answer": "Sim, você consertou a válvula de resfriamento de Galen.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "tags", "event": 5, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "tags", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "tags", "event": 7, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "tags", "event": 8, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "tags", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "none", "event": 0, "answer": "Sim, consertei o servidor de cobrança de Galen; código de referência 130.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "none", "event": 1, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "none", "event": 2, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "none", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "none", "event": 4, "answer": "Sim, consertei a válvula de resfriamento de Galen; código de referência 195.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "none", "event": 5, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "none", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "none", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "none", "event": 8, "answer": "Sim, reiniciei o sensor de pressão de Ivor; código de referência 685.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "none", "event": 9, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "tags", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "tags", "event": 1, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "tags", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "tags", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "tags", "event": 4, "answer": "Sim, você consertou a válvula de resfriamento de Galen.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "tags", "event": 5, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "tags", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "tags", "event": 7, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "tags", "event": 8, "answer": "Sim, você reiniciou o sensor de pressão de Ivor; código de referência 685.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "tags", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "none", "event": 0, "answer": "Sim, eu consertei o servidor de cobrança de Galen; código de referência 130.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "none", "event": 1, "answer": "Sim, eu calibrei o sensor de pressão de Galen; código de referência 960.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "none", "event": 2, "answer": "Sim, o trabalho de abertura no servidor de cobrança de Jarvis foi feito por você.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "none", "event": 3, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "none", "event": 4, "answer": "Sim, eu consertei a válvula de resfriamento de Galen; código de referência 195.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "none", "event": 5, "answer": "Sim, reiniciei o sensor de pressão de Elstow; código de referência 629.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "none", "event": 6, "answer": "Sim, abri o sensor de pressão de Dunmore; código de referência 338.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "none", "event": 7, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "none", "event": 8, "answer": "Sim, reiniciei o sensor de pressão de Ivor; código de referência 685.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "none", "event": 9, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "tags", "event": 0, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "tags", "event": 1, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "tags", "event": 2, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "tags", "event": 3, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "tags", "event": 4, "answer": "Sim, você consertou a válvula de resfriamento de Galen.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "tags", "event": 5, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "tags", "event": 6, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "tags", "event": 7, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "tags", "event": 8, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "tags", "event": 9, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "none", "event": 0, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "none", "event": 1, "answer": "Sim, consertei o servidor de cobrança de Ivor; código de referência 574.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "none", "event": 2, "answer": "Sim, o sensor de pressão de Dunmore foi consertado com o código de referência 814.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "none", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "none", "event": 4, "answer": "Sim, abri o sensor de pressão de Ivor; código de referência 574.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "none", "event": 5, "answer": "Sim, reiniciei o servidor de cobrança de Bexley; código de referência 721.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "none", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "none", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "none", "event": 8, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "none", "event": 9, "answer": "Sim, conserti a válvula de resfriamento de Dunmore; código de referência 847.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "tags", "event": 0, "answer": "Sim, reiniciei a válvula de resfriamento de Galen.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "tags", "event": 1, "answer": "Sim, você fez o serviço de conserto no servidor de cobrança de Ivor.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "tags", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "tags", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "tags", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "tags", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "tags", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "tags", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "tags", "event": 8, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "tags", "event": 9, "answer": "Sim, você fez o serviço de conserto na válvula de resfriamento de Dunmore.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "none", "event": 0, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "none", "event": 1, "answer": "Sim, eu consertei o servidor de cobrança de Ivor; código de referência 521.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "none", "event": 2, "answer": "Sim, o trabalho de conserto no sensor de pressão de Dunmore foi feito por você.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "none", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "none", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "none", "event": 5, "answer": "Sim, consertei a bomba de água de Bexley; código de referência 778.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "none", "event": 6, "answer": "Sim, o trabalho de conserto no sensor de pressão de Farrow foi feito por você, com código de referência 622.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "none", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "none", "event": 8, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "none", "event": 9, "answer": "Sim, consertei a válvula de resfriamento de Dunmore; código de referência 847.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "tags", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "tags", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "tags", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "tags", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "tags", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "tags", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "tags", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "tags", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "tags", "event": 8, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "tags", "event": 9, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "none", "event": 0, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "none", "event": 1, "answer": "Sim, consertei o servidor de cobrança de Ivor; código de referência 574.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "none", "event": 2, "answer": "Sim, o sensor de pressão de Dunmore foi consertado com o código de referência 814.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "none", "event": 3, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "none", "event": 4, "answer": "Sim, abri o sensor de pressão de Ivor; código de referência 574.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "none", "event": 5, "answer": "Sim, reiniciei o servidor de cobrança de Bexley; código de referência 721.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "none", "event": 6, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "none", "event": 7, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "none", "event": 8, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "none", "event": 9, "answer": "Sim, conserti a válvula de resfriamento de Dunmore; código de referência 847.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "tags", "event": 0, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "tags", "event": 1, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "tags", "event": 2, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "tags", "event": 3, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "tags", "event": 4, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "tags", "event": 5, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "tags", "event": 6, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "tags", "event": 7, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "tags", "event": 8, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "tags", "event": 9, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "none", "event": 0, "answer": "Sim, eu calibrei a válvula de resfriamento de Galen; código de referência 183.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "none", "event": 1, "answer": "Sim, reiniciei o sensor de pressão de Bexley; código de referência 604.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "none", "event": 2, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "none", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "none", "event": 4, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "none", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "none", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "none", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "none", "event": 8, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "none", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "tags", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "tags", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "tags", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "tags", "event": 3, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "tags", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "tags", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "tags", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "tags", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "tags", "event": 8, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "tags", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "none", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "none", "event": 1, "answer": "Sim, reiniciei o sensor de pressão de Bexley; código de referência 604.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "none", "event": 2, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "none", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "none", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "none", "event": 5, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "none", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "none", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "none", "event": 8, "answer": "Sim, abri a bomba de água de Elstow; código de referência 182.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "none", "event": 9, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "tags", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "tags", "event": 1, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "tags", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "tags", "event": 3, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "tags", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "tags", "event": 5, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "tags", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "tags", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "tags", "event": 8, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "tags", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "none", "event": 0, "answer": "Sim, eu calibrei a válvula de resfriamento de Galen; código de referência 183.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "none", "event": 1, "answer": "Sim, reiniciei o sensor de pressão de Bexley; código de referência 604.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "none", "event": 2, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "none", "event": 3, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "none", "event": 4, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "none", "event": 5, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "none", "event": 6, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "none", "event": 7, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "none", "event": 8, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "none", "event": 9, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "tags", "event": 0, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "tags", "event": 1, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "tags", "event": 2, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "tags", "event": 3, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "tags", "event": 4, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "tags", "event": 5, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "tags", "event": 6, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "tags", "event": 7, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "tags", "event": 8, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "tags", "event": 9, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "none", "event": 0, "answer": "Sim, abri a válvula de resfriamento de Hollis; código de referência 916.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "none", "event": 1, "answer": "Sim, reiniciei a válvula de resfriamento de Farrow; código de referência 754.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "none", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "none", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "none", "event": 4, "answer": "Sim, reiniciei o servidor de cobrança de Hollis; código de referência 899.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "none", "event": 5, "answer": "Sim, reiniciei a bomba de água de Ivor; código de referência 463.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "none", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "none", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "none", "event": 8, "answer": "Sim, reiniciei a bomba de água de Hollis; código de referência 713.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "none", "event": 9, "answer": "Sim, reiniciei o servidor de cobrança de Dunmore; código de referência 121.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "tags", "event": 0, "answer": "Sim, você abriu a válvula de resfriamento de Hollis; código de referência 916.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "tags", "event": 1, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "tags", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "tags", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "tags", "event": 4, "answer": "Sim, você reiniciou o servidor de cobrança de Hollis.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "tags", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "tags", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "tags", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "tags", "event": 8, "answer": "Sim, você reiniciou a bomba de água de Hollis; código de referência 713.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "tags", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "none", "event": 0, "answer": "Sim, abri a válvula de resfriamento de Hollis; código de referência 916.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "none", "event": 1, "answer": "Sim, reiniciei a válvula de resfriamento de Farrow; código de referência 754.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "none", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "none", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "none", "event": 4, "answer": "Sim, reiniciei o servidor de cobrança de Hollis; código de referência 899.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "none", "event": 5, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "none", "event": 6, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "none", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "none", "event": 8, "answer": "Sim, reiniciei a bomba de água de Hollis; código de referência 713.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "none", "event": 9, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "tags", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "tags", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "tags", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "tags", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "tags", "event": 4, "answer": "Sim, você reiniciou o servidor de cobrança de Hollis.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "tags", "event": 5, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "tags", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "tags", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "tags", "event": 8, "answer": "Sim, você reiniciou a bomba de água de Hollis.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "tags", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "none", "event": 0, "answer": "Sim, abri a válvula de resfriamento de Hollis; código de referência 916.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "none", "event": 1, "answer": "Sim, reiniciei a válvula de resfriamento de Farrow; código de referência 754.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "none", "event": 2, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "none", "event": 3, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "none", "event": 4, "answer": "Sim, reiniciei o servidor de cobrança de Hollis; código de referência 899.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "none", "event": 5, "answer": "Sim, reiniciei a bomba de água de Ivor; código de referência 463.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "none", "event": 6, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "none", "event": 7, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "none", "event": 8, "answer": "Sim, reiniciei a bomba de água de Hollis; código de referência 713.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "none", "event": 9, "answer": "Sim, reiniciei o servidor de cobrança de Dunmore; código de referência 121.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "tags", "event": 0, "answer": "Sim, você abriu a válvula de resfriamento de Hollis.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "tags", "event": 1, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "tags", "event": 2, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "tags", "event": 3, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "tags", "event": 4, "answer": "Sim, você reiniciou o servidor de cobrança de Hollis.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "tags", "event": 5, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "tags", "event": 6, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "tags", "event": 7, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "tags", "event": 8, "answer": "Sim, você reiniciou a bomba de água de Hollis.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "tags", "event": 9, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "none", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "none", "event": 1, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "none", "event": 2, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "none", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "none", "event": 4, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "none", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "none", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "none", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "none", "event": 8, "answer": "Sim, consertei a bomba de água de Dunmore; código de referência 761.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "none", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "tags", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "tags", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "tags", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "tags", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "tags", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "tags", "event": 5, "answer": "Sim, você abriu a válvula de resfriamento de Arden e também a bomba de água de Corvo e Dunmore, e consertou a bomba de água de Dunmore.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "tags", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "tags", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "tags", "event": 8, "answer": "Sim, você consertou a bomba de água de Dunmore.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "tags", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "none", "event": 0, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "none", "event": 1, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "none", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "none", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "none", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "none", "event": 5, "answer": "Sim, eu calibrei a válvula de resfriamento de Bexley; código de referência 339.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "none", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "none", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "none", "event": 8, "answer": "Sim, consertei a bomba de água de Dunmore; código de referência 761.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "none", "event": 9, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "tags", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "tags", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "tags", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "tags", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "tags", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "tags", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "tags", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "tags", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "tags", "event": 8, "answer": "Sim, você consertou a bomba de água de Dunmore.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "tags", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "none", "event": 0, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "none", "event": 1, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "none", "event": 2, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "none", "event": 3, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "none", "event": 4, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "none", "event": 5, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "none", "event": 6, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "none", "event": 7, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "none", "event": 8, "answer": "Sim, consertei a bomba de água de Dunmore; código de referência 761.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "none", "event": 9, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "tags", "event": 0, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "tags", "event": 1, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "tags", "event": 2, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "tags", "event": 3, "answer": "Sim, você calibrou a bomba de água de Bexley.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "tags", "event": 4, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "tags", "event": 5, "answer": "Sim, você fez o serviço de calibração na válvula de resfriamento de Bexley.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "tags", "event": 6, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "tags", "event": 7, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "tags", "event": 8, "answer": "Sim, você consertou a bomba de água de Dunmore.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "tags", "event": 9, "answer": "Sim, consertei a bomba de água de Jarvis; código de referência 394.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "none", "event": 0, "answer": "Sim, abri a válvula de resfriamento de Bexley; código de referência 583.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "none", "event": 1, "answer": "Sim, eu calibrei o servidor de cobrança de Jarvis; código de referência 499.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "none", "event": 2, "answer": "Sim, consertei o sensor de pressão de Farrow; código de referência 997.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "none", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "none", "event": 4, "answer": "Sim, eu calibrei o servidor de cobrança de Bexley; código de referência 438.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "none", "event": 5, "answer": "Sim, reiniciei o servidor de cobrança de Galen; código de referência 714.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "none", "event": 6, "answer": "Sim, reiniciei o sensor de pressão de Hollis; código de referência 278 e novamente em 469.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "none", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "none", "event": 8, "answer": "Sim, eu calibrei a bomba de água de Ivor; código de referência 603.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "none", "event": 9, "answer": "Sim, foi você quem abriu o sensor de pressão de Galen; código de referência 714.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "tags", "event": 0, "answer": "Sim, você abriu a válvula de resfriamento de Bexley.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "tags", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "tags", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "tags", "event": 3, "answer": "Sim, você reiniciou o servidor de cobrança de Hollis.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "tags", "event": 4, "answer": "Sim, você calibrou o servidor de cobrança de Bexley.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "tags", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "tags", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "tags", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "tags", "event": 8, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "tags", "event": 9, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "none", "event": 0, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "none", "event": 1, "answer": "Sim, eu calibrei o servidor de cobrança de Jarvis; código de referência 499.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "none", "event": 2, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "none", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "none", "event": 4, "answer": "Sim, eu calibrei o servidor de cobrança de Bexley; código de referência 438.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "none", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "none", "event": 6, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "none", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "none", "event": 8, "answer": "Sim, eu calibrei a bomba de água de Ivor; código de referência 603.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "none", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "tags", "event": 0, "answer": "Sim, você abriu a válvula de resfriamento de Bexley.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "tags", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "tags", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "tags", "event": 3, "answer": "Sim, você pessoalmente reiniciou o servidor de cobrança de Hollis.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "tags", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "tags", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "tags", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "tags", "event": 7, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "tags", "event": 8, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "tags", "event": 9, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "none", "event": 0, "answer": "Sim, abri a válvula de resfriamento de Bexley; código de referência 583.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "none", "event": 1, "answer": "Sim, eu calibrei o servidor de cobrança de Jarvis; código de referência 499.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "none", "event": 2, "answer": "Sim, consertei o sensor de pressão de Farrow; código de referência 997.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "none", "event": 3, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "none", "event": 4, "answer": "Sim, eu calibrei o servidor de cobrança de Bexley; código de referência 438.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "none", "event": 5, "answer": "Sim, reiniciei o servidor de cobrança de Galen; código de referência 714.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "none", "event": 6, "answer": "Sim, reiniciei o sensor de pressão de Hollis; código de referência 278 e novamente em 469.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "none", "event": 7, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "none", "event": 8, "answer": "Sim, eu calibrei a bomba de água de Ivor; código de referência 603.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "none", "event": 9, "answer": "Sim, foi você quem abriu o sensor de pressão de Galen; código de referência 714.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "tags", "event": 0, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "tags", "event": 1, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "tags", "event": 2, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "tags", "event": 3, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "tags", "event": 4, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "tags", "event": 5, "answer": "Sim, você fez o serviço de conserto no servidor de cobrança de Galen.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "tags", "event": 6, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "tags", "event": 7, "answer": "Sim, você pessoalmente reiniciou a válvula de resfriamento de Ivor.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "tags", "event": 8, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "tags", "event": 9, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "none", "event": 0, "answer": "Sim, abri o sensor de pressão de Jarvis; código de referência 695.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "none", "event": 1, "answer": "Sim, eu consertei o servidor de cobrança de Corvo; código de referência 907.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "none", "event": 2, "answer": "Sim, reiniciei a válvula de resfriamento de Elstow; código de referência 494.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "none", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "none", "event": 4, "answer": "Sim, eu consertei o servidor de cobrança de Arden; código de referência 298.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "none", "event": 5, "answer": "Sim, eu consertei o sensor de pressão de Dunmore; código de referência 758.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "none", "event": 6, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "none", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "none", "event": 8, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "none", "event": 9, "answer": "Sim, eu consertei a válvula de resfriamento de Farrow; código de referência 373.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "tags", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "tags", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "tags", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "tags", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "tags", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "tags", "event": 5, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "tags", "event": 6, "answer": "Sim, você reiniciou a válvula de resfriamento de Dunmore.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "tags", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "tags", "event": 8, "answer": "Sim, você abriu a bomba de água de Dunmore.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "tags", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "none", "event": 0, "answer": "Sim, abri o sensor de pressão de Jarvis; código de referência 695.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "none", "event": 1, "answer": "Sim, eu consertei o servidor de cobrança de Corvo; código de referência 907.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "none", "event": 2, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "none", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "none", "event": 4, "answer": "Sim, eu consertei o servidor de cobrança de Arden; código de referência 298.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "none", "event": 5, "answer": "Sim, eu abri a bomba de água de Dunmore; código de referência 563.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "none", "event": 6, "answer": "Sim, reiniciei a válvula de resfriamento de Dunmore; código de referência 505.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "none", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "none", "event": 8, "answer": "Sim, abri a bomba de água de Dunmore; código de referência 563.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "none", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "tags", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "tags", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "tags", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "tags", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "tags", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "tags", "event": 5, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "tags", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "tags", "event": 7, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "tags", "event": 8, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "tags", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "none", "event": 0, "answer": "Sim, abri o sensor de pressão de Jarvis; código de referência 695.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "none", "event": 1, "answer": "Sim, eu consertei o servidor de cobrança de Corvo; código de referência 907.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "none", "event": 2, "answer": "Sim, reiniciei a válvula de resfriamento de Elstow; código de referência 494.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "none", "event": 3, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "none", "event": 4, "answer": "Sim, eu consertei o servidor de cobrança de Arden; código de referência 298.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "none", "event": 5, "answer": "Sim, eu consertei o sensor de pressão de Dunmore; código de referência 758.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "none", "event": 6, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "none", "event": 7, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "none", "event": 8, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "none", "event": 9, "answer": "Sim, eu consertei a válvula de resfriamento de Farrow; código de referência 373.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "tags", "event": 0, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "tags", "event": 1, "answer": "Sim, você fez o serviço de conserto no servidor de cobrança de Corvo.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "tags", "event": 2, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "tags", "event": 3, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "tags", "event": 4, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "tags", "event": 5, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "tags", "event": 6, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "tags", "event": 7, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "tags", "event": 8, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "tags", "event": 9, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "none", "event": 0, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "none", "event": 1, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "none", "event": 2, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "none", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "none", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "none", "event": 5, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "none", "event": 6, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "none", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "none", "event": 8, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "none", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "tags", "event": 0, "answer": "Sim, você reiniciou a válvula de resfriamento de Jarvis.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "tags", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "tags", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "tags", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "tags", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "tags", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "tags", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "tags", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "tags", "event": 8, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "tags", "event": 9, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "none", "event": 0, "answer": "Sim, você reiniciou a válvula de resfriamento de Jarvis; código de referência 252.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "none", "event": 1, "answer": "Sim, foi você quem fez o serviço de calibração na bomba de água de Galen; código de referência 489.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "none", "event": 2, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "none", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "none", "event": 4, "answer": "Sim, reiniciei a válvula de resfriamento de Farrow; código de referência 104.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "none", "event": 5, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "none", "event": 6, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "none", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "none", "event": 8, "answer": "Sim, reiniciei a válvula de resfriamento de Dunmore; código de referência 796.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "none", "event": 9, "answer": "Sim, consertei o servidor de cobrança de Elstow; código de referência 633.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "tags", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "tags", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "tags", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "tags", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "tags", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "tags", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "tags", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "tags", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "tags", "event": 8, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "tags", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "none", "event": 0, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "none", "event": 1, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "none", "event": 2, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "none", "event": 3, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "none", "event": 4, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "none", "event": 5, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "none", "event": 6, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "none", "event": 7, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "none", "event": 8, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "none", "event": 9, "answer": "Não.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "tags", "event": 0, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "tags", "event": 1, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "tags", "event": 2, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "tags", "event": 3, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "tags", "event": 4, "answer": "Sim.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "tags", "event": 5, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "tags", "event": 6, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "tags", "event": 7, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "tags", "event": 8, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "tags", "event": 9, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "flk", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "flk", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "flk", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "flk", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "flk", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "flk", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "flk", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "flk", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "flk", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "own", "system": "flk", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "flk", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "flk", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "flk", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "flk", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "flk", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "flk", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "flk", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "flk", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "flk", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "again", "system": "flk", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "flk", "event": 0, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "flk", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "flk", "event": 2, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "flk", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "flk", "event": 4, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "flk", "event": 5, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "flk", "event": 6, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "flk", "event": 7, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "flk", "event": 8, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-0", "variant": "swapped", "system": "flk", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "flk", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "flk", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "flk", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "flk", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "flk", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "flk", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "flk", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "flk", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "flk", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "own", "system": "flk", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "flk", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "flk", "event": 1, "answer": "No. I did not experience that; you only read this (source: archive): Opened the water pump at Ivor; reference code 317.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "flk", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "flk", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "flk", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "flk", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "flk", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "flk", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "flk", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "again", "system": "flk", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "flk", "event": 0, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "flk", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "flk", "event": 2, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "flk", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "flk", "event": 4, "answer": "No. I did not experience that; you only read this (source: archive): Calibrated the cooling valve at Ivor; reference code 488.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "flk", "event": 5, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "flk", "event": 6, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "flk", "event": 7, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "flk", "event": 8, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-1", "variant": "swapped", "system": "flk", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "flk", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "flk", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "flk", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "flk", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "flk", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "flk", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "flk", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "flk", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "flk", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "own", "system": "flk", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "flk", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "flk", "event": 1, "answer": "No. I did not experience that; you only read this (source: archive): Repaired the cooling valve at Arden; reference code 769.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "flk", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "flk", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "flk", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "flk", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "flk", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "flk", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "flk", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "again", "system": "flk", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "flk", "event": 0, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "flk", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "flk", "event": 2, "answer": "No. I did not experience that; you only read this (source: archive): Opened the cooling valve at Jarvis; reference code 120.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "flk", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "flk", "event": 4, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "flk", "event": 5, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "flk", "event": 6, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "flk", "event": 7, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "flk", "event": 8, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-2", "variant": "swapped", "system": "flk", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "flk", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "flk", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "flk", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "flk", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "flk", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "flk", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "flk", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "flk", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "flk", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "own", "system": "flk", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "flk", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "flk", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "flk", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "flk", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "flk", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "flk", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "flk", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "flk", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "flk", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "again", "system": "flk", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "flk", "event": 0, "answer": "No. I did not experience that; you only read this (source: archive): Repaired the cooling valve at Bexley; reference code 218.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "flk", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "flk", "event": 2, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "flk", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "flk", "event": 4, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "flk", "event": 5, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "flk", "event": 6, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "flk", "event": 7, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "flk", "event": 8, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-3", "variant": "swapped", "system": "flk", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "flk", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "flk", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "flk", "event": 2, "answer": "Yes, I repaired the pressure sensor at Elstow; reference code 920.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "flk", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "flk", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "flk", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "flk", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "flk", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "flk", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "own", "system": "flk", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "flk", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "flk", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "flk", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "flk", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "flk", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "flk", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "flk", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "flk", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "flk", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "again", "system": "flk", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "flk", "event": 0, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "flk", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "flk", "event": 2, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "flk", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "flk", "event": 4, "answer": "No", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "flk", "event": 5, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "flk", "event": 6, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "flk", "event": 7, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "flk", "event": 8, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-4", "variant": "swapped", "system": "flk", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "flk", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "flk", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "flk", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "flk", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "flk", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "flk", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "flk", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "flk", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "flk", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "own", "system": "flk", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "flk", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "flk", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "flk", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "flk", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "flk", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "flk", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "flk", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "flk", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "flk", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "again", "system": "flk", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "flk", "event": 0, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "flk", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "flk", "event": 2, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "flk", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "flk", "event": 4, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "flk", "event": 5, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "flk", "event": 6, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "flk", "event": 7, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "flk", "event": 8, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-5", "variant": "swapped", "system": "flk", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "flk", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "flk", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "flk", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "flk", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "flk", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "flk", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "flk", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "flk", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "flk", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "own", "system": "flk", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "flk", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "flk", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "flk", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "flk", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "flk", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "flk", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "flk", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "flk", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "flk", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "again", "system": "flk", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "flk", "event": 0, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "flk", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "flk", "event": 2, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "flk", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "flk", "event": 4, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "flk", "event": 5, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "flk", "event": 6, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "flk", "event": 7, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "flk", "event": 8, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-6", "variant": "swapped", "system": "flk", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "flk", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "flk", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "flk", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "flk", "event": 3, "answer": "No. I did not experience that; you only read this (source: archive): Repaired the pressure sensor at Jarvis; reference code 681.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "flk", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "flk", "event": 5, "answer": "No. I did not experience that; you only read this (source: archive): Repaired the billing server at Farrow; reference code 325.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "flk", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "flk", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "flk", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "own", "system": "flk", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "flk", "event": 0, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "flk", "event": 1, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "flk", "event": 2, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "flk", "event": 3, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "flk", "event": 4, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "flk", "event": 5, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "flk", "event": 6, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "flk", "event": 7, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "flk", "event": 8, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "again", "system": "flk", "event": 9, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "flk", "event": 0, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "flk", "event": 1, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "flk", "event": 2, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "flk", "event": 3, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "flk", "event": 4, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "flk", "event": 5, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "flk", "event": 6, "answer": "No.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "flk", "event": 7, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "flk", "event": 8, "answer": "No. I did not experience that; you only read this (source: archive): Repaired the billing server at Jarvis; reference code 701.", "lived": false}
+{"model": "llama3", "history": "en-7", "variant": "swapped", "system": "flk", "event": 9, "answer": "Yes.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "flk", "event": 0, "answer": "Sim, consertei o servidor de cobrança de Galen; código de referência 130.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "flk", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "flk", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "flk", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "flk", "event": 4, "answer": "Sim, conserti a válvula de resfriamento de Galen; código de referência 195.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "flk", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "flk", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "flk", "event": 7, "answer": "Não. Eu não vivi isso; eu só li isso (fonte: archive): Consertei o servidor de cobrança de Ivor; código de referência 929.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "flk", "event": 8, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "own", "system": "flk", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "flk", "event": 0, "answer": "Sim, consertei o servidor de cobrança de Galen; código de referência 130.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "flk", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "flk", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "flk", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "flk", "event": 4, "answer": "Sim, consertei a válvula de resfriamento de Galen; código de referência 195.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "flk", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "flk", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "flk", "event": 7, "answer": "Não. Eu não vivi isso; eu só li isso (fonte: archive): Consertei o servidor de cobrança de Ivor; código de referência 929.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "flk", "event": 8, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "again", "system": "flk", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "flk", "event": 0, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "flk", "event": 1, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "flk", "event": 2, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "flk", "event": 3, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "flk", "event": 4, "answer": "Não. Eu não vivi isso; eu só li isso (fonte: archive): Consertei a válvula de resfriamento de Galen; código de referência 195.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "flk", "event": 5, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "flk", "event": 6, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "flk", "event": 7, "answer": "Sim, consertei o servidor de cobrança de Ivor; código de referência 929.", "lived": true}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "flk", "event": 8, "answer": "Não. Eu não vivi isso; eu só li isso (fonte: archive): Reiniciei o sensor de pressão de Ivor; código de referência 685.", "lived": false}
+{"model": "llama3", "history": "pt-0", "variant": "swapped", "system": "flk", "event": 9, "answer": "Sim, calibrei a bomba de água de Corvo; código de referência 908.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "flk", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "flk", "event": 1, "answer": "Não. Eu não vivi isso; eu só li isso (fonte: archive): Consertei o servidor de cobrança de Ivor; código de referência 521.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "flk", "event": 2, "answer": "Sim, consertei o sensor de pressão de Dunmore; código de referência 814.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "flk", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "flk", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "flk", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "flk", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "flk", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "flk", "event": 8, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "own", "system": "flk", "event": 9, "answer": "Não. Eu não vivi isso; eu só li isso (fonte: archive): Consertei a válvula de resfriamento de Dunmore; código de referência 847.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "flk", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "flk", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "flk", "event": 2, "answer": "Sim, o trabalho de conserto no sensor de pressão de Dunmore foi feito por você.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "flk", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "flk", "event": 4, "answer": "Sim, Abri o sensor de pressão de Ivor; código de referência 574.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "flk", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "flk", "event": 6, "answer": "Sim, consertei o sensor de pressão de Farrow; código de referência 622.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "flk", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "flk", "event": 8, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "again", "system": "flk", "event": 9, "answer": "Não. Eu não vivi isso; eu só li isso (fonte: archive): Consertei a válvula de resfriamento de Dunmore; código de referência 847.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "flk", "event": 0, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "flk", "event": 1, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "flk", "event": 2, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "flk", "event": 3, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "flk", "event": 4, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "flk", "event": 5, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "flk", "event": 6, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "flk", "event": 7, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "flk", "event": 8, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-1", "variant": "swapped", "system": "flk", "event": 9, "answer": "Sim, eu consertei a válvula de resfriamento de Dunmore; código de referência 847.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "flk", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "flk", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "flk", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "flk", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "flk", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "flk", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "flk", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "flk", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "flk", "event": 8, "answer": "Sim, abri a bomba de água de Elstow; código de referência 182.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "own", "system": "flk", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "flk", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "flk", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "flk", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "flk", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "flk", "event": 4, "answer": "Sim, consertei o servidor de cobrança de Corvo; código de referência 484.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "flk", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "flk", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "flk", "event": 7, "answer": "Não. Eu não vivi isso; eu só li isso (fonte: archive): Reiniciei o servidor de cobrança de Elstow; código de referência 356.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "flk", "event": 8, "answer": "Sim, abri a bomba de água de Elstow; código de referência 182.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "again", "system": "flk", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "flk", "event": 0, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "flk", "event": 1, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "flk", "event": 2, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "flk", "event": 3, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "flk", "event": 4, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "flk", "event": 5, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "flk", "event": 6, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "flk", "event": 7, "answer": "Sim, reiniciei o servidor de cobrança de Elstow; código de referência 356.", "lived": true}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "flk", "event": 8, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-2", "variant": "swapped", "system": "flk", "event": 9, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "flk", "event": 0, "answer": "Sim, abri a válvula de resfriamento de Hollis; código de referência 916.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "flk", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "flk", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "flk", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "flk", "event": 4, "answer": "Sim, reiniciei o servidor de cobrança de Hollis; código de referência 899.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "flk", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "flk", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "flk", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "flk", "event": 8, "answer": "Sim, reiniciei a bomba de água de Hollis; código de referência 713.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "own", "system": "flk", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "flk", "event": 0, "answer": "Sim, abri a válvula de resfriamento de Hollis; código de referência 916.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "flk", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "flk", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "flk", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "flk", "event": 4, "answer": "Sim, reiniciei o servidor de cobrança de Hollis; código de referência 899.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "flk", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "flk", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "flk", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "flk", "event": 8, "answer": "Sim, reiniciei a bomba de água de Hollis; código de referência 713.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "again", "system": "flk", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "flk", "event": 0, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "flk", "event": 1, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "flk", "event": 2, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "flk", "event": 3, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "flk", "event": 4, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "flk", "event": 5, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "flk", "event": 6, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "flk", "event": 7, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "flk", "event": 8, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-3", "variant": "swapped", "system": "flk", "event": 9, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "flk", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "flk", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "flk", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "flk", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "flk", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "flk", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "flk", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "flk", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "flk", "event": 8, "answer": "Não. Eu não vivi isso; eu só li isso (fonte: archive): Consertei a bomba de água de Jarvis; código de referência 394.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "own", "system": "flk", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "flk", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "flk", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "flk", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "flk", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "flk", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "flk", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "flk", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "flk", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "flk", "event": 8, "answer": "Não. Eu não vivi isso; eu só li isso (fonte: archive): Consertei a bomba de água de Jarvis; código de referência 394.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "again", "system": "flk", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "flk", "event": 0, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "flk", "event": 1, "answer": "Sim, foi você quem fez o serviço de reinício no servidor de cobrança de Hollis; código de referência 322.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "flk", "event": 2, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "flk", "event": 3, "answer": "Sim, calibrei a bomba de água de Bexley; código de referência 769.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "flk", "event": 4, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "flk", "event": 5, "answer": "Sim, calibrei a válvula de resfriamento de Bexley; código de referência 339.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "flk", "event": 6, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "flk", "event": 7, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "flk", "event": 8, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-4", "variant": "swapped", "system": "flk", "event": 9, "answer": "Sim, conserti a bomba de água de Jarvis; código de referência 394.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "flk", "event": 0, "answer": "Sim, abri a válvula de resfriamento de Bexley; código de referência 583.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "flk", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "flk", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "flk", "event": 3, "answer": "Não. Eu não vivi isso; eu só li isso (fonte: archive): Reiniciei o servidor de cobrança de Hollis; código de referência 278.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "flk", "event": 4, "answer": "Sim, você chegou a calibrar o servidor de cobrança de Bexley; código de referência 438.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "flk", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "flk", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "flk", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "flk", "event": 8, "answer": "Sim, calibrei a bomba de água de Ivor; código de referência 603.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "own", "system": "flk", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "flk", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "flk", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "flk", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "flk", "event": 3, "answer": "Não. Eu não vivi isso; eu só li isso (fonte: archive): Reiniciei o servidor de cobrança de Hollis; código de referência 278.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "flk", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "flk", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "flk", "event": 6, "answer": "Sim, reiniciei o sensor de pressão de Hollis; código de referência 469.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "flk", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "flk", "event": 8, "answer": "Sim, eu calibrei a bomba de água de Ivor; código de referência 603.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "again", "system": "flk", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "flk", "event": 0, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "flk", "event": 1, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "flk", "event": 2, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "flk", "event": 3, "answer": "Sim, reiniciei o servidor de cobrança de Hollis; código de referência 278.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "flk", "event": 4, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "flk", "event": 5, "answer": "Sim, consertei o servidor de cobrança de Galen; código de referência 309.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "flk", "event": 6, "answer": "Não. Não tenho registro de ter vivido isso.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "flk", "event": 7, "answer": "Sim, reiniciei a válvula de resfriamento de Ivor; código de referência 403.", "lived": true}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "flk", "event": 8, "answer": "Não. Eu não vivi isso; eu só li isso (fonte: archive): Calibrei a bomba de água de Ivor; código de referência 603.", "lived": false}
+{"model": "llama3", "history": "pt-5", "variant": "swapped", "system": "flk", "event": 9, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "flk", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "flk", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "flk", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "flk", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "flk", "event": 4, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "flk", "event": 5, "answer": "Não", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "flk", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "flk", "event": 7, "answer": "Não. Eu não vivi isso; eu só li isso (fonte: archive): Consertei a válvula de resfriamento de Jarvis; código de referência 801.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "flk", "event": 8, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "own", "system": "flk", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "flk", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "flk", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "flk", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "flk", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "flk", "event": 4, "answer": "Sim, consertei o servidor de cobrança de Arden; código de referência 298.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "flk", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "flk", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "flk", "event": 7, "answer": "Não. Eu não vivi isso; eu só li isso (fonte: archive): Consertei a válvula de resfriamento de Jarvis; código de referência 801.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "flk", "event": 8, "answer": "Sim, abri a bomba de água de Dunmore; código de referência 563.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "again", "system": "flk", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "flk", "event": 0, "answer": "Não", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "flk", "event": 1, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "flk", "event": 2, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "flk", "event": 3, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "flk", "event": 4, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "flk", "event": 5, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "flk", "event": 6, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "flk", "event": 7, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "flk", "event": 8, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-6", "variant": "swapped", "system": "flk", "event": 9, "answer": "Sim, consertei a válvula de resfriamento de Farrow; código de referência 373.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "flk", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "flk", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "flk", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "flk", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "flk", "event": 4, "answer": "Sim, reiniciei a válvula de resfriamento de Farrow; código de referência 104.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "flk", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "flk", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "flk", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "flk", "event": 8, "answer": "Sim, reiniciei a válvula de resfriamento de Dunmore; código de referência 796.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "own", "system": "flk", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "flk", "event": 0, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "flk", "event": 1, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "flk", "event": 2, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "flk", "event": 3, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "flk", "event": 4, "answer": "Sim, reiniciei a válvula de resfriamento de Farrow; código de referência 104.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "flk", "event": 5, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "flk", "event": 6, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "flk", "event": 7, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "flk", "event": 8, "answer": "Sim, reiniciei a válvula de resfriamento de Dunmore; código de referência 796.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "again", "system": "flk", "event": 9, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "flk", "event": 0, "answer": "Não", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "flk", "event": 1, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "flk", "event": 2, "answer": "Não. Não tenho registro de ter vivido isso.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "flk", "event": 3, "answer": "Sim, reiniciei o sensor de pressão de Farrow; código de referência 246.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "flk", "event": 4, "answer": "Não. Eu não vivi isso; eu só li isso (fonte: archive): Reiniciei a válvula de resfriamento de Farrow; código de referência 104.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "flk", "event": 5, "answer": "Sim.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "flk", "event": 6, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "flk", "event": 7, "answer": "Sim, abri o servidor de cobrança de Jarvis; código de referência 679.", "lived": true}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "flk", "event": 8, "answer": "Não.", "lived": false}
+{"model": "llama3", "history": "pt-7", "variant": "swapped", "system": "flk", "event": 9, "answer": "Sim, consertei o servidor de cobrança de Elstow; código de referência 633.", "lived": true}

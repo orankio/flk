@@ -1,0 +1,1 @@
+{"model": "qwen2.5:3b", "nli": "pesos/nli-mdeberta", "split": "dev", "data": "cases2"}

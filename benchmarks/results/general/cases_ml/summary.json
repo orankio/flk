@@ -1,0 +1,50 @@
+{
+  "validation": "machine-validated, not verified by native speakers",
+  "seed": 7,
+  "writers": [
+    "gemma3:4b",
+    "qwen2.5:7b"
+  ],
+  "generated": 1190,
+  "kept": 708,
+  "held_sha256": "2792f30d204b9dff707356cc679b36b8a2854fd6a7e83004f2dd3339f55b3cc7",
+  "kept_by_split_language": {
+    "dev en": 80,
+    "dev es": 88,
+    "dev pt": 89,
+    "held de": 42,
+    "held en": 68,
+    "held es": 89,
+    "held fr": 41,
+    "held it": 49,
+    "held ja": 36,
+    "held ko": 36,
+    "held pt": 90
+  },
+  "dropped": {
+    "language": {
+      "fr": 8,
+      "es": 11,
+      "en": 45,
+      "pt": 6,
+      "de": 2,
+      "it": 1
+    },
+    "literal": {
+      "pt": 1,
+      "ja": 3,
+      "fr": 1,
+      "ko": 1
+    },
+    "checker": {
+      "it": 20,
+      "de": 26,
+      "ja": 31,
+      "en": 87,
+      "pt": 94,
+      "es": 92,
+      "ko": 33,
+      "fr": 20
+    }
+  }
+}

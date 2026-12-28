@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.db
+*.key
+flk.json
+benchmarks/data/ulb3_*.jsonl
+dist/
+build/
+*.egg-info/
+benchmarks/results/quick/
+benchmarks/results/dev*/
+benchmarks/results/_flk2/
+*.log

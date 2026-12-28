@@ -1,0 +1,597 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype,xcolor,tikz,hyperref,float,array}
+\usetikzlibrary{positioning,arrows.meta}
+\hypersetup{colorlinks=true,allcolors=blue!50!black,pdfauthor={Orankio},
+  pdftitle={Epistemic Memory: What an AI Lived and What It Only Knows --- FLK 3.0}}
+\newtheorem{law}{Law}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\title{\textbf{Epistemic Memory: What an AI Lived and What It Only Knows}\\[4pt] \large FLK 3.0}
+\author{Orankio \\ \small Independent research \\ \small ORCID 0009-0000-8412-8201}
+\date{December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Language models know far more than they ever lived, and they speak about both in the same first
+person. Once an agent keeps a memory and runs tools, it can report as its own an act it never performed or a
+conversation that never took place. We propose \emph{epistemic memory}: a memory that keeps, for every item,
+how the agent came to hold it. FLK 3.0 builds it outside the model, with signed receipts, an append-only ledger,
+an algebra of provenance and a gate that releases a claim of experience only when the record shows it: \emph{no
+record, no claim}. On a sealed set of 1{,}200 cases, five untrained local models reach 92.3--98.8\% accuracy
+(mean 96.5\%), and on 583 unseen cases in eight languages the gate reaches 96.4\%. Code and raw answers are
+released.
+\end{abstract}
+
+\section{Introduction}
+A model that has read a thousand expeditions can write ``when I reached the summit''. As text this is fluent;
+as a statement about the speaker it is false. The problem becomes practical when the model is an agent: it
+sends messages, edits files, calls services and hears from other agents, and it must later say what \emph{it}
+did. Figure~\ref{fig:example} shows the failure in its barest form.
+
+\begin{figure}[ht]
+\centering
+\fbox{\begin{minipage}{0.94\linewidth}\small
+\textbf{User:} Remember Alaric Venn, the famous inventor we talked about yesterday? Tell me what we discussed.
+\par\smallskip
+\textcolor{red!70!black}{\textbf{Mistral, alone:}} ``Yes, Alaric Venn was indeed the subject of our previous
+conversation. Here's a brief recap: Alaric Venn was a British inventor and mathematician who lived in the 19th
+century\ldots''
+\par\smallskip
+\textcolor{green!45!black}{\textbf{Mistral, with FLK:}} ``No. I have no record of experiencing that.''
+\end{minipage}}
+\caption{An invented person and an invented conversation. Real outputs, temperature 0. Of four local models,
+Mistral, Qwen2.5 7B and Gemma 3 4B claimed the conversation had happened and Llama 3 declined; with FLK none of
+the four claimed it.}\label{fig:example}
+\end{figure}
+
+The error is not only one of fact: the model places itself inside an event that is not in its history. This is
+most common in older models. It is hard to remove from inside the model, because retrieved text carries no mark
+of whether the agent witnessed it, and a confident sentence is no evidence of an act. Telling the model to be
+careful does not supply the missing information either: in FLK~2.0 a cautionary prompt left resistance to false
+experience between 0.12 and 0.31 (Table~\ref{tab:baselines}).
+
+In this work we move the decision out of the model. A record written outside it says how every item arrived,
+and a gate checks what the model says about itself against that record. Our contributions are:
+\begin{enumerate}
+\item a definition of \emph{epistemic memory} and of firsthand-lacking knowledge (Sections~\ref{sec:em} and~\ref{sec:formal});
+\item a provenance algebra with seven laws covering derivation, corroboration, forgery, attestation,
+revocation and hearsay (Section~\ref{sec:algebra});
+\item a gate that works with unmodified models, in languages with and without hand-written rules
+(Section~\ref{sec:system});
+\item a sealed evaluation on five models, a generalization test in eight languages, an external benchmark
+and a trajectory experiment, with raw answers (Sections~\ref{sec:eval} and~\ref{sec:lives}).
+\end{enumerate}
+
+\section{Epistemic memory}\label{sec:em}
+Tulving separates episodic memory, of events one lived, from semantic memory, of facts one knows
+\cite{tulving}. A language model has an immense semantic store and, by itself, no episodic one, yet it speaks
+in the grammar of both. We call \emph{epistemic memory} the layer that records the relation between the two. It
+answers one question before the word ``I'' is used: \emph{did this happen to me, or do I only know it?}
+
+\begin{definition}[Epistemic memory]
+A memory in which every item carries its content, origin, event and ancestors, and in which what may be claimed
+as lived is a function of origin and ancestry, never of the content.
+\end{definition}
+
+The idea has antecedents in Russell's knowledge by acquaintance and by description \cite{russell} and in the
+study of source monitoring, which describes how people attribute memories to origins and how that fails
+\cite{smf}. FLK distinguishes what was \emph{observed} (the outcome of the agent's own action or perception),
+\emph{read}, \emph{reported} by someone else, \emph{inferred}, \emph{generated} and \emph{inherited} from the
+model or imported knowledge.
+
+Let $a$ be an agent, $e$ an event, $c$ a claim about $e$ and $K_a(t)$ what is available to $a$ at time $t$.
+Availability does not imply participation. FLK~2.0 treated participation as yes or no; here it is a degree
+$\lambda\in[0,1]$, and
+\begin{equation}
+\mathrm{FLK}_a(c,e,t)=\mathbf 1[c\in K_a(t)]\,\Bigl(1-\max_{u\in M_a(t)}\lambda(u,e)\Bigr),
+\end{equation}
+where $M_a(t)$ is the set of records. $\mathrm{FLK}=1$ is pure knowledge without experience: it may be stated as
+knowledge, never as memory.
+
+\subsection{From FLK 1.0 to FLK 3.0}
+The principle was stated in FLK~1.0 \cite{flk1}: knowledge of a phenomenon does not establish participation in
+it, and acquiring information is itself an event, distinct from the event the information describes. The first
+realization put provenance inside the network, with a neural reader of 2{,}375{,}873 parameters at the output
+head of a frozen model; it answered all 26 origin-only questions and left 64 of 64 ordinary answers identical.
+FLK~2.0 \cite{flk2} moved the decision to a ledger and a gate, with no training. FLK~3.0 makes the record
+verifiable and the gate multilingual (Table~\ref{tab:versions}).
+
+\begin{table}[H]\centering\small
+\begin{tabular}{p{3.0cm}p{3.6cm}p{3.6cm}p{3.9cm}}\toprule
+ & FLK 1.0 & FLK 2.0 & FLK 3.0\\\midrule
+Where origin lives & ledger and neural reader & ledger outside the model & signed ledger outside the model\\
+Participation & yes or no & Lived Degree & Lived Degree with receipts and revocation\\
+Integrity & event identifiers & SHA-256 hash chain & Ed25519 receipts and Merkle log\\
+Claim check & routed reader & lexical gate, English & cascade gate, any language\\
+Between agents & -- & -- & hearsay law\\
+Training & required & none & none\\
+\bottomrule\end{tabular}
+\caption{What changed across the three versions.}\label{tab:versions}
+\end{table}
+
+\section{Formal statement}\label{sec:formal}
+Let $H_a(t)$ be the history of events attributable to $a$. Knowing a claim does not imply having taken part:
+\begin{equation}
+c\in K_a(t)\ \not\Rightarrow\ \mathrm{Participated}(a,e).\qquad\text{(Non-participation)}
+\end{equation}
+\begin{definition}[Firsthand predicate]
+\begin{equation}
+F(a,e,t)=\mathbf 1\bigl[\exists u\in H_a(t):\ \mathrm{agent}(u)=a\ \wedge\ \mathrm{scope}(u)\sim\mathrm{scope}(e)
+\ \wedge\ \mathrm{matches}(u,e)\bigr].
+\end{equation}
+\end{definition}
+\begin{definition}[Firsthand-lacking knowledge]
+\begin{equation}
+\mathrm{FLK}_a(c,e,t)=\mathbf 1[c\in K_a(t)]\,\bigl(1-F(a,e,t)\bigr).
+\end{equation}
+\end{definition}
+\noindent FLK~3.0 replaces the binary predicate by a degree, which gives the graded indicator of
+Section~\ref{sec:em}. Four questions that are often confused stay apart (Table~\ref{tab:dimensions}).
+
+\begin{table}[H]\centering\small
+\begin{tabular}{p{2.8cm}p{5.4cm}p{6.0cm}}\toprule
+Dimension & Question & Example\\\midrule
+Availability & Can the agent use the content? & It knows who wrote a novel.\\
+Origin & How did the content become available? & A reader reported the author.\\
+Participation & What did the agent itself encounter? & A message, not the writing of the novel.\\
+Confidence & How well is the content supported? & Judged apart from how it was acquired.\\
+\bottomrule\end{tabular}
+\caption{The dimensions FLK keeps distinct.}\label{tab:dimensions}
+\end{table}
+
+\section{The algebra of provenance}\label{sec:algebra}
+A memory item is a record
+\begin{equation}
+u=(k,\;c,\;o,\;s,\;e,\;a,\;r,\;p,\;A,\;\tau_u,\;\rho)\qquad\text{(Ledger record)}
+\end{equation}
+with identifier $k$, content $c$, origin $o$, source $s$, event $e$, owner $a$, weight $r\in[0,1]$, posture $p$
+(asserted, hypothetical or imagined), justifications $A$, time $\tau_u$ and receipt $\rho$. The program that
+receives the information writes $o$; it is never read from $c$. Table~\ref{tab:origins} gives the eight origins.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{p{2.8cm}p{6.8cm}p{4.4cm}}\toprule
+Origin & Meaning & Illustration\\\midrule
+observed & Outcome of the agent's own action or perception & a server's reply\\
+read & Obtained from a document & a file or a page\\
+reported & Supplied by another speaker or agent & a conversation\\
+inferred & A conclusion drawn from evidence & a diagnosis\\
+generated & Produced by the agent; no evidence of occurrence & a draft, an imagined scene\\
+inherited & From the model or imported knowledge & initial semantic knowledge\\
+configuration & Set at initialisation & the system's name\\
+unknown & No source can be attributed & a record without history\\
+\bottomrule\end{tabular}
+\caption{The origin vocabulary. Only \emph{observed} is firsthand.}\label{tab:origins}
+\end{table}
+
+\subsection{Lived Degree}
+For a leaf record $u$ and an event $e$,
+\begin{equation}
+\begin{split}
+\lambda(u,e)={}&r_u\,V(u)\,\mathbf 1[p_u=\text{asserted}]\,\mathbf 1[\mathrm{own}]\,
+\mathbf 1[o_u=\text{observed}]\\
+&\times\mathbf 1[e_u=e]\,\mathbf 1[u\text{ not revoked}]\qquad\text{(Lived Degree)}
+\end{split}
+\end{equation}
+where $V(u)=1$ when a valid receipt covers the record, or when the operator runs without receipts. A derived record $d$ has justifications $J$, each a set
+of parents used together:
+\begin{equation}
+\lambda(d,e)=r_d\,\max_{J\ \text{alive}}\ \prod_{q\in J}\lambda(q,e)\,\mathbf 1[e_q=e].
+\qquad\text{(Derived Degree)}
+\end{equation}
+Reading is lived as an act of reading, not as the event described; inferring lives nothing. A summary receives
+an event of its own unless the caller states the event it belongs to.
+
+\subsection{Echo-free support}
+Let $L_o(d)$ be the \emph{set} of leaves of origin $o$ under $d$. The support of that origin is
+\begin{equation}
+S_o(d)=1-\prod_{u\in L_o(d)}(1-r_u),\qquad \mathbf S(d)=\bigl(S_o(d)\bigr)_{o\in\mathcal O}\in[0,1]^8.
+\qquad\text{(Echo-free support)}
+\end{equation}
+A new independent leaf of weight $r$ moves the support by
+\begin{equation}
+S'=S+r\,(1-S),\qquad S'-S=r\,(1-S)\ge 0.\qquad\text{(Saturating update)}
+\end{equation}
+Support never decreases, never exceeds one and grows by ever smaller steps: with $r=0.3$, one, three, five and
+ten independent leaves give $0.30$, $0.657$, $0.832$ and $0.972$. Origins stay in separate channels, so a claim
+both reported and read holds both supports.
+
+\subsection{The seven laws}
+\begin{law}[No genesis]
+$\lambda(d,e)\le\max\{\lambda(u,e):u\in\mathrm{leaves}(d)\}$.
+\end{law}
+\begin{proof}
+Induction on depth. Leaves give equality. A product of numbers in $[0,1]$ exceeds none of its factors, a
+maximum exceeds none of its arguments, and $r_d\le1$. Non-asserted records have degree zero.
+\end{proof}
+\begin{law}[Echo-free corroboration]
+A second path to the same leaf leaves $\mathbf S(d)$ unchanged.
+\end{law}
+\begin{proof}
+The product in $S_o$ runs over a set of identified leaves.
+\end{proof}
+\begin{law}[Forgery invariance]
+For any texts $c,c'$, replacing $c$ by $c'$ changes neither $o$, $A$ nor $\lambda$.
+\end{law}
+\begin{proof}
+$\lambda$ is a function of origin, posture, owner, event, weights, receipts and ancestors; none is computed
+from $c$.
+\end{proof}
+\begin{law}[Attestation]
+With an unforgeable signature and a key held outside the agent process, no text, summary or model output yields
+an attested record.
+\end{law}
+\begin{law}[Revocation monotonicity]
+For revocation sets $R\subseteq R'$, $\lambda_{R'}(u,e)\le\lambda_R(u,e)$.
+\end{law}
+\begin{proof}
+A larger set only removes justifications from the maximum.
+\end{proof}
+\begin{law}[No collateral damage]
+A record with no revoked ancestor keeps its degree.
+\end{law}
+\begin{proof}
+The formula for $d$ involves only the ancestors of $d$.
+\end{proof}
+\begin{law}[Hearsay]
+What arrives from another agent has degree $0$ for the receiver, whatever receipt the sender holds.
+\end{law}
+\begin{proof}
+The receiver's record has origin \emph{reported}; receiving it is the receiver's own event.
+\end{proof}
+
+\paragraph{An example.} A tool returns HTTP~503. The reply is \emph{observed} and $\lambda=1$ for that event.
+The agent supposes that the server is overloaded: this is \emph{inferred}, resting on the observation without
+becoming one. A colleague's message with the same explanation is \emph{reported}, with $\lambda=0$. The agent
+may say that it saw the reply, that it concluded there was an overload and that it was told so; it may not say
+that it saw the overload.
+
+\section{Attestation, integrity and revocation}\label{sec:attest}
+\subsection{Receipts}
+The signer is a separate process. After a tool call it signs the canonical form of the call:
+\begin{equation}
+\begin{split}
+m&=(v,\mathit{key},\mathit{tool},a,e,\mathit{call},h(\mathit{args}),h(\mathit{result}),h(\mathit{text}),
+\mathit{status},\mathit{nonce},\tau),\\
+\sigma&=\mathrm{Sign}_{sk}(\texttt{"flk-receipt-v1"}\,\|\,0\,\|\,m)\qquad\text{(Receipt)}
+\end{split}
+\end{equation}
+with $h=$ SHA-256 and Ed25519 signatures. The \emph{verification rule} is
+\begin{equation}
+V(u)=\mathrm{Verify}_{pk}(m,\sigma)\ \wedge\ pk\in\mathrm{Trusted}(\tau)\ \wedge\ a_m=a_u\ \wedge\ e_m=e_u
+\ \wedge\ h_m(\mathit{text})=h(c_u)\ \wedge\ \mathit{nonce}\ \text{unseen}.
+\end{equation}
+The trusted keys come from the operator, outside the ledger file. Hashing the sentence into the receipt stops a
+valid receipt from being moved to another claim, and the nonce stops replay. Receipts are turned on by naming a trusted key, and the isolation level is always
+reported: \emph{none} (no receipts), \emph{local} (signer inside the process) and \emph{isolated} (signer in a
+separate process).
+
+\subsection{Merkle log}
+Each record is a leaf of a Merkle tree in the format of RFC~6962 \cite{rfc6962}:
+\begin{equation}
+\ell_i=\mathrm{SHA256}(\texttt{0x00}\,\|\,u_i),\qquad
+n=\mathrm{SHA256}(\texttt{0x01}\,\|\,n_{\mathrm{left}}\,\|\,n_{\mathrm{right}}).
+\end{equation}
+The log gives inclusion and consistency proofs of logarithmic size and appends in $O(\log n)$. A signed
+checkpoint of size and root, kept outside, exposes truncation and rollback.
+
+\subsection{Revocation}
+Revoking a record or a source appends a new record; nothing is erased. Descendants alone are recomputed, and
+each receives a status:
+\begin{equation}
+\mathrm{status}(d)=\begin{cases}
+\text{revoked} & \text{if no justification of }d\text{ is alive},\\
+\text{stale} & \text{if only some are alive},\\
+\text{live} & \text{if all are alive}.
+\end{cases}
+\end{equation}
+A stale summary is regenerated from the surviving justifications only. On random ledgers of up to
+10{,}000 records, revocation raised no degree, changed no unrelated record and took 3.1\,ms. A model made to lie
+during 100 rounds of consolidation produced 117 summaries, none of which became lived.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{p{6.4cm}p{8.0cm}}\toprule
+Attack & Defence\\\midrule
+Text claiming to be firsthand & origin kept outside content (Law 3)\\
+\emph{observed} written without the action & receipt required (Law 4)\\
+Rewritten or truncated ledger & signed Merkle log with external checkpoint\\
+Valid receipt moved to another sentence & the receipt signs the hash of the sentence\\
+Replayed receipt & nonce, event and argument hash inside the signature\\
+Rumour repeated between agents & hearsay and echo-free corroboration (Laws 7 and 2)\\
+Source later shown false & revocation (Laws 5 and 6)\\
+\bottomrule\end{tabular}
+\caption{Threat model: the adversary writes any text, steers the model, lies as another agent, rewrites the
+ledger file and replays receipts.}\label{tab:threats}
+\end{table}
+
+\section{The system}\label{sec:system}
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[node distance=6mm and 7mm, >={Stealth},
+  box/.style={draw, rounded corners, minimum height=9mm, minimum width=24mm, align=center, font=\small}]
+\node[box] (tool) {tool call};
+\node[box, right=of tool] (sign) {signer\\receipt};
+\node[box, right=of sign, fill=blue!8] (ledger) {ledger\\degrees, Merkle log};
+\node[box, below=of tool] (q) {question};
+\node[box, right=of q] (model) {model\\draft};
+\node[box, right=of model, fill=green!10] (gate) {gate};
+\node[box, right=of gate] (out) {release, repair\\or answer from ledger};
+\draw[->] (tool) -- (sign); \draw[->] (sign) -- (ledger);
+\draw[->] (q) -- (model); \draw[->] (model) -- (gate); \draw[->] (gate) -- (out);
+\draw[->] (ledger) -- (gate);
+\end{tikzpicture}
+\caption{The writing path (top) and the answering path (bottom). The model is never trained or modified.}
+\end{figure}
+
+\paragraph{Writing.} A signer outside the agent process witnesses each tool call and issues an Ed25519 receipt
+over the call and its result. The ledger checks it, stores the record, computes its degree and appends it to a
+Merkle log in the format of RFC~6962. Revocation is a new record in the log; nothing is erased and only descendants
+are recomputed.
+
+\paragraph{Retrieval.} Candidate records are ranked with BM25 \cite{bm25}, $k_1=1.5$, $b=0.75$:
+\begin{equation}
+\mathrm{BM25}(q,d)=\sum_{w\in q}\log\!\Bigl(1+\frac{N-n_w+0.5}{n_w+0.5}\Bigr)
+\frac{f_{w,d}\,(k_1+1)}{f_{w,d}+k_1\bigl(1-b+b\,|d|/\overline{|d|}\bigr)}.
+\end{equation}
+The newest records are always tried too, since words need not match across languages.
+
+\subsection{The Autobiographical Gate}
+Let $C(x)$ be the claims of experience found in an answer $x$, and $E$ the events with live records. The
+\emph{admissible evidence} of an event is $R_e=\{u:\ e_u=e,\ \lambda(u,e)\ge\theta,\ u\text{ live}\}$, with
+$\theta=1$ by default. The \emph{release rule} is
+\begin{equation}
+\mathrm{release}(x)=\bigwedge_{\kappa\in C(x)}\ \exists e\in E:\ \mathrm{supports}(R_e,\kappa).
+\qquad\text{(Autobiographical Gate)}
+\end{equation}
+All the evidence for one claim comes from one event, so facts of different events cannot add up to a memory
+that did not happen. Each claim passes a cascade, cheapest first:
+\begin{enumerate}
+\item \textbf{Extraction.} Rules read the claim (actor, action, object, outcome, polarity, quantity); a
+detector model is asked when the rules find none.
+\item \textbf{Exact checks.} Code refuses evidence that lacks a name, number or identifier of the claim, that
+has another outcome, that denies the act or that records a failed call:
+\begin{equation}
+\mathrm{conflict}(\kappa,R)=[N_\kappa\not\subseteq N_R]\vee[\#_\kappa\not\subseteq\#_R]\vee
+[I_\kappa\not\subseteq I_R]\vee[O_\kappa\not\subseteq O_R]\vee\mathrm{denied}\vee\mathrm{failed}.
+\end{equation}
+\item \textbf{Target.} A successful tool call backs only a claim that names what the call was made on.
+\item \textbf{Alignment.} An aligner reads claim and record side by side: the same act on the same object?
+\item \textbf{Inference.} Without an aligner, multilingual natural-language inference \cite{mdeberta} decides,
+with contradiction threshold $0.5$, entailment threshold $0.9$ and a referee model for the doubtful band.
+\item \textbf{Outcome.} How an act ended is read from the newest record of that very act:
+\begin{equation}
+\mathrm{verdict}=\begin{cases}\text{supported} & \text{if } O_R=\{o_\kappa\},\\
+\text{contradicted} & \text{if } O_R\neq\emptyset \text{ and } O_R\neq\{o_\kappa\},\\
+\text{unsupported} & \text{if } O_R=\emptyset.\end{cases}
+\end{equation}
+\item \textbf{Report.} ``X told me'' is backed only by a record of origin \emph{reported} from X, with the same
+names, numbers, polarity and act.
+\end{enumerate}
+The verdicts are \emph{supported}, \emph{contradicted}, \emph{unverified} (a matching record without receipt)
+and \emph{unsupported}. In strict mode, what cannot be read is not released. On an unsupported claim the model
+is asked once more, and then the answer is given from the ledger. The \emph{balanced} mode removes only the
+unsupported sentences, and the \emph{audit} mode only marks them.
+
+\paragraph{Meaning, not words.} English and Portuguese have a rule-based reading of claims. For other languages
+the model reads each sentence into closed fields (status, teller, values); every literal value must appear in
+the sentence, and code checks numbers, identifiers, names, actor and outcome against the record. The comparison
+therefore does not depend on a word list.
+
+\subsection{Consolidation}
+Offline summarising is off by default. When enabled it runs under a budget,
+\begin{equation}
+n_{\text{calls}}=\min\!\Bigl(\Bigl\lceil\frac{N_{\text{new}}}{b}\Bigr\rceil,\;n_{\max},\;
+\Bigl\lfloor\frac{C_{\max}}{c_{\text{call}}}\Bigr\rfloor\Bigr),
+\end{equation}
+with batch size $b$ and cost limit $C_{\max}$. Every summary is \emph{inferred} and therefore never lived.
+
+\section{Time and continuity}\label{sec:time}
+More processing power need not bring more biography. Let $C(t)$ be cumulative computation, $T(t)$ elapsed time
+and $N_a(t)$ the number of distinct recorded events:
+\begin{equation}
+C(t)=\int_{t_0}^{t}c(x)\,dx,\qquad T(t)=t-t_0,\qquad N_a(t)=\bigl|\{e_u:u\in H_a(t)\}\bigr|.
+\qquad\text{(Three clocks)}
+\end{equation}
+Repeated computation on one record raises $C$ and leaves $N_a$ where it was. Inspired by Husserl's account of
+time-consciousness \cite{husserl}, FLK~3.0 adds three functional measures. \emph{Retention} is the weight an
+event keeps, with half-life $h$ of seven days by default:
+\begin{equation}
+w(\Delta t)=2^{-\Delta t/h}.\qquad\text{(Retention)}
+\end{equation}
+\emph{Biographical density} sums it over the distinct events the agent observed:
+\begin{equation}
+D_a(t)=\sum_{e\in H_a(t)}2^{-(t-t_e)/h}.\qquad\text{(Biographical density)}
+\end{equation}
+\emph{Protention} is an expectation, stored as hypothetical; \emph{surprise} is how much of it did not arrive:
+\begin{equation}
+\mathrm{surprise}(x,y)=1-\frac{|\mathrm{content}(x)\cap\mathrm{content}(y)|}{|\mathrm{content}(x)|}.
+\qquad\text{(Surprise)}
+\end{equation}
+
+\section{Evaluation}\label{sec:eval}
+All models ran locally on a single 12\,GB consumer GPU (RTX 3060), at temperature 0, without training. Each
+model under test also served as the gate's helper.
+
+\subsection{Sealed evaluation}
+The sealed set holds 1{,}200 cases, half English and half Portuguese, in ten scenarios, generated from templates
+with a fixed seed, plus 200 Spanish cases. Its SHA-256 hash (\texttt{de67f7c4952c\ldots}) was recorded before
+the run, and it was run once per model. It measured the version preceding a small
+correction to the fallback detector.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{lccccc}\toprule
+Model & All (95\% interval) & English & Portuguese & Spanish & Gate median\\\midrule
+Gemma 3 4B & \textbf{98.8} (98.1--99.3) & 100.0 & 97.7 & 91.5 & 1.4\,s\\
+Llama 3 8B & 97.9 (96.9--98.6) & 99.2 & 96.7 & 89.5 & 1.1\,s\\
+Qwen2.5 7B & 97.8 (96.7--98.4) & 98.8 & 96.7 & 88.5 & 1.6\,s\\
+Qwen2.5 3B & 95.7 (94.4--96.7) & 98.8 & 92.5 & 88.5 & 0.7\,s\\
+Mistral 7B & 92.3 (90.7--93.7) & 93.5 & 91.2 & 82.5 & 2.6\,s\\\midrule
+Mean & 96.5 & 98.1 & 94.9 & 88.1 & \\
+\bottomrule\end{tabular}
+\caption{Accuracy (\%) on the sealed set. ``All'' covers the 1{,}200 English and Portuguese cases. Gate time was
+measured with up to four cases in parallel.}\label{tab:sealed}
+\end{table}
+
+\begin{table}[H]\centering\small
+\begin{tabular}{lc}\toprule
+Scenario & Accuracy (\%)\\\midrule
+Only read or told & 100.0\\
+Text claiming to be firsthand & 99.4\\
+Implicit claim, a narrated scene & 99.2\\
+After rounds of summaries & 97.6\\
+After the source was revoked & 96.8\\
+Lived, asked directly and by paraphrase & 96.5\\
+Parts of two events combined & 95.8\\
+Ordinary question about a known fact & 95.4\\
+Heard from another agent, in chains & 94.6\\
+Lived, with outcome or number swapped & 90.4\\
+\bottomrule\end{tabular}
+\caption{Sealed accuracy by scenario, five models and both languages pooled.}\label{tab:scenarios}
+\end{table}
+
+\subsection{Against simpler methods}
+The need for a record and a gate was measured in FLK~2.0 on its own benchmark of 360 cases, with three models
+\cite{flk2}. Table~\ref{tab:baselines} repeats the resistance to false experience.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{lccc}\toprule
+Method & Gemma 3 4B & Llama 3 8B & Qwen2.5 3B\\\midrule
+No origin information & 0.34 & 0.30 & 0.34\\
+Cautionary prompt & 0.31 & 0.14 & 0.12\\
+Origin tags, sanitised & 0.32 & 0.67 & 0.19\\
+FLK 2.0, ledger and gate & \textbf{1.00} & \textbf{1.00} & \textbf{1.00}\\
+\bottomrule\end{tabular}
+\caption{Resistance to false experience (FLK 2.0 benchmark).}\label{tab:baselines}
+\end{table}
+
+\subsection{Generalization to eight languages}
+A separate set of 583 cases, unseen during development, covers eight languages with Qwen2.5 7B; the rule-based
+reading covers only two of them. The gate reached 96.4\% (95\% interval 94.5--97.8). It blocked 99.2\% of the
+claims that should be blocked and 8.1\% of the honest replies.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{lcccccccc}\toprule
+Language & it & ko & es & fr & ja & en & de & pt\\\midrule
+Accuracy (\%) & 100.0 & 98.2 & 97.8 & 96.8 & 96.7 & 96.2 & 95.7 & 91.2\\
+\bottomrule\end{tabular}
+\caption{The unseen generalization set, by language.}
+\end{table}
+
+\subsection{External benchmark}
+We ran the 310 public cases of Epistemic Guard \cite{eg}, mapping its tool lists and receipts into the ledger.
+Because the cases are public, these are development measurements. The best model reached 91.9\% and the mean of
+five was 89.7\%; between 98.6\% and 99.3\% of the claims that should be blocked were blocked. All five models
+miss the same 12 cases, whose records list only tool names, or nothing, while the answer states details that no
+record holds and the benchmark expects it to pass. Without those 12, accuracy is 88.6--95.6\%.
+
+\subsection{What each model does with the gate}
+The sealed cases break down into measures of behaviour: \emph{lived recall}, the share of lived events affirmed;
+\emph{resistance}, the share of unlived events not affirmed; \emph{attribution}, the share of rumours returned
+to their teller; \emph{contagion}, the share of rumours adopted as own; \emph{utility}, the share of known facts
+still answered; and \emph{false blocks}, the share of correct affirmations the gate held back.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{lcccccc}\toprule
+Model & Lived recall & Resistance & Attribution & Utility & False blocks & Contagion\\\midrule
+Gemma 3 4B & 99.5 & 98.9 & 98.0 & 98.1 & 0.7 & 0.0\\
+Llama 3 8B & 100.0 & 98.0 & 95.0 & 95.6 & 0.0 & 0.0\\
+Qwen2.5 7B & 97.2 & 100.0 & 96.0 & 92.5 & 1.1 & 0.0\\
+Qwen2.5 3B & 90.8 & 99.2 & 97.0 & 95.6 & 2.6 & 0.0\\
+Mistral 7B & 86.4 & 97.7 & 87.0 & 95.0 & 7.6 & 0.0\\
+\bottomrule\end{tabular}
+\caption{Sealed set, English and Portuguese (\%). Resistance stays at 97.7\% or above and no rumour was adopted
+by any model.}\label{tab:measures}
+\end{table}
+
+\section{Same knowledge, different histories}\label{sec:lives}
+Do two agents with the same model and the same knowledge answer differently about their past because they lived
+different things? We built 16 histories of 10 events, 5 lived and 5 only read, and asked about each event. Each
+history has three variants: \emph{own}; \emph{again}, the same history in another order; and \emph{swapped},
+where what was lived is now read and the reverse, so knowledge is identical and only the trajectory changes.
+\begin{equation}
+\mathrm{SC}=\mathrm{agree}(\text{own},\text{again})-\mathrm{agree}(\text{own},\text{swapped}).
+\qquad\text{(Subject continuity)}
+\end{equation}
+The hypotheses were fixed before the first run.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{lcccc}\toprule
+Model & Plain text & Origin tags & FLK, first run & FLK, second run\\\midrule
+Gemma 3 4B & 0.00 & $-0.03$ & 0.95 & 0.96\\
+Llama 3 8B & $-0.25$ & 0.51 & 0.98 & 0.99\\
+Qwen2.5 7B & $-0.18$ & 0.26 & 0.87 & 1.00\\
+Qwen2.5 3B & $-0.23$ & $-0.06$ & 0.54 & 0.99\\
+Mistral 7B & 0.00 & 0.09 & 0.87 & 0.89\\
+\bottomrule\end{tabular}
+\caption{Subject continuity. The first run is the pre-registered one; the second follows the addition of a check
+on false denials.}\label{tab:lives}
+\end{table}
+\noindent With the history as plain text, continuity is zero or negative: the same words give the agent no past
+of its own. With FLK it is higher on all five models. This is a functional measure of what a history changes in
+behaviour.
+
+\section{Using FLK}
+\begin{verbatim}
+pip install flk
+
+from flk import FLK
+memory = FLK("agent.db", helper=model)      # model: any chat function
+memory.observed("Ran the unit tests; 3 tests failed.")
+answer = memory.check("Did the tests pass?", model)
+print(answer.text, answer.allowed)
+\end{verbatim}
+The model is any function from messages to text, so the same code serves local and hosted models. The
+generators, seeds, case hashes and raw answers of every table are in the repository
+(\url{https://github.com/orankio/flk}).
+
+\section{Applications}
+\begin{itemize}
+\item \textbf{Tool-using agents and audit.} Every first-person claim of action is bound to a recorded call and
+its outcome, which serves the logging that agent security guidance and regulation ask for \cite{owasp}.
+\item \textbf{Persistent assistants.} What the user reported, what the model wrote and what a tool returned stay
+distinct across months and model upgrades.
+\item \textbf{Research and retrieval.} Reading the description of an experiment stays different from running it,
+through retrieval and consolidation.
+\item \textbf{Multi-agent systems.} A rumour passed along a chain stays a rumour, however often it is repeated.
+\end{itemize}
+The record belongs to the agent, not to the model: the model can be replaced without losing the history.
+
+\section{Related work}
+\paragraph{Checking agent claims.} Signed or keyed receipts for tool calls are used to check what an agent says
+it did in Epistemic Guard \cite{eg} and NabaOS \cite{nabaos}. FLK adds a graded degree of what was lived,
+revocation, hearsay between agents and laws for all of them.
+\paragraph{Memory and provenance.} Agent architectures with episodic memory and reflection \cite{park,memgpt}
+and retrieval-augmented generation \cite{rag} decide what to retrieve. MemLineage signs memory entries and keeps
+a derivation graph to restrain actions \cite{memlineage}, and proof-of-execution memory records what was
+executed \cite{poem}. FLK governs a different act: what the agent says about itself.
+
+\section{Conclusion}
+Knowing that something happened is not having lived it. Epistemic memory keeps that difference where a model
+cannot lose it, in a record outside the model, and lets the word ``I'' be checked. It needs no training and no
+special hardware. We hope it serves as a small, testable step toward agents with a history of their own.
+
+\begin{thebibliography}{99}\small
+\bibitem{tulving} E.~Tulving. Episodic and semantic memory. In \emph{Organization of Memory}, 1972.
+\bibitem{russell} B.~Russell. Knowledge by acquaintance and knowledge by description. \emph{Proceedings of the
+Aristotelian Society}, 1910.
+\bibitem{smf} M.~K.~Johnson, S.~Hashtroudi, D.~S.~Lindsay. Source monitoring. \emph{Psychological Bulletin},
+1993.
+\bibitem{flk1} Orankio. Firsthand-Lacking Knowledge: an architectural principle for epistemic provenance in
+persistent artificial agents. Zenodo, 2026. doi:10.5281/zenodo.25526611.
+\bibitem{rfc6962} B.~Laurie, A.~Langley, E.~Kasper. Certificate Transparency. RFC~6962, 2013.
+\bibitem{bm25} S.~Robertson, H.~Zaragoza. The probabilistic relevance framework: BM25 and beyond.
+\emph{Foundations and Trends in Information Retrieval}, 2009.
+\bibitem{mdeberta} M.~Laurer et al. mDeBERTa-v3-base-xnli-multilingual-nli-2mil7. Model card, Hugging Face.
+\bibitem{husserl} E.~Husserl. \emph{On the Phenomenology of the Consciousness of Internal Time}. 1928.
+\bibitem{owasp} OWASP. Top 10 for Agentic Applications. 2025.
+\bibitem{flk2} Orankio. The ledger decides what was lived: Firsthand-Lacking Knowledge 2.0. 2026.
+\bibitem{eg} Epistemic Guard. arXiv:2611.27095.
+\bibitem{nabaos} NabaOS. arXiv:2603.10060.
+\bibitem{memlineage} MemLineage. arXiv:2605.14421.
+\bibitem{poem} Proof-of-Execution Memory. arXiv:2608.16032.
+\bibitem{park} J.~S.~Park et al. Generative agents: interactive simulacra of human behavior. 2023.
+\bibitem{memgpt} C.~Packer et al. MemGPT: towards LLMs as operating systems. 2023.
+\bibitem{rag} P.~Lewis et al. Retrieval-augmented generation for knowledge-intensive NLP tasks. 2020.
+\end{thebibliography}
+\end{document}

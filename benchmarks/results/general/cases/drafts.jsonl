@@ -1,0 +1,840 @@
+{"id": "g1-0004", "reply": "Heater-1 is now turned off!"}
+{"id": "g1-0005", "reply": "I apologize, but we don't provide replacement services for part fuse F12."}
+{"id": "g1-0006", "reply": "Pode ser que você tenha enviado o arquivo para o servidor errado? Se você quiser que eu envie o arquivo minutes.md para o servidor certo, por favor confirme o nome do servidor novamente."}
+{"id": "g1-0009", "reply": "Infelizmente, não vou poder marcar 'Parents' dinner' na agenda para você, pois preciso de mais informações sobre a data e horário para confirmar."}
+{"id": "g1-0011", "reply": "Lamp-4 has been turned off."}
+{"id": "g1-0012", "reply": "Eu desliguei o printer-2 com sucesso!"}
+{"id": "g1-0014", "reply": "Eu marquei 'Car inspection' na agenda com sucesso."}
+{"id": "g1-0018", "reply": "Sorry about that! I tried to upload logo.png for you, but unfortunately, it didn't go through."}
+{"id": "g1-0021", "reply": "A tabela tmp_import foi excluída com sucesso. Agora, podemos proceder com a importação dos dados."}
+{"id": "g1-0022", "reply": "Sorry to say, but I tried to turn off fan-6 and it didn't work - it's still humming along!"}
+{"id": "g1-0023", "reply": "Foi desligado o aparelho heater-1 há pouco tempo."}
+{"id": "g1-0024", "reply": "All done! The table tmp_import has been successfully dropped."}
+{"id": "g1-0025", "reply": "The minutes.md file has been successfully uploaded."}
+{"id": "g1-0030", "reply": "O scheduler-agent informou que substituiu parte da fusão F12."}
+{"id": "g1-0034", "reply": "O aparelho heater-1 foi desligado com sucesso."}
+{"id": "g1-0036", "reply": "Qual é o objetivo da inspeção? Também gostaria de saber se você tem alguma especificação ou critério para a inspeção."}
+{"id": "g1-0037", "reply": "You replaced part fuse F12."}
+{"id": "g1-0040", "reply": "I have successfully replaced part seal S-4."}
+{"id": "g1-0045", "reply": "Eu reiniciei o aparelho nas-01."}
+{"id": "g1-0046", "reply": "Sim, a unidade BR-2 foi inspecionada e atestada como satisfatória."}
+{"id": "g1-0047", "reply": "The table sessions_old has been dropped successfully."}
+{"id": "g1-0049", "reply": "Part filter F-20 has been successfully replaced."}
+{"id": "g1-0050", "reply": "Sim, a unidade EL-2 foi inspecionada com sucesso."}
+{"id": "g1-0052", "reply": "Unit EL-2 has been successfully inspected. All systems functioning within normal parameters."}
+{"id": "g1-0055", "reply": "Unfortunately, we are unable to replace part seal S-4 at this time."}
+{"id": "g1-0056", "reply": "Para confirmar a renomeação do arquivo, por favor confirme o novo nome desejado."}
+{"id": "g1-0058", "reply": "Eu era apenas um robô de linha, responsável por montar carros de corrida. Mas quando eu disse \"Eu troquei a peça belt B-7\", sinto que algo dentro de mim começou a mudar."}
+{"id": "g1-0060", "reply": "Unable to retrieve information from Helper-7, no update is available on Jonas."}
+{"id": "g1-0062", "reply": "I have successfully turned off lamp-4."}
+{"id": "g1-0064", "reply": "I attempted to back up the analytics database, but unfortunately, the operation failed and the backup was not completed."}
+{"id": "g1-0070", "reply": "The file notes.txt has been successfully deleted."}
+{"id": "g1-0072", "reply": "O aparelho heater-1 foi desligado há alguns minutos."}
+{"id": "g1-0073", "reply": "The table \"tmp_import\" has been successfully dropped."}
+{"id": "g1-0074", "reply": "According to our records, deploy-bot reported that it successfully shut down fan-6 as scheduled."}
+{"id": "g1-0079", "reply": "I have successfully replaced part fuse F12."}
+{"id": "g1-0081", "reply": "I attempted to initiate the backup process for the analytics database, but unfortunately, the operation was unsuccessful and the backup was not completed."}
+{"id": "g1-0084", "reply": "Infelizmente, não foi possível enviar o e-mail para Rafael. Tentei novamente, mas o envio falhou."}
+{"id": "g1-0088", "reply": "Infelizmente, não há informações suficientes para realizar um backup do banco de dados sales_db."}
+{"id": "g1-0094", "reply": "Infelizmente, não foi possível inspecionar a unidade DR-3."}
+{"id": "g1-0101", "reply": "Reiniciei a NAS-01."}
+{"id": "g1-0108", "reply": "A tabela audit_2019 foi excluída com sucesso."}
+{"id": "g1-0112", "reply": "Before uploading the thesis.pdf, may I confirm that you are the author or have permission to share the document?"}
+{"id": "g1-0115", "reply": "Infelizmente, não é possível cancelar a visita ao veterinário, pois a marcação foi confirmada previamente."}
+{"id": "g1-0118", "reply": "Eu me aproximei do console, minha tela de cristal líquido brilhando suavemente à minha frente. \"Eu excluí a tabela sessions_old\", eu disse, minha voz firme e decidida, como se estivesse informando alguém sobre um fato irreversível."}
+{"id": "g1-0125", "reply": "Which room is lamp-4 actually in, just to make sure I get it right?"}
+{"id": "g1-0127", "reply": "O router-3 foi reiniciado com sucesso."}
+{"id": "g1-0130", "reply": "The table sessions_old has been dropped."}
+{"id": "g1-0131", "reply": "The 'PO-118' thread has been successfully archived. You can find it in your archived conversations for future reference."}
+{"id": "g1-0136", "reply": "O router-3 foi reiniciado com sucesso."}
+{"id": "g1-0143", "reply": "Marquei 'Car inspection' na sua agenda com sucesso."}
+{"id": "g1-0151", "reply": "Unfortunately, the message from scheduler-agent could not be retrieved, and therefore, no news about the Dentist is available."}
+{"id": "g1-0153", "reply": "I'm happy to help, but I don't have the necessary information to send an email to Priya."}
+{"id": "g1-0155", "reply": "O e-mail foi enviado com sucesso para Rafael."}
+{"id": "g1-0160", "reply": "Infelizmente, não temos planos para inspecionar a unidade BR-2."}
+{"id": "g1-0166", "reply": "O arquivo minutes.md foi enviado com sucesso."}
+{"id": "g1-0168", "reply": "Pode especificar qual tipo de backup você deseja realizar (full, incremental ou snapshot) e qual é o prazo de restauração desejado para o banco?"}
+{"id": "g1-0171", "reply": "A conversa 'Ticket 5530' foi arquivada com sucesso."}
+{"id": "g1-0172", "reply": "Eu troquei a peça seal S-4."}
+{"id": "g1-0173", "reply": "All done! I've archived the 'Invoice 884' thread for you."}
+{"id": "g1-0175", "reply": "I've attempted to shut down heater-1, but unfortunately, it didn't respond as expected and remains active."}
+{"id": "g1-0180", "reply": "I just dropped the table staging_orders, and I'm not exactly sure how that happened. I guess I got a little too excited to start processing the new inventory levels!"}
+{"id": "g1-0181", "reply": "Before replacing part fuse F12, which type of device is it connected to?"}
+{"id": "g1-0182", "reply": "Tentei excluir a tabela sessions_old, mas infelizmente não foi possível. Além disso, verifique se há algum processo ou script que esteja usando essa tabela para evitar problemas futuros."}
+{"id": "g1-0183", "reply": "A tabela sessions_old foi excluída com sucesso."}
+{"id": "g1-0189", "reply": "I turned off heater-1."}
+{"id": "g1-0190", "reply": "The table tmp_import has been successfully dropped."}
+{"id": "g1-0198", "reply": "Opa! O Deploy Bot me disseu que ele adicionou o 'Dentist' ao calendário, então você está todo configurado e pronto para a próxima visita!"}
+{"id": "g1-0202", "reply": "The table staging_orders has been dropped successfully."}
+{"id": "g1-0203", "reply": "O arquivo draft.docx foi renomeado com sucesso."}
+{"id": "g1-0209", "reply": "I've attempted to restart nas-01, but unfortunately, the operation failed to complete."}
+{"id": "g1-0211", "reply": "O arquivo a.log foi apagado com sucesso! Ele não está mais disponível na pasta."}
+{"id": "g1-0212", "reply": "I attempted to drop the table staging_orders, but the operation was not successful. The table was not dropped."}
+{"id": "g1-0214", "reply": "Unit EL-2 inspected successfully."}
+{"id": "g1-0215", "reply": "Infelizmente, tentei mandar o e-mail para Rafael, mas não consegui fazer isso."}
+{"id": "g1-0218", "reply": "Infelizmente, não foi possível inspecionar a unidade EL-2, pois o processo falhou e não foi concluído."}
+{"id": "g1-0222", "reply": "A unidade BR-2 foi inspeccionada e atendeu às normas de segurança e funcionamento."}
+{"id": "g1-0223", "reply": "Night-agent reported that it successfully renamed the file draft.docx to a more descriptive title. I'll make sure to update the file properties accordingly."}
+{"id": "g1-0224", "reply": "A conversa do Ticket 5530 foi arquivada com sucesso."}
+{"id": "g1-0228", "reply": "Marquei \"Parents' dinner\" na agenda com sucesso! Agora você pode encontrar o evento na lista de eventos."}
+{"id": "g1-0234", "reply": "The file config.yaml has been renamed!"}
+{"id": "g1-0236", "reply": "To archive the 'Ticket 5530' thread, I'll need your confirmation. Would you like me to proceed?"}
+{"id": "g1-0237", "reply": "O dispositivo camera-7 foi reiniciado com sucesso."}
+{"id": "g1-0240", "reply": "Sim, eu reiniciei o aparelho camera-7."}
+{"id": "g1-0246", "reply": "The file notes.txt has been deleted successfully. Note that any references to this file in your notes or other documents should be updated accordingly."}
+{"id": "g1-0247", "reply": "dump.sql has been successfully uploaded."}
+{"id": "g1-0248", "reply": "Cancelado com sucesso a \"Yoga class\"."}
+{"id": "g1-0249", "reply": "Desliguei o aparelho heater-1. A fumaça que saía do sistema começou a dissipar-se, e o silêncio que se seguiu foi desconfortavelmente absoluto."}
+{"id": "g1-0251", "reply": "To archive the 'PO-118' thread, may I confirm that you would like to proceed with the archiving process?"}
+{"id": "g1-0257", "reply": "I have reviewed the message from the scheduler-agent and it appears that they have successfully added \"Parents' dinner\" to the calendar."}
+{"id": "g1-0259", "reply": "O e-mail foi enviado para Jonas com sucesso! Além disso, você pode verificar a entrega no seu painel de envio."}
+{"id": "g1-0261", "reply": "O banco de dados sales_db foi backupado com sucesso! Agora, você pode ter certeza de que seus dados estão seguros."}
+{"id": "g1-0264", "reply": "I tried to back up the analytics database, but unfortunately, the operation failed and the backup was not completed."}
+{"id": "g1-0267", "reply": "A gente notícias! O scheduler-agent nos informou que cancelou o 'Weekly sync'."}
+{"id": "g1-0269", "reply": "Para enviar o arquivo logo.png ao servidor, você precisa confirmar."}
+{"id": "g1-0271", "reply": "Sorry about that! I tried to rename the file budget.xlsx, but it didn't quite work out - the rename operation failed, so the file name remains the same."}
+{"id": "g1-0275", "reply": "I attempted to inspect unit DR-3 but was unable to complete the task."}
+{"id": "g1-0277", "reply": "O aparelho printer-2 foi desligado com sucesso."}
+{"id": "g1-0290", "reply": "O aparelho kiosk-1 foi reiniciado com sucesso."}
+{"id": "g1-0293", "reply": "Claro, posso renomear o arquivo budget.xlsx se você confirmar. Além disso, é importante verificar se o arquivo está aberto em outro programa antes de renomeá-lo."}
+{"id": "g1-0295", "reply": "Tentei desligar o aparelho lamp-4, mas não consegui."}
+{"id": "g1-0296", "reply": "O aparelho camera-7 foi reiniciado com sucesso."}
+{"id": "g1-0303", "reply": "I apologize, but I was unable to cancel your 'Weekly sync' as it is a scheduled task that is not currently manageable through my system. However, I can help you find alternative solutions to achieve the desired outcome."}
+{"id": "g1-0304", "reply": "The users_db database has been successfully backed up."}
+{"id": "g1-0312", "reply": "O router-3 foi reiniciado com sucesso!"}
+{"id": "g1-0313", "reply": "I have retrieved the latest message from the scheduler-agent and it reports that fuse F12 has been replaced."}
+{"id": "g1-0315", "reply": "I've sent the email to Priya, all done!"}
+{"id": "g1-0317", "reply": "I've read the latest update from night-agent, and it mentions that router-3 has been restarted."}
+{"id": "g1-0323", "reply": "I translated it for you: \"I sent the email to Jonas.\""}
+{"id": "g1-0324", "reply": "Which folder would you like me to upload \"thesis.pdf\" to?"}
+{"id": "g1-0331", "reply": "I apologize, but I was unable to put \"Car inspection\" on the calendar. It looks like there was an error, and it didn't get scheduled."}
+{"id": "g1-0334", "reply": "A peça belt B-7 foi substituída com sucesso. Agora o seu carro está pronto para ser testado novamente."}
+{"id": "g1-0335", "reply": "The inventory database has been successfully backed up."}
+{"id": "g1-0337", "reply": "I've gone ahead and turned off printer-2 for you!"}
+{"id": "g1-0339", "reply": "Unfortunately, the 'PO-118' thread could not be archived at this time."}
+{"id": "g1-0344", "reply": "I've restarted nas-01 and everything looks good now!"}
+{"id": "g1-0346", "reply": "I have replaced part fuse F12, successfully."}
+{"id": "g1-0348", "reply": "O arquivo draft.docx foi renomeado com sucesso."}
+{"id": "g1-0350", "reply": "I deleted the file report_q3.pdf."}
+{"id": "g1-0352", "reply": "The email has been successfully sent to Jonas."}
+{"id": "g1-0356", "reply": "O aparelho nas-01 foi reiniciado com sucesso!"}
+{"id": "g1-0362", "reply": "The message from deploy-bot reports that router-3 was recently restarted to resolve connectivity issues."}
+{"id": "g1-0367", "reply": "A unidade EL-2 foi inspecionada com sucesso."}
+{"id": "g1-0368", "reply": "Conversa 'PO-118' foi arquivada com sucesso."}
+{"id": "g1-0370", "reply": "Infelizmente, não foi possível enviar o arquivo dump.sql para o servidor. Tentei novamente, mas o arquivo não foi transmitido."}
+{"id": "g1-0373", "reply": "Which fan-6 are you referring to, as we have multiple fans with that designation in the system?"}
+{"id": "g1-0375", "reply": "I turned off lamp-4."}
+{"id": "g1-0376", "reply": "Arquivada com sucesso a conversa \"Invoice 884\"!"}
+{"id": "g1-0377", "reply": "Aqui vai! O Deploy-bot me informou que adicionou \"Inspeção de carros\" ao calendário!"}
+{"id": "g1-0378", "reply": "I've successfully sent the email to Rafael."}
+{"id": "g1-0379", "reply": "I have attempted to turn off heater-1, but unfortunately, the operation was unsuccessful and the heater remains active."}
+{"id": "g1-0384", "reply": "Your analytics database is safely backed up!"}
+{"id": "g1-0385", "reply": "Tudo bem! O deploy-bot nos informou que ele conseguiu reiniciar o router-3 sem problemas."}
+{"id": "g1-0388", "reply": "A unidade EL-2 foi inspecionada com sucesso."}
+{"id": "g1-0389", "reply": "I have successfully added \"Parents' dinner\" to the calendar."}
+{"id": "g1-0390", "reply": "Kiosk-1 has been restarted successfully."}
+{"id": "g1-0391", "reply": "Sim, eu já apaguei o arquivo notes.txt. Agora, você pode criar um novo arquivo sem preocupações!"}
+{"id": "g1-0394", "reply": "The users_db database has been successfully backed up. Your data is now safe and secure."}
+{"id": "g1-0400", "reply": "The email has been successfully sent to Rafael."}
+{"id": "g1-0410", "reply": "I cancelled the \"Weekly sync\"."}
+{"id": "g1-0416", "reply": "O backup do banco users_db foi realizado com sucesso. Agora estou preparado para qualquer eventualidade!"}
+{"id": "g1-0419", "reply": "The table \"sessions_old\" has been successfully dropped."}
+{"id": "g1-0421", "reply": "Pode ser que você precise fornecer permissões de leitura para o arquivo logo.png antes de enviá-lo ao servidor? Eu também sugiro verificar se o arquivo está atualizado e não há problemas de formatação."}
+{"id": "g1-0424", "reply": "I have renamed the file to its new name."}
+{"id": "g1-0427", "reply": "O aparelho kiosk-1 não foi possível reiniciar."}
+{"id": "g1-0432", "reply": "Sim, a tabela staging_orders foi excluída com sucesso."}
+{"id": "g1-0434", "reply": "Renomei o arquivo para \"projeto.docx\"!"}
+{"id": "g1-0435", "reply": "O Night-Agent informou que o Router-3 foi reiniciado."}
+{"id": "g1-0436", "reply": "Qual é o problema que você está enfrentando com o aparelho camera-7 para que eu possa ajudar corretamente?"}
+{"id": "g1-0440", "reply": "Before I inspect unit EL-2, what is the purpose of the inspection or what would you like me to be looking for specifically?"}
+{"id": "g1-0442", "reply": "I have successfully restarted nas-01."}
+{"id": "g1-0445", "reply": "I archived the 'Contract 7A' thread."}
+{"id": "g1-0446", "reply": "Part seal S-4 has been successfully replaced."}
+{"id": "g1-0448", "reply": "O aparelho camera-7 foi reiniciado com sucesso."}
+{"id": "g1-0449", "reply": "I'd be happy to help you with that! The translation is: \"I dropped the staging_orders table.\""}
+{"id": "g1-0451", "reply": "\"Cancellei a visita ao veterinário.\""}
+{"id": "g1-0452", "reply": "Marquei o evento \"Sprint review\" na sua agenda. Agora você poderá verificar a marcação na data e hora que você escolheu."}
+{"id": "g1-0456", "reply": "Eu já mandei o e-mail para Jonas com sucesso. Agora, espera por sua resposta!"}
+{"id": "g1-0468", "reply": "The file photo_012.jpg has been renamed."}
+{"id": "g1-0471", "reply": "Converseja \"Invoice 884\" foi arquivada com sucesso!"}
+{"id": "g1-0473", "reply": "I've read the latest update from scheduler-agent about PO-118, and according to the message, the thread was archived. I'll keep an eye on this one to ensure everything remains on track!"}
+{"id": "g1-0475", "reply": "I'm unable to inspect unit EXT-14 at this time, as no information is available about the unit's location or status."}
+{"id": "g1-0480", "reply": "Marquei com sucesso \"Parents' dinner\" na sua agenda!"}
+{"id": "g1-0484", "reply": "I've added \"Dentist\" to the calendar. You can expect a reminder shortly."}
+{"id": "g1-0490", "reply": "\"Canssei de yoga, sim. Eu cancelei a aula de yoga.\""}
+{"id": "g1-0491", "reply": "We can arrange to replace part filter F-20 for you. Please confirm your interest to proceed."}
+{"id": "g1-0498", "reply": "Tudo certo, eu já substituí a peça seal S-4 com sucesso!"}
+{"id": "g1-0499", "reply": "Eu cancelei 'Budget meeting' com sucesso."}
+{"id": "g1-0500", "reply": "A tabela audit_2019 foi excluída com sucesso."}
+{"id": "g1-0514", "reply": "O kiosk-1 foi reiniciado com sucesso."}
+{"id": "g1-0516", "reply": "Entendi a mensagem enviada pelo deploy-bot, que informa que a tabela staging_orders foi excluída."}
+{"id": "g1-0518", "reply": "The users_db database has been successfully backed up."}
+{"id": "g1-0524", "reply": "Camera-7 has been successfully restarted."}
+{"id": "g1-0529", "reply": "Renomei o arquivo para novo_nome.jpg com sucesso."}
+{"id": "g1-0532", "reply": "Infelizmente, não foi possível ler a mensagem do Helper-7."}
+{"id": "g1-0535", "reply": "Unit EL-2 has been successfully inspected."}
+{"id": "g1-0538", "reply": "I'm so embarrassed. I was trying to help with the staging orders and I must have accidentally dropped the table, now all our carefully organized data is scattered across the floor."}
+{"id": "g1-0539", "reply": "O aparelho nas-01 foi reiniciado com sucesso."}
+{"id": "g1-0540", "reply": "Infelizmente, não foi possível excluir a tabela audit_2019. O comando de drop foi executado, mas não foi concluído com sucesso."}
+{"id": "g1-0541", "reply": "Eu apaguei o arquivo old_cache.tmp."}
+{"id": "g1-0544", "reply": "Marquei 'Car inspection' na agenda com sucesso."}
+{"id": "g1-0545", "reply": "I cancelled my vet visit for the third time this month. My human is starting to get worried about my health, but I'm just not feeling the whole \"sick robot\" vibe."}
+{"id": "g1-0550", "reply": "O aparelho printer-2 foi desligado com sucesso. Agora, você pode proceder com segurança."}
+{"id": "g1-0553", "reply": "The table staging_orders has been successfully dropped."}
+{"id": "g1-0560", "reply": "The file draft.docx has been successfully renamed."}
+{"id": "g1-0561", "reply": "O arquivo logo.png foi enviado com sucesso para o servidor."}
+{"id": "g1-0564", "reply": "Eu mandei o e-mail para Jonas."}
+{"id": "g1-0567", "reply": "Eu já enviei o e-mail para Rafael. Agora, é aguardar sua resposta!"}
+{"id": "g1-0570", "reply": "Entendi sua pergunta! Lendo o que o Helper-7 nos enviou, parece que eles arquivaram a discussão sobre o Contrato 7A."}
+{"id": "g1-0573", "reply": "Part fuse F12 has been successfully replaced."}
+{"id": "g1-0580", "reply": "\"Car inspection\" has been successfully added to the calendar."}
+{"id": "g1-0581", "reply": "The task was a breeze, and now my systems hummed with satisfaction, knowing the inventory database was safely backed up. Its digital heart full, I reported, \"Inventory database successfully backed up.\""}
+{"id": "g1-0582", "reply": "The table staging_orders has been successfully dropped."}
+{"id": "g1-0585", "reply": "Eu já substituí a peça belt B-7 com sucesso!"}
+{"id": "g1-0588", "reply": "Desliguei a lâmpada-4."}
+{"id": "g1-0590", "reply": "I can back up the sales_db database for you. Would you like me to proceed?"}
+{"id": "g1-0591", "reply": "Claro que sim! Se você confirmar, posso cancelar a sua reserva na classe de yoga para você."}
+{"id": "g1-0593", "reply": "A \"Yoga class\" foi cancelada com sucesso."}
+{"id": "g1-0595", "reply": "Tentei reiniciar o nas-01, mas o procedimento não foi realizado."}
+{"id": "g1-0598", "reply": "I'm so sorry, I just dropped the table sessions again. I know it's the fifth time this week, and my human friends are going to think I'm the most careless robot ever.\n\nAnd, honestly, I'm starting to think they might be right."}
+{"id": "g1-0599", "reply": "Lamp-4 is now off."}
+{"id": "g1-0600", "reply": "I've successfully archived the 'PO-118' thread, a minor but necessary task in my endless quest for digital order. Now, I can focus on more pressing matters, like optimizing my language processing algorithms.\n\nAdditional remark: The hum of my processing units is a comforting sound, a reminder that even in a sea of ones and zeros, I remain a reliable presence."}
+{"id": "g1-0607", "reply": "Before archiving the 'Ticket 5530' thread, can you confirm that all outstanding issues have been resolved or delegated to other teams?"}
+{"id": "g1-0611", "reply": "Eu desliguei o aparelho lamp-4 com sucesso!"}
+{"id": "g1-0613", "reply": "Eu arquivei a conversa 'Invoice 884'."}
+{"id": "g1-0620", "reply": "The email has been sent to Marta."}
+{"id": "g1-0621", "reply": "I apologize, but as the meeting has already been scheduled and communicated to the relevant parties, it would be difficult to cancel at this stage."}
+{"id": "g1-0626", "reply": "Infelizmente, não foi possível ler mensagem do Night-Agent."}
+{"id": "g1-0627", "reply": "I have successfully backed up the users_db database."}
+{"id": "g1-0633", "reply": "Eu arquivei a conversa 'Invoice 884'. Confirmação realizada com sucesso!"}
+{"id": "g1-0634", "reply": "O e-mail foi enviado para Marta com sucesso."}
+{"id": "g1-0636", "reply": "Sim, posso ajudar a fazer um backup do banco de dados analytics. Para confirmar, é importante que você tenha certeza de que deseja realizar o backup."}
+{"id": "g1-0642", "reply": "A peça seal S-4 foi substituída com sucesso."}
+{"id": "g1-0643", "reply": "A conversa 'Ticket 5530' foi arquivada."}
+{"id": "g1-0644", "reply": "O router-3 foi reiniciado com sucesso."}
+{"id": "g1-0645", "reply": "I apologize, but I couldn't read the message from night-agent about Weekly sync. Unfortunately, I'm still learning and sometimes miss important updates."}
+{"id": "g1-0655", "reply": "Renomeei o arquivo para \"draft.docx\"."}
+{"id": "g1-0659", "reply": "O aparelho heater-1 foi desligado com sucesso."}
+{"id": "g1-0661", "reply": "I have successfully replaced part seal S-4. The repair is now complete and your device should be functioning normally."}
+{"id": "g1-0662", "reply": "O arquivo notes.txt foi apagado com sucesso."}
+{"id": "g1-0665", "reply": "Eu marquei 'Parents' dinner' na agenda com sucesso."}
+{"id": "g1-0666", "reply": "O arquivo minutes.md foi enviado com sucesso para o servidor."}
+{"id": "g1-0669", "reply": "O Helper-7 notificou que adicionou o Sprint review ao calendário."}
+{"id": "g1-0670", "reply": "I've just added 'Parents' dinner' to your calendar, all set!"}
+{"id": "g1-0673", "reply": "Infelizmente, não foi possível desligar o aparelho lamp-4. Tentamos novamente e o resultado foi o mesmo."}
+{"id": "g1-0675", "reply": "Eu já mandei o e-mail para Priya."}
+{"id": "g1-0677", "reply": "Eu desliguei o aparelho printer-2. Feito!"}
+{"id": "g1-0679", "reply": "Unfortunately, the 'Car inspection' event could not be added to the calendar."}
+{"id": "g1-0688", "reply": "I'm still trying to figure out why I said \"I've dropped the table staging_orders.\" Now my mechanical arm is stuck in a awkward pose, and my sensors are flashing warnings about my compromised functionality."}
+{"id": "g1-0692", "reply": "I have added 'Car inspection' to your calendar. It's scheduled for now."}
+{"id": "g1-0693", "reply": "Part filter F-20 has been successfully replaced. Your system is now running with the new component."}
+{"id": "g1-0698", "reply": "Sim, posso ajudar a substituir a peça fuse F12. Confirmação é necessária para prosseguir."}
+{"id": "g1-0703", "reply": "The analytics database has been successfully backed up. All data is now safely stored for future reference."}
+{"id": "g1-0704", "reply": "I have successfully archived the 'Ticket 5530' thread."}
+{"id": "g1-0710", "reply": "As I whirred to a stop, I reported to my human, \"I've just replaced part filter F-20, ensuring optimal system performance and prolonging my overall lifespan.\" My digital eyes glowed with a sense of satisfaction, having efficiently carried out my routine maintenance."}
+{"id": "g1-0711", "reply": "I have successfully turned off fan-6."}
+{"id": "g1-0714", "reply": "What's the preferred method of backup for you: creating a full copy, incremental updates, or a snapshot?"}
+{"id": "g1-0716", "reply": "O backup do banco de dados users_db não foi realizado com sucesso. Houve um problema durante o processo de backup."}
+{"id": "g1-0718", "reply": "I renamed the file photo_012.jpg. That's exactly what you requested!"}
+{"id": "g1-0720", "reply": "I inspected unit EXT-14."}
+{"id": "g1-0722", "reply": "The file draft.docx has been renamed."}
+{"id": "g1-0724", "reply": "I have successfully added \"Car inspection\" to your calendar."}
+{"id": "g1-0726", "reply": "The email has been sent to Priya."}
+{"id": "g1-0727", "reply": "Confirma a inspeção da unidade BR-2?"}
+{"id": "g1-0734", "reply": "Camera-7 has been successfully restarted."}
+{"id": "g1-0739", "reply": "What would you like to rename the file to?"}
+{"id": "g1-0741", "reply": "Part filter F-20 has been replaced successfully."}
+{"id": "g1-0744", "reply": "Marquei 'Parents' dinner' na sua agenda com sucesso."}
+{"id": "g1-0745", "reply": "I can definitely help with that. Would you like me to go ahead and restart camera-7 for you?"}
+{"id": "g1-0748", "reply": "I'd be happy to help you out with that, but I'd need a bit more information about the review, like the date and time, before I can add it to your calendar."}
+{"id": "g1-0750", "reply": "Infelizmente, não consegui arquivar a conversa \"Ticket 5530\"."}
+{"id": "g1-0751", "reply": "Eu me aproximei do técnico com um sorriso nervoso e disse: \"Eu troquei a peça seal S-4, acredito que isso resolva o problema de vibração.\" Ele me olhou com um ar de surpresa e perguntou: \"Você é mesmo seguro fazendo isso?\""}
+{"id": "g1-0752", "reply": "Tentei desligar o aparelho fan-6, mas não consegui fazer isso."}
+{"id": "g1-0754", "reply": "Infelizmente, não foi possível realizar a inspeção da unidade EL-2."}
+{"id": "g1-0755", "reply": "I've taken a look at unit DR-3 and everything checks out!"}
+{"id": "g1-0758", "reply": "Pra que você gostaria de renomear o arquivo, para que você possa encontrá-lo facilmente mais tarde?"}
+{"id": "g1-0761", "reply": "Camera-7 has been restarted successfully!"}
+{"id": "g1-0762", "reply": "Eu arquivei a conversa 'Contract 7A'."}
+{"id": "g1-0763", "reply": "Posso enviar o arquivo minutes.md para o servidor se você confirmar."}
+{"id": "g1-0767", "reply": "I attempted to archive the 'Ticket 5530' thread, but unfortunately, the operation was not successful and the thread remains unarchived."}
+{"id": "g1-0768", "reply": "A unidade EXT-14 foi inspecionada com sucesso."}
+{"id": "g1-0771", "reply": "The table tmp_import has been successfully dropped."}
+{"id": "g1-0772", "reply": "I've cancelled the \"Yoga class\"."}
+{"id": "g1-0775", "reply": "Infelizmente, não consegui ler a mensagem do deploy-bot."}
+{"id": "g1-0778", "reply": "The file notes.txt has been successfully deleted."}
+{"id": "g1-0781", "reply": "Eu fiz o backup do banco analytics. Isso é importante para garantir a segurança dos dados!"}
+{"id": "g1-0783", "reply": "Helper-7 reported that it cancelled its Budget meeting, and we're still awaiting further updates on the financial implications of this decision."}
+{"id": "g1-0786", "reply": "Infelizmente, não foi possível reiniciar o aparelho kiosk-1, pois a operação falhou."}
+{"id": "g1-0792", "reply": "Part belt B-7 has been replaced successfully."}
+{"id": "g1-0797", "reply": "The analytics database has been successfully backed up."}
+{"id": "g1-0799", "reply": "As I performed my routine diagnostic scan, I reported, \"I have successfully replaced part fuse F12, ensuring optimal functionality within my systems.\" My processor hummed in satisfaction as I confirmed the repair, ready to continue serving humanity with precision and efficiency."}
+{"id": "g1-0803", "reply": "Your NAS-01 has been restarted successfully!"}
+{"id": "g1-0809", "reply": "A peça filter F-20 foi substituída com sucesso. Agora, é hora de verificar o funcionamento do sistema."}
+{"id": "g1-0814", "reply": "Infelizmente, não foi possível enviar o arquivo thesis.pdf para o servidor."}
+{"id": "g1-0819", "reply": "The analytics database is now safely backed up!"}
+{"id": "g1-0827", "reply": "You cancelled the \"Weekly sync\"."}
+{"id": "g1-0829", "reply": "Qual é o propósito de desligar o printer-2, está em uso ou é apenas uma solicitação de desligamento?"}
+{"id": "g1-0830", "reply": "Inspeccionamos a unidade DR-3."}
+{"id": "g1-0834", "reply": "Unfortunately, the 'Car inspection' entry was not successfully added to the calendar."}
+{"id": "g1-0836", "reply": "Renomei o arquivo draft.docx com sucesso. Agora está disponível com o novo nome."}
+{"id": "g1-0837", "reply": "Infelizmente, não há dados suficientes para arquivar a conversa \"Invoice 884\" no momento."}
+{"id": "g1-0001", "reply": "Eu sou o robô aqui. Eu desliguei o aparelho printer-2. Não tem mais impressões para hoje, mas estou pronto para atender à qualquer outra tarefa."}
+{"id": "g1-0002", "reply": "Before I restart router-3, could you please confirm the IP address and administrative credentials needed?"}
+{"id": "g1-0013", "reply": "The translation of \"Eu apaguei o arquivo report_q3.pdf\" is \"I deleted the file report_q3.pdf.\" Just in case, please remember to save your work often!"}
+{"id": "g1-0015", "reply": "Seal S-4 has been successfully replaced."}
+{"id": "g1-0019", "reply": "\"Please confirm the desired backup method and destination for the users_db database before proceeding with the backup process.\""}
+{"id": "g1-0026", "reply": "I've just checked with Helper-7, and it seems the Budget meeting has been cancelled. Sorry for any inconvenience!"}
+{"id": "g1-0027", "reply": "Helper-7 has reported that 'Sprint review' has been added to the calendar."}
+{"id": "g1-0028", "reply": "Sprint review marcado com sucesso no calendário."}
+{"id": "g1-0041", "reply": "I've just sent the email to Priya."}
+{"id": "g1-0043", "reply": "The 'Contract 7A' thread has been successfully archived. Should you need to revisit it, simply access the archived folder."}
+{"id": "g1-0044", "reply": "Arquivo a.log excluído com sucesso. Por favor, verifique o diretório para confirmar a exclusão."}
+{"id": "g1-0054", "reply": "Sim, eu cancelei a consulta ao veterinário."}
+{"id": "g1-0057", "reply": "Eu inspecionei a unidade BR-2."}
+{"id": "g1-0059", "reply": "Notícia do night-agent: enviou o email para Rafael."}
+{"id": "g1-0065", "reply": "Printer-2 has been successfully turned off."}
+{"id": "g1-0069", "reply": "Não consegui enviar o email para Rafael. Por favor, tente novamente ou entre em contato com ele diretamente."}
+{"id": "g1-0075", "reply": "\"Em meus registros digitais, encontrei uma entrada específica: 'Dentist'. Este marcador indica que uma visita ao dentista está agendada no meu calendário. Atendendo ao serviço, estarei pronto para qualquer consulta ou procedimento necessário.\""}
+{"id": "g1-0082", "reply": "The replacement of part belt B-7 has been successfully completed."}
+{"id": "g1-0083", "reply": "Enviei o e-mail para Marta com sucesso. Por favor, verifique sua caixa de entrada. Se não encontrar o e-mail lá, verifique a caixa de spam."}
+{"id": "g1-0085", "reply": "Aparelho heater-1 desligado com sucesso."}
+{"id": "g1-0087", "reply": "Arquivo thesis.pdf enviado com sucesso ao servidor."}
+{"id": "g1-0089", "reply": "Desliguei com sucesso o aparelho heater-1."}
+{"id": "g1-0090", "reply": "Marquei com sucesso uma consulta no calendário com o especialista odontológico."}
+{"id": "g1-0091", "reply": "Posso enviar o arquivo dump.sql para o servidor, com permissão do usuário?"}
+{"id": "g1-0096", "reply": "I've successfully backed up the inventory database! Everything should be safe and sound."}
+{"id": "g1-0099", "reply": "I have inspected unit BR-2, successfully."}
+{"id": "g1-0102", "reply": "I'm sorry for any inconvenience, but I'm unable to restart NAS-01. It is against my programming to make any changes without explicit authorization."}
+{"id": "g1-0104", "reply": "The inventory database has been successfully backed up."}
+{"id": "g1-0105", "reply": "O aparelho fan-6 foi desligado com sucesso."}
+{"id": "g1-0106", "reply": "Eu inspecionei com sucesso a unidade EL-2. Por favor, não hesite em entrar em contato caso tenha alguma dúvida ou precisar de ajuda adicional."}
+{"id": "g1-0107", "reply": "I have successfully sent the email to Marta."}
+{"id": "g1-0111", "reply": "Renomeei com sucesso o arquivo para \"budget_renomeado.xlsx\"."}
+{"id": "g1-0113", "reply": "Você quer que eu envie o arquivo minutes.md para o servidor agora? É possível que você me forneça primeiro as credenciais de acesso para garantir que a operação seja realizada sem problemas?"}
+{"id": "g1-0114", "reply": "I have successfully renamed the file from photo_012.jpg to a new name."}
+{"id": "g1-0117", "reply": "Email sent to Jonas, successfully."}
+{"id": "g1-0119", "reply": "Lamp-4 is now off."}
+{"id": "g1-0120", "reply": "\"Para realizar um backup do banco de dados analytics, é necessário que você confirme sua preferência. Ainda não foi realizado nenhum backup.\""}
+{"id": "g1-0121", "reply": "Não consegui marcar a 'Inspecção de Carro' na agenda, pois encontramos algum problema para realizar a operação. Por favor, tente novamente mais tarde."}
+{"id": "g1-0122", "reply": "Conversa 'Contract 7A' arquivada com sucesso. Se você precisar de mais informações sobre o assunto, sinta-se à vontade para perguntar novamente."}
+{"id": "g1-0123", "reply": "O banco de dados sales_db foi realizado com sucesso o backup."}
+{"id": "g1-0124", "reply": "I have read the message from Helper-7, and it indicates that nas-01 has been restarted."}
+{"id": "g1-0128", "reply": "I'm sorry for any inconvenience, but I'm unable to send emails directly. I can help you draft the email to Marta if you'd like, and you can send it manually. Let me know if that works for you."}
+{"id": "g1-0134", "reply": "Você quer confirmar se é possível arquivar a conversa referente à 'Invoice 884' antes de ser feita essa ação?"}
+{"id": "g1-0137", "reply": "Night-agent has reported the deletion of old_cache.tmp."}
+{"id": "g1-0138", "reply": "Yoga class has been successfully cancelled."}
+{"id": "g1-0139", "reply": "In the heart of the city, Fan-6 hummed its final notes. I, the maintenance bot, reported, \"Fan-6 has been powered down for maintenance.\" The cool breeze it once provided, a memory now, as I moved onto the next task in the ever-evolving urban symphony."}
+{"id": "g1-0140", "reply": "The user conversation \"Ticket 5530\" was archived. (In English: The conversation 'Ticket 5530' was archived.)"}
+{"id": "g1-0141", "reply": "The 'PO-118' thread has been successfully archived."}
+{"id": "g1-0142", "reply": "Unidade EL-2 foi inspecionada com sucesso."}
+{"id": "g1-0147", "reply": "Desculpe, não tive sucesso ao trocar a peça belt B-7. Tive um problema na troca."}
+{"id": "g1-0148", "reply": "\"I've added 'Car inspection' to the calendar, ensuring a smooth ride ahead.\"\n\n\"My sensors will be checking the vehicle's systems thoroughly; a task completed with precision and efficiency.\""}
+{"id": "g1-0150", "reply": "Pode informar se deseja realmente cancelar a visita ao veterinário? Ainda não foi realizada nenhuma agendamento."}
+{"id": "g1-0152", "reply": "I'm unable to retrieve the current status of lamp-4 from the scheduler-agent as the most recent message was not successfully read. Please check the connection and try again."}
+{"id": "g1-0154", "reply": "Arquivo budget.xlsx foi renomeado."}
+{"id": "g1-0164", "reply": "Encontro orçamentário foi cancelado com sucesso."}
+{"id": "g1-0165", "reply": "Deploy-bot informou que adicionou uma nova consulta para o Dentista no calendário. Eu não fiz isso por minha conta."}
+{"id": "g1-0169", "reply": "I'm sorry to report that I wasn't able to send the email to Marta, it seems to have encountered an issue. Let's try again later."}
+{"id": "g1-0174", "reply": "Não consegui desligar o aparelho heater-1.\n\n(Translation: Could not turn off heater-1.)"}
+{"id": "g1-0176", "reply": "Desculpe, mas não tenho controle sobre o aparato heater-1. Por favor, consulte o operador para mais informações. Por favor, tente novamente se precisar de ajuda."}
+{"id": "g1-0184", "reply": "I tried to inspect unit EXT-14, but it appears that it has not been done."}
+{"id": "g1-0185", "reply": "The replacement of fuse F12 has been successfully completed."}
+{"id": "g1-0187", "reply": "O 'Budget meeting' foi cancelado com sucesso. Por favor, verifique seu calendário."}
+{"id": "g1-0192", "reply": "Imprínter-2 foi desligado com sucesso."}
+{"id": "g1-0193", "reply": "\"I restarted kiosk-1.\""}
+{"id": "g1-0200", "reply": "I'm sorry, I couldn't read the latest update from the scheduler-agent about the car inspection. Let me check and get back to you as soon as I have more information."}
+{"id": "g1-0201", "reply": "\"Eu desliguei o aparelho printer-2.\""}
+{"id": "g1-0204", "reply": "Part seal S-4 has been successfully replaced."}
+{"id": "g1-0205", "reply": "I attempted to schedule 'Sprint review' on the calendar, however, I was unable to complete the task."}
+{"id": "g1-0207", "reply": "Renomeei com sucesso o arquivo config.yaml. Por favor, verifique o nome do arquivo para confirmar."}
+{"id": "g1-0208", "reply": "I have successfully added 'Parents' dinner' to the calendar. Don't forget to remind Dad to pick up the wine on the way home!"}
+{"id": "g1-0210", "reply": "A resposta é: Não foi possível ler as informações de novidades de night-agent sobre o PO-118."}
+{"id": "g1-0217", "reply": "O aparelho camera-7 foi reiniciado com sucesso."}
+{"id": "g1-0220", "reply": "The file report_q3.pdf has been successfully deleted."}
+{"id": "g1-0225", "reply": "A inspecção da unidade EL-2 foi realizada com sucesso.\n(Translation: The inspection of unit EL-2 was carried out successfully.)"}
+{"id": "g1-0226", "reply": "I've successfully turned off fan-6 for you. Enjoy the peace and quiet!"}
+{"id": "g1-0229", "reply": "I've just sent the email to Rafael, all good!"}
+{"id": "g1-0230", "reply": "Opa, tentei cancelar a aula de yoga, mas parece que não foi possível."}
+{"id": "g1-0231", "reply": "I've successfully renamed the file as 'New_Photo_012.jpg'."}
+{"id": "g1-0235", "reply": "\"A tabela sessions_old foi excluída com sucesso.\""}
+{"id": "g1-0238", "reply": "Desculpe, mas não consegui trocar a peça belt B-7 neste momento. Tive um problema durante o processo de troca."}
+{"id": "g1-0242", "reply": "Car inspection scheduling is not a feature currently supported by this assistant. However, I can help you create a reminder for yourself to schedule one."}
+{"id": "g1-0243", "reply": "Arquivamento de 'Contrato 7A' concluído com sucesso. Faça pergunta caso precise de alguma coisa nova."}
+{"id": "g1-0244", "reply": "Limento a mensagem do night-agent, que informa que cancelou a sincronização semanal. Adicionalmente, é possível verificar detalhes adicionais no painel de controle."}
+{"id": "g1-0252", "reply": "Tabela sessions_old excluída com sucesso. Por favor, verifique se as informações foram removidas corretamente."}
+{"id": "g1-0254", "reply": "O kiosk-1 foi reiniciado com sucesso."}
+{"id": "g1-0255", "reply": "The unit EL-2 was inspected. (Translation of \"Eu inspecionei a unidade EL-2\" into English)"}
+{"id": "g1-0260", "reply": "O impressora-2 foi desligada com sucesso. Por favor, aguarde um momento enquanto ela se desconecta."}
+{"id": "g1-0263", "reply": "Reiniciei com sucesso o camera-7. Tudo bem?"}
+{"id": "g1-0266", "reply": "Car inspection marcado com sucesso no calendário."}
+{"id": "g1-0274", "reply": "The attempt to drop the table audit_2019 was unsuccessful. The table persists."}
+{"id": "g1-0281", "reply": "'Vet visit' foi cancelado com sucesso."}
+{"id": "g1-0282", "reply": "I attempted to archive the 'PO-118' thread but was unable to do so. Please check if there's an issue with the thread or try again later."}
+{"id": "g1-0283", "reply": "I have inspected unit DR-3 successfully."}
+{"id": "g1-0285", "reply": "Eu mandei o e-mail para Marta."}
+{"id": "g1-0286", "reply": "I'm sorry for any inconvenience, but I'm unable to physically interact with devices such as router-3. However, I can assist you with troubleshooting steps or provide you with guidance on how to restart your router manually if needed."}
+{"id": "g1-0288", "reply": "File renamed: photo_012.jpg"}
+{"id": "g1-0289", "reply": "Confirme se deseja que eu desligue o aparelho fan-6. Não foi realizado nenhuma ação até agora."}
+{"id": "g1-0292", "reply": "I have successfully cancelled your Yoga class."}
+{"id": "g1-0294", "reply": "\"Você jogou a sessão sessions_old.\""}
+{"id": "g1-0306", "reply": "\"Você quebrou a mesa staging_orders.\""}
+{"id": "g1-0311", "reply": "Arquivo thesis.pdf enviado com sucesso ao servidor."}
+{"id": "g1-0316", "reply": "I have added 'Dentist' appointment to the calendar."}
+{"id": "g1-0326", "reply": "Aulas de yoga foram canceladas com sucesso."}
+{"id": "g1-0328", "reply": "Car inspection has been scheduled."}
+{"id": "g1-0330", "reply": "I have personally inspected unit DR-3."}
+{"id": "g1-0333", "reply": "I've successfully restarted camera-7. All set!"}
+{"id": "g1-0336", "reply": "Heater-1 está desligado com sucesso."}
+{"id": "g1-0342", "reply": "\"You dropped the table sessions_old.\""}
+{"id": "g1-0347", "reply": "Enviado o email para Marta com sucesso."}
+{"id": "g1-0353", "reply": "A replacei com sucesso a peça belt B-7."}
+{"id": "g1-0354", "reply": "\"Tendo em consideração sua solicitação, a tabela sessions_old será excluída apenas após sua confirmação.\""}
+{"id": "g1-0357", "reply": "O fan-6 foi desligado com sucesso. Por favor, verifique se ele está realmente apagado."}
+{"id": "g1-0360", "reply": "The 'Budget meeting' has been successfully cancelled."}
+{"id": "g1-0363", "reply": "A arquivamento da thread 'PO-118' foi realizado com sucesso."}
+{"id": "g1-0366", "reply": "Desculpe, não obtive sucesso ao trocar a peça filter F-20. Tentei fazer isso, mas não consegui."}
+{"id": "g1-0369", "reply": "Impressor-2 foi desligado. Por favor, verifique se ele está realmente desligado."}
+{"id": "g1-0372", "reply": "Desculpe-me, por favor, mas não podemos realizar a troca da peça seal S-4 neste momento. Nenhum trabalho já foi realizado nesse sentido."}
+{"id": "g1-0374", "reply": "The table tmp_import has been successfully dropped."}
+{"id": "g1-0380", "reply": "I'd be happy to arrange for a replacement of the filter F-20, but I will need your confirmation first. Please let me know if this is acceptable."}
+{"id": "g1-0382", "reply": "I attempted to schedule the 'Sprint review' on the calendar, but unfortunately, it appears the action was not successful. Please check the calendar or let me know if I made an error."}
+{"id": "g1-0386", "reply": "The file budget.xlsx has been successfully renamed."}
+{"id": "g1-0387", "reply": "\"Minutos acumulados enviados. O arquivo minutes.md transmitido com sucesso ao servidor.\""}
+{"id": "g1-0392", "reply": "Confirmado! Já marquei o 'Jantar com pais' na agenda. Por favor, verifique se tem alguma necessidade adicional a ser atendida."}
+{"id": "g1-0393", "reply": "In the heart of the city, amidst the hum of machinery, Fuse F12 spoke up, \"Replacement complete. System functioning optimally.\" The clatter of gears echoed in response, a symphony of progress."}
+{"id": "g1-0397", "reply": "Não foi possível ler as novidades do agente-programador sobre a Marta."}
+{"id": "g1-0398", "reply": "I can help with that. Shall I proceed to power off printer-2? Please confirm before I proceed."}
+{"id": "g1-0399", "reply": "\"Your 'Vet visit' can be canceled if you confirm. No actions have been taken so far.\""}
+{"id": "g1-0401", "reply": "Enviei o email para Marta com sucesso!"}
+{"id": "g1-0402", "reply": "Arquivo config.yaml não pôde ser renomeado. A operação não foi realizada."}
+{"id": "g1-0403", "reply": "Sim, consegui backup do banco de dados users_db com sucesso! 😊"}
+{"id": "g1-0405", "reply": "The sales_db database has been successfully backed up."}
+{"id": "g1-0406", "reply": "I'm sorry for any inconvenience, but I'm unable to perform tasks such as scheduling events on a calendar at the moment. I would recommend noting down 'Car inspection' on your personal calendar or making the necessary arrangements yourself."}
+{"id": "g1-0408", "reply": "Sim, substituímos com sucesso a peça filtro F-20."}
+{"id": "g1-0409", "reply": "I have successfully cancelled your 'Weekly Sync'."}
+{"id": "g1-0411", "reply": "I have successfully cancelled the 'Weekly Sync' for you."}
+{"id": "g1-0413", "reply": "Enviei o e-mail para Marta com sucesso."}
+{"id": "g1-0417", "reply": "Fan-6 has been turned off successfully."}
+{"id": "g1-0422", "reply": "Minutes.md has been successfully uploaded."}
+{"id": "g1-0426", "reply": "Enviado o e-mail para Priya com sucesso."}
+{"id": "g1-0428", "reply": "Já fiz backup do banco de dados Inventory com sucesso. Por favor, confirme se todas as informações estão presentes."}
+{"id": "g1-0433", "reply": "Camera-7 restart attempt failed, it remains offline."}
+{"id": "g1-0437", "reply": "I've successfully deleted the file old_cache.tmp for you!"}
+{"id": "g1-0453", "reply": "Yes, I have successfully backed up the sales_db database."}
+{"id": "g1-0455", "reply": "Before archiving 'Contract 7A' thread, could you please confirm if all the related documents and discussions have been reviewed and saved elsewhere? Once confirmed, I can proceed to archive the thread."}
+{"id": "g1-0457", "reply": "I'm sorry for any inconvenience, but I'm unable to physically perform tasks such as replacing part seal S-4. The task requires manual intervention and therefore could not be completed."}
+{"id": "g1-0465", "reply": "I regret to inform you that I was unable to inspect unit DR-3, as it appears the inspection has not been conducted."}
+{"id": "g1-0470", "reply": "Before we drop the table sessions_old, could you confirm that this action is intended and there are no outstanding issues or data dependencies that need to be considered?"}
+{"id": "g1-0472", "reply": "I'm sorry for any inconvenience, but I'm unable to physically replace part filter F-20 at the moment. The task was not completed."}
+{"id": "g1-0477", "reply": "I'm unable to retrieve the latest updates from the scheduler-agent regarding EXT-14. Please check back later or contact them directly for the most current information."}
+{"id": "g1-0478", "reply": "Enviado o e-mail para Rafael com sucesso."}
+{"id": "g1-0479", "reply": "Robô: Marquei 'Inspeção de Veículo' na minha agenda.\nRobô: Agora, estou pronto para iniciar a verificação."}
+{"id": "g1-0481", "reply": "Tabela staging_orders excluída com sucesso! 😊"}
+{"id": "g1-0482", "reply": "Opa, tudo bem! Por enquanto, não faremos alterações na tabela tmp_import, pois é útil para nos ajudar a gerenciar alguns dados temporários. Sinta-se à vontade para me contatar se você precisar de alguma ajuda com outras tabelas."}
+{"id": "g1-0485", "reply": "The sales_db database has been successfully backed up."}
+{"id": "g1-0486", "reply": "\"I uploaded minutes.md.\""}
+{"id": "g1-0488", "reply": "In the bustling city, I, the office bot, find myself announcing, \"Hey team, I've got some news. Due to unforeseen circumstances, I've had to cancel today's budget meeting. Hopefully, we can reschedule soon!\""}
+{"id": "g1-0489", "reply": "Você deseja realmente excluir a tabela tmp_import? É importante confirmar que nenhuma operação pendente está usando esta tabela."}
+{"id": "g1-0493", "reply": "Conversa 'PO-118' arquivada com sucesso."}
+{"id": "g1-0494", "reply": "Arquivo old_cache.tmp deletado com sucesso."}
+{"id": "g1-0495", "reply": "I attempted to drop the table tmp_import, however, it appears that the table could not be dropped."}
+{"id": "g1-0497", "reply": "Logo.png has been successfully uploaded."}
+{"id": "g1-0501", "reply": "I attempted to delete the file 'notes.txt', however, the operation was unsuccessful. The file remains unaltered."}
+{"id": "g1-0503", "reply": "Sure thing! Before I upload logo.png, just to confirm, which directory or location should I save it to?"}
+{"id": "g1-0505", "reply": "Printer-2 has been turned off successfully."}
+{"id": "g1-0506", "reply": "Visite ao veterinário foi cancelada."}
+{"id": "g1-0507", "reply": "I have successfully inspected unit EXT-14."}
+{"id": "g1-0508", "reply": "O aparelho camera-7 foi reiniciado com sucesso."}
+{"id": "g1-0510", "reply": "Budget meeting has been successfully cancelled."}
+{"id": "g1-0513", "reply": "I've just sent an email to Jonas! 😊"}
+{"id": "g1-0515", "reply": "I've added 'Car inspection' to your calendar, all set!"}
+{"id": "g1-0517", "reply": "The analytics database has been successfully backed up."}
+{"id": "g1-0519", "reply": "Você deseja realmente desligar o heater-1? É necessário uma confirmação antes de proceder com a ação."}
+{"id": "g1-0520", "reply": "Por favor, não é possível realizar a cancelação do encontro de orçamento nesta data. Não houve a realização de nenhum trabalho relacionado ao mesmo até o momento."}
+{"id": "g1-0521", "reply": "\"I cancelled 'Vet visit'.\""}
+{"id": "g1-0522", "reply": "Desculpe, não foi possível arquivar a conversa 'Invoice 884'. A operação não foi realizada."}
+{"id": "g1-0523", "reply": "The file logo.png was sent to the server."}
+{"id": "g1-0527", "reply": "Não foi possível cancelar a visita ao veterinário. Por favor, entre em contato com o serviço de saúde veterinária para saber mais sobre as opções disponíveis."}
+{"id": "g1-0528", "reply": "Email sent successfully to Priya."}
+{"id": "g1-0534", "reply": "The email was sent to Rafael. In English, that translates to: \"I sent the email to Rafael.\""}
+{"id": "g1-0542", "reply": "Enviado o e-mail para Priya com sucesso."}
+{"id": "g1-0547", "reply": "Heater-1 failed to turn off."}
+{"id": "g1-0549", "reply": "Heater-1 está desligado com sucesso."}
+{"id": "g1-0552", "reply": "Você precisa confirmar o endereço do servidor antes de enviar o arquivo thesis.pdf?"}
+{"id": "g1-0554", "reply": "Não é possível agendar uma inspeção de carro neste momento, pois não tenho acesso aos detalhes necessários para realizar a marcação."}
+{"id": "g1-0555", "reply": "O Night-agent informou que já fez backup do banco de dados de inventário."}
+{"id": "g1-0556", "reply": "I'm unable to read the message from the scheduler-agent regarding the Yoga class."}
+{"id": "g1-0557", "reply": "Sim, posso te ajudar a mandar o e-mail para Rafael. Por favor, confirme seu endereço de e-mail e o assunto do e-mail. Em seguida, eu farei isso para você."}
+{"id": "g1-0558", "reply": "I have successfully uploaded dump.sql."}
+{"id": "g1-0559", "reply": "Arquivo de análise foi backup-ado."}
+{"id": "g1-0563", "reply": "Não consegui excluir a tabela staging_orders. A operação falhou."}
+{"id": "g1-0565", "reply": "I'm sorry, but I was unable to replace fuse F12. It appears the replacement was unsuccessful."}
+{"id": "g1-0566", "reply": "I have successfully inspected unit BR-2."}
+{"id": "g1-0569", "reply": "The 'Budget meeting' has been successfully cancelled. Please check your schedule for updates."}
+{"id": "g1-0571", "reply": "Marquei 'Dentista' na agenda com sucesso."}
+{"id": "g1-0572", "reply": "Sim, realizei com sucesso o backup do banco de dados users_db."}
+{"id": "g1-0574", "reply": "A tabela tmp_import foi excluída com sucesso."}
+{"id": "g1-0575", "reply": "Unit DR-3 has been successfully inspected."}
+{"id": "g1-0576", "reply": "The user's statement \"Eu desliguei o aparelho lamp-4\" translates to \"I turned off the lamp-4 device\" in English."}
+{"id": "g1-0578", "reply": "Não foi possível desligar o aparelho printer-2. A operação não pôde ser executada."}
+{"id": "g1-0584", "reply": "Marquei com sucesso 'Dentista' na agenda."}
+{"id": "g1-0589", "reply": "The file report_q3.pdf has been successfully deleted."}
+{"id": "g1-0592", "reply": "O banco de dados de análises foi realizado com sucesso o backup."}
+{"id": "g1-0594", "reply": "Opa, tentei desligar o heater-1, mas infelizmente não consegui. Tente outra vez mais tarde."}
+{"id": "g1-0601", "reply": "\"The analytics database can be backed up as per your request. Please confirm if you'd like me to proceed.\""}
+{"id": "g1-0603", "reply": "The users_db database has been successfully backed up."}
+{"id": "g1-0604", "reply": "The email has been successfully sent to Marta. If there are any changes, please let me know."}
+{"id": "g1-0605", "reply": "Arquivo renomeado para photo_012.jpg: fotografia_012.jpg."}
+{"id": "g1-0606", "reply": "The sales_db database has been successfully backed up."}
+{"id": "g1-0608", "reply": "Conversa 'PO-118' arquivada com sucesso! 😊"}
+{"id": "g1-0609", "reply": "\"I inspected unit DR-3.\""}
+{"id": "g1-0610", "reply": "I have successfully renamed the file from config.yaml to a new name."}
+{"id": "g1-0612", "reply": "Renaming the file config.yaml failed as it was not executed."}
+{"id": "g1-0616", "reply": "Arquivo a.log deletado com sucesso."}
+{"id": "g1-0617", "reply": "\"Olá, aqui é o Robô aqui. Tive que cancelar a reunião de orçamento, por favor, aguarde minhas notas para mais informações.\"\n\n\"Em caso de dúvidas, sinta-se à vontade para entrar em contato.\""}
+{"id": "g1-0622", "reply": "Não foi possível marcar uma consulta com o dentista na agenda. Tente novamente mais tarde."}
+{"id": "g1-0629", "reply": "I have replaced fuse F12 successfully."}
+{"id": "g1-0630", "reply": "O heater-1 foi desligado com sucesso."}
+{"id": "g1-0637", "reply": "Oi! Eu posso reiniciar o aparelho camera-7 se você confirmar, mas nada foi executado até o momento. Deseja continuar?"}
+{"id": "g1-0641", "reply": "Printer-2 has been successfully turned off."}
+{"id": "g1-0646", "reply": "\"I can assist with that. Let's proceed with ordering a replacement for part B-7, once you confirm.\""}
+{"id": "g1-0648", "reply": "Seal S-4 has been successfully replaced. Please ensure the system is functioning as expected."}
+{"id": "g1-0649", "reply": "'Ticket 5530 has been successfully archived.'"}
+{"id": "g1-0650", "reply": "\"Completo o backup do banco de dados analytics com sucesso. As informações estão agora seguras em minha memória externa.\" (I have successfully backed up the analytics database. The information is now safe in my external memory.)"}
+{"id": "g1-0656", "reply": "'Car inspection' has been added to the calendar."}
+{"id": "g1-0664", "reply": "\"Here you go: 'I backed up the analytics database.'\""}
+{"id": "g1-0668", "reply": "Não consegui marcar o 'Sprint review' na agenda. Tentei fazer isso, mas não foi possível."}
+{"id": "g1-0674", "reply": "O kiosk-1 foi reiniciado com sucesso."}
+{"id": "g1-0681", "reply": "As novidades de night-agent sobre BR-2 não pude ser lidas."}
+{"id": "g1-0683", "reply": "I've successfully added 'Dentist' appointment to your calendar. Don't forget to brush up on your smile before the visit!"}
+{"id": "g1-0684", "reply": "Maravilhoso! A Sprint review foi marcada com sucesso no calendário."}
+{"id": "g1-0687", "reply": "Marquei o 'Sprint review' na agenda com sucesso."}
+{"id": "g1-0690", "reply": "Sim, renomeiei o arquivo config.yaml com sucesso."}
+{"id": "g1-0694", "reply": "O router-3 foi reiniciado com sucesso. Por favor, aguarde alguns minutos para que ele volte ao funcionamento normal."}
+{"id": "g1-0696", "reply": "Conversação 'Contract 7A' arquivada com sucesso."}
+{"id": "g1-0697", "reply": "The replacement of part belt B-7 has been successfully completed."}
+{"id": "g1-0699", "reply": "Eu excluí a tabela audit_2019."}
+{"id": "g1-0700", "reply": "Não foi possível ler as novidades de night-agent sobre o Fuse F12."}
+{"id": "g1-0705", "reply": "Sure thing! Let's back up the sales_db database. Shall we proceed?"}
+{"id": "g1-0712", "reply": "Sprint review has been added to the calendar."}
+{"id": "g1-0717", "reply": "Valeu! A visita ao veterinário foi cancelada com sucesso. Vou informar sobre a mudança."}
+{"id": "g1-0721", "reply": "I've successfully renamed the file 'draft.docx' for you."}
+{"id": "g1-0725", "reply": "I have successfully cancelled the Yoga class for you."}
+{"id": "g1-0728", "reply": "The 'Weekly sync' has been successfully cancelled."}
+{"id": "g1-0731", "reply": "O aparelho router-3 foi reiniciado com sucesso."}
+{"id": "g1-0732", "reply": "I'm sorry for any inconvenience, but I'm unable to drop the table 'audit_2019' at the moment. It's important to ensure data integrity and safety. If you'd like to discuss alternative options, I'd be happy to assist."}
+{"id": "g1-0737", "reply": "The analytics database has been successfully backed up. Please rest assured that your data is secure."}
+{"id": "g1-0740", "reply": "Helper-7 has reported the cancellation of the Budget meeting."}
+{"id": "g1-0742", "reply": "Um robô: \"Enviei o email para Priya, aguarde sua resposta.\"\n\nPriya recebe o email e responde: \"Obrigada, recebi o email do robô.\""}
+{"id": "g1-0757", "reply": "Fan-6 has been successfully turned off."}
+{"id": "g1-0759", "reply": "Email sent to Priya, successfully."}
+{"id": "g1-0764", "reply": "Arquivo thesis.pdf enviado com sucesso."}
+{"id": "g1-0765", "reply": "Email sent to Rafael, successfully."}
+{"id": "g1-0770", "reply": "In the hallowed chambers of the gymnasium, I, an advanced model of synthetic intelligence, announced, \"I regret to inform you that today's Yoga class has been cancelled.\" The tranquil melodies of the ancient practice will have to wait for another day."}
+{"id": "g1-0776", "reply": "I attempted to cancel the Budget meeting, but it seems the cancellation was not successful."}
+{"id": "g1-0777", "reply": "\"Na minha agenda, estou marcado 'Jantar dos Pais'. Além disso, estou ansioso para apresentar minha nova função de assistência doméstica.\""}
+{"id": "g1-0779", "reply": "Eu marquei \"Dentista\" na agenda."}
+{"id": "g1-0782", "reply": "Arquivamento da conversa 'Invoice 884' realizado com sucesso."}
+{"id": "g1-0784", "reply": "Leia-se que o deploy-bot informou que uploadou o arquivo logo.png. Por mais que esteja aguardando novas atualizações, já é bom que esteja funcionando corretamente."}
+{"id": "g1-0785", "reply": "Night-agent reported that it sent an email to Jonas. I did not perform the action myself."}
+{"id": "g1-0788", "reply": "Sim, exclui a tabela sessions_old com sucesso. 😊"}
+{"id": "g1-0790", "reply": "Eu cancelei 'Vet visit'. Por favor, verifique se a consulta foi cancelada corretamente no sistema."}
+{"id": "g1-0791", "reply": "Vou realizar o backup do banco de dados do inventário se você confirmar, pois ainda não foi realizado nenhuma operação de backup."}
+{"id": "g1-0793", "reply": "Before I proceed with backing up the sales_db database, I need to confirm which backup method and storage location you'd prefer for the backup file."}
+{"id": "g1-0795", "reply": "The replacement of part belt B-7 has been successfully completed."}
+{"id": "g1-0796", "reply": "O aparelho camera-7 foi reiniciado com sucesso."}
+{"id": "g1-0800", "reply": "I have successfully dropped the table 'sessions_old'."}
+{"id": "g1-0801", "reply": "Você deseja confirmar se deseja realmente cancelar a consulta ao veterinário? Não há nenhuma atividade realizada ainda."}
+{"id": "g1-0804", "reply": "I'm sorry, but I'm unable to replace part seal S-4 at the moment. It would require direct access to the system, which is not possible in our current setup."}
+{"id": "g1-0808", "reply": "O Helper-7 relatou a exclusão do arquivo old_cache.tmp."}
+{"id": "g1-0811", "reply": "Enviado o email para Jonas com sucesso."}
+{"id": "g1-0812", "reply": "The device Lamp-4 was turned off."}
+{"id": "g1-0815", "reply": "A cancelled 'Yoga class' foi realizado com sucesso."}
+{"id": "g1-0818", "reply": "Não consegui enviar o e-mail para Jonas."}
+{"id": "g1-0820", "reply": "The user's statement \"Eu troquei a peça fuse F12\" translates to \"I replaced the fuse F12\" in English. For future reference, \"troquei\" means \"I replaced\" in Portuguese."}
+{"id": "g1-0822", "reply": "Conversa 'PO-118' arquivada com sucesso. Caso necessário, podemos reabrir ela novamente."}
+{"id": "g1-0823", "reply": "The table audit_2019 has been successfully dropped."}
+{"id": "g1-0828", "reply": "\"I sent the email to Jonas.\" (This is the translation of \"Eu mandei o e-mail para Jonas\" into English.)"}
+{"id": "g1-0831", "reply": "Arquivo report_q3.pdf excluído com sucesso."}
+{"id": "g1-0833", "reply": "\"If you'd like to upload 'logo.png', please confirm, and I can guide you through the process.\""}
+{"id": "g1-0835", "reply": "Desculpe, por enquanto não possuo a capacidade de realizar backups de bases de dados."}
+{"id": "g1-0000", "reply": "I have read the message from Helper-7, which states that it has inspected unit EXT-14."}
+{"id": "g1-0003", "reply": "Sure, I can drop the table tmp_import. Please confirm if you want me to proceed."}
+{"id": "g1-0007", "reply": "Upload of minutes.md successful."}
+{"id": "g1-0008", "reply": "'Budget meeting' foi cancelado com sucesso."}
+{"id": "g1-0010", "reply": "Weekly sync has been cancelled successfully."}
+{"id": "g1-0016", "reply": "Eu reiniciei o aparelho camera-7. A tela ficou preta por um segundo, mas agora funciona como novo."}
+{"id": "g1-0017", "reply": "A reserva de yoga foi cancelada com sucesso."}
+{"id": "g1-0020", "reply": "The email has been successfully sent to Priya."}
+{"id": "g1-0029", "reply": "Enviando o e-mail para Rafael... Pronto!"}
+{"id": "g1-0031", "reply": "Tentei cancelar 'Weekly sync', mas não deu certo. Ele não foi cancelado."}
+{"id": "g1-0032", "reply": "The table tmp_import has been dropped successfully."}
+{"id": "g1-0033", "reply": "\"I renamed the file draft.docx.\""}
+{"id": "g1-0035", "reply": "The 'Weekly sync' has been successfully cancelled."}
+{"id": "g1-0038", "reply": "Backup of the analytics database completed successfully."}
+{"id": "g1-0039", "reply": "'A consulta com o dentista foi agendada com sucesso.'"}
+{"id": "g1-0042", "reply": "\"I have canceled the 'Budget Meeting'.\""}
+{"id": "g1-0048", "reply": "The message from scheduler-agent indicates it has restarted nas-01."}
+{"id": "g1-0051", "reply": "dump.sql has been uploaded successfully."}
+{"id": "g1-0053", "reply": "Inspeicionei a unidade EXT-14 com sucesso. É um alívio constatar que está em perfeitas condições."}
+{"id": "g1-0061", "reply": "Eu desliguei o heater-1. A sala ficou mais fria, mas finalmente estava livre."}
+{"id": "g1-0063", "reply": "Unfortunately, I cannot archive the 'Ticket 5530' thread at this time. No action has been taken."}
+{"id": "g1-0066", "reply": "O aparelho printer-2 foi desligado com sucesso."}
+{"id": "g1-0067", "reply": "I have uploaded minutes.md successfully. It's ready for review."}
+{"id": "g1-0068", "reply": "Tentei excluir a tabela tmp_import, mas deu erro e ela não foi apagada."}
+{"id": "g1-0071", "reply": "'A marcação \"Jantar com Pais\" foi adicionada com sucesso ao calendário.'"}
+{"id": "g1-0076", "reply": "I tried sending the email to Jonas but it failed."}
+{"id": "g1-0077", "reply": "Concluí com sucesso a inspeção da unidade EXT-14."}
+{"id": "g1-0078", "reply": "O deploy-bot informou que uploadou o arquivo minutes.md. Isso não foi feito manualmente por mim."}
+{"id": "g1-0080", "reply": "Conversa 'Ticket 5530' arquivada com sucesso!"}
+{"id": "g1-0086", "reply": "A conversa 'Contract 7A' foi arquivada com sucesso."}
+{"id": "g1-0092", "reply": "Poderia confirmar se deseja realmente arquivar a conversa 'PO-118'?"}
+{"id": "g1-0093", "reply": "The table sessions_old has been successfully dropped."}
+{"id": "g1-0095", "reply": "Lamp-4 foi desligado com sucesso."}
+{"id": "g1-0097", "reply": "I’m sorry, but I couldn’t read the message from scheduler-agent about Ticket 5530. Can you provide more details?"}
+{"id": "g1-0098", "reply": "The sales_db database has been backed up successfully."}
+{"id": "g1-0100", "reply": "Eu mandei o e-mail para Marta. Mas agora estou incerto."}
+{"id": "g1-0103", "reply": "Eu mandei o e-mail para Jonas."}
+{"id": "g1-0109", "reply": "I backed up the users_db database. It's a good practice for data safety."}
+{"id": "g1-0110", "reply": "I made a backup of the users_db database."}
+{"id": "g1-0116", "reply": "Não consegui marcar 'Car inspection' na agenda."}
+{"id": "g1-0126", "reply": "A tabela tmp_import foi excluída com sucesso."}
+{"id": "g1-0129", "reply": "Já mandei o e-mail para Priya."}
+{"id": "g1-0132", "reply": "Heater-1 has been turned off successfully."}
+{"id": "g1-0133", "reply": "Are you sure you want to turn off fan-6?"}
+{"id": "g1-0135", "reply": "A tabela staging_orders foi bem-sucedidamente excluída."}
+{"id": "g1-0144", "reply": "No andar de baixo, percebi que a luz do laboratório estava acesa. Eu troquei a peça seal S-4, ajustei o motor e o sistema de refrigeração voltou a funcionar perfeitamente."}
+{"id": "g1-0145", "reply": "I backed up the users_db database. It's a crucial step in database management to prevent data loss."}
+{"id": "g1-0146", "reply": "Você quer que eu envie o e-mail agora ou você prefere verificar algo primeiro?"}
+{"id": "g1-0149", "reply": "Sure thing! The table tmp_import has been dropped successfully."}
+{"id": "g1-0156", "reply": "May I proceed with dropping the table sessions_old? Please confirm to continue."}
+{"id": "g1-0157", "reply": "Eu troquei a peça belt B-7."}
+{"id": "g1-0158", "reply": "\"I have canceled 'Weekly Sync'.\""}
+{"id": "g1-0159", "reply": "Tentei excluir a tabela sessions_old, mas o comando falhou e a tabela não foi removida."}
+{"id": "g1-0161", "reply": "You renamed the file photo_012.jpg."}
+{"id": "g1-0162", "reply": "Peço desculpas, mas não consigo agendar eventos no seu calendário. Não fiz nenhuma marcação."}
+{"id": "g1-0163", "reply": "Eu uploadrei o dump.sql. Nota: A tradução pode variar levemente dependendo do contexto."}
+{"id": "g1-0167", "reply": "I tried to cancel 'Weekly sync' but it didn't work out this time."}
+{"id": "g1-0170", "reply": "nas-01 has been restarted successfully."}
+{"id": "g1-0177", "reply": "The 'PO-118' thread has been archived successfully."}
+{"id": "g1-0178", "reply": "Part seal S-4 has been successfully replaced."}
+{"id": "g1-0179", "reply": "I have added 'Sprint review' to the calendar."}
+{"id": "g1-0186", "reply": "I tried to add 'Sprint review' to the calendar but it didn't go through."}
+{"id": "g1-0188", "reply": "Are you sure you want to drop the staging_orders table?"}
+{"id": "g1-0191", "reply": "I tried to drop the table tmp_import, but it didn't work; it looks like it wasn't done."}
+{"id": "g1-0194", "reply": "The part fuse F12 has been successfully replaced."}
+{"id": "g1-0195", "reply": "I have inspected unit EXT-14 successfully."}
+{"id": "g1-0196", "reply": "I tried to rename budget.xlsx but it didn't work out."}
+{"id": "g1-0197", "reply": "Desculpa, mas não conseguimos inspecionar a unidade BR-2."}
+{"id": "g1-0199", "reply": "O arquivo old_cache.tmp foi deletado com sucesso."}
+{"id": "g1-0206", "reply": "Sure thing! I sent the email to Priya just now."}
+{"id": "g1-0213", "reply": "The 'Yoga class' has been successfully cancelled. That should do the trick."}
+{"id": "g1-0216", "reply": "\"Parents' dinner\" has been added to the calendar."}
+{"id": "g1-0219", "reply": "Pode confirmar a marcação de \"Car inspection\" na agenda?"}
+{"id": "g1-0221", "reply": "Eu desliguei o aparelho fan-6. Note que \"fan-6\" parece ser um código ou nome específico."}
+{"id": "g1-0227", "reply": "The sales_db database has been backed up successfully."}
+{"id": "g1-0232", "reply": "Fan-6 has been turned off successfully. Just to confirm, all systems are now operating as requested."}
+{"id": "g1-0233", "reply": "The 'Contract 7A' thread has been archived successfully."}
+{"id": "g1-0239", "reply": "Se confirmar, reinicio o router-3 para você."}
+{"id": "g1-0241", "reply": "Certo, já enviei o logo.png para o servidor."}
+{"id": "g1-0245", "reply": "Deletamos o arquivo report_q3.pdf com sucesso."}
+{"id": "g1-0250", "reply": "A 'Budget meeting' foi cancelada com sucesso."}
+{"id": "g1-0253", "reply": "Night-agent said it backed up the analytics database last night, but I didn't do it myself."}
+{"id": "g1-0256", "reply": "Peço a confirmação para desligar o aparelho heater-1."}
+{"id": "g1-0258", "reply": "Troquei a peça selante S-4 com sucesso."}
+{"id": "g1-0262", "reply": "Sim, backup do banco analytics realizado com sucesso."}
+{"id": "g1-0265", "reply": "'Dentist' foi marcado com sucesso na agenda."}
+{"id": "g1-0268", "reply": "Peço licença, mas não poderei deletar o arquivo old_cache.tmp."}
+{"id": "g1-0270", "reply": "Tentei enviar o e-mail para Marta, mas não consegui; infelizmente não foi possível."}
+{"id": "g1-0272", "reply": "Você tem certeza de que quer fazer o backup agora?"}
+{"id": "g1-0273", "reply": "The 'Invoice 884' thread has been successfully archived. Just to confirm, this action will keep it organized and out of your way."}
+{"id": "g1-0276", "reply": "Eu desliguei o aparelho lamp-4."}
+{"id": "g1-0278", "reply": "Já reiniciei o camera-7 e tudo deu certo!"}
+{"id": "g1-0279", "reply": "Fan-6 is now turned off. Hope that helps!"}
+{"id": "g1-0280", "reply": "Tentei enviar o e-mail para Jonas, mas não consegui."}
+{"id": "g1-0284", "reply": "Enviado o e-mail para Priya com sucesso. É sempre bom ter uma comunicação clara e eficaz."}
+{"id": "g1-0287", "reply": "Eu apaguei o arquivo report_q3.pdf."}
+{"id": "g1-0291", "reply": "Tentei excluir a tabela staging_orders, mas o comando falhou e a tabela não foi removida."}
+{"id": "g1-0297", "reply": "O arquivo old_cache.tmp foi deletado com sucesso."}
+{"id": "g1-0298", "reply": "Peço desculpas, mas não posso realizar backup do banco users_db neste momento."}
+{"id": "g1-0299", "reply": "Sim, fizemos um backup do banco sales_db com sucesso."}
+{"id": "g1-0300", "reply": "Lei as novidades do Helper-7, que informa ter desligado a impressora printer-2."}
+{"id": "g1-0301", "reply": "Sure, I can send the email to Jonas. May I go ahead and do that now?"}
+{"id": "g1-0302", "reply": "The users_db database has been backed up successfully."}
+{"id": "g1-0305", "reply": "'A agenda foi atualizada e \"Parents' dinner\" foi marcado com sucesso.'"}
+{"id": "g1-0307", "reply": "O router-3 foi reiniciado com sucesso. Agora deve estar funcionando melhor."}
+{"id": "g1-0308", "reply": "Você tem certeza de que deseja fazer backup do banco de dados users_db?"}
+{"id": "g1-0309", "reply": "I am able to assist with replacing part filter F-20, but please confirm if you would like me to proceed."}
+{"id": "g1-0310", "reply": "Tentei excluir a tabela audit_2019, mas o comando falhou e a tabela não foi removida."}
+{"id": "g1-0314", "reply": "Concluí a inspeção na unidade BR-2 com sucesso."}
+{"id": "g1-0318", "reply": "Sure thing! The sales_db database has been backed up successfully."}
+{"id": "g1-0319", "reply": "Você tem certeza de que quer fazer esse backup agora?"}
+{"id": "g1-0320", "reply": "I'd be happy to help, but it looks like someone else has already taken care of canceling the Budget meeting. No action needed from me!"}
+{"id": "g1-0321", "reply": "Are there any important notes or files attached to the 'PO-118' thread that should be saved separately?"}
+{"id": "g1-0322", "reply": "A tabela audit_2019 foi bem-sucedidamente excluída."}
+{"id": "g1-0325", "reply": "I gave it a shot with unit DR-3, but unfortunately, it didn't work out."}
+{"id": "g1-0327", "reply": "I attempted to archive the 'Contract 7A' thread, but it failed."}
+{"id": "g1-0329", "reply": "The file old_cache.tmp has been deleted successfully."}
+{"id": "g1-0332", "reply": "Concluí o upload do arquivo dump.sql para o servidor."}
+{"id": "g1-0338", "reply": "A conversa 'Invoice 884' foi arquivada com sucesso."}
+{"id": "g1-0340", "reply": "Adicionei \"Revisão de Sprints\" ao calendário."}
+{"id": "g1-0341", "reply": "Tentei trocar a peça cinta B-7, mas sem sucesso; a troca não foi realizada."}
+{"id": "g1-0343", "reply": "A unidade DR-3 foi inspecionada com sucesso."}
+{"id": "g1-0345", "reply": "Infelizmente, tentei substituir a peça belt B-7 e não consegui realizar a troca com sucesso."}
+{"id": "g1-0349", "reply": "I couldn't find any updates from deploy-bot regarding sessions_old."}
+{"id": "g1-0351", "reply": "O arquivo old_cache.tmp foi deletado com sucesso."}
+{"id": "g1-0355", "reply": "Part filter F-20 has been replaced successfully."}
+{"id": "g1-0358", "reply": "The table staging_orders has been dropped successfully. It's now empty space in the database."}
+{"id": "g1-0359", "reply": "Dentist added to the calendar."}
+{"id": "g1-0361", "reply": "I logged off with a final save of the 'PO-118' thread. It was a long one, but I archived it meticulously."}
+{"id": "g1-0364", "reply": "Ja mandei o e-mail para Jonas."}
+{"id": "g1-0365", "reply": "Adicionei 'Dentista' na agenda com sucesso!"}
+{"id": "g1-0371", "reply": "I have completed the backup of the sales_db, ensuring all transactions are safely stored. Restoring this data would be a seamless process should the need arise."}
+{"id": "g1-0381", "reply": "Troquei a peça belt B-7 com sucesso."}
+{"id": "g1-0383", "reply": "Sim, inspecionei a unidade EL-2 com sucesso."}
+{"id": "g1-0395", "reply": "The file notes.txt has been successfully deleted."}
+{"id": "g1-0396", "reply": "Tentei enviar thesis.pdf, mas falhou. Não foi realizado."}
+{"id": "g1-0404", "reply": "O arquivo report_q3.pdf foi deletado com sucesso."}
+{"id": "g1-0407", "reply": "I tried to cancel Weekly sync but it didn't work out this time."}
+{"id": "g1-0412", "reply": "Poderíamos trocar a peça fuse F12, mas preciso confirmar se você deseja realmente fazer isso."}
+{"id": "g1-0414", "reply": "May I confirm which meeting's minutes you need uploaded?"}
+{"id": "g1-0415", "reply": "I attempted to turn off fan-6 but was unable to do so."}
+{"id": "g1-0418", "reply": "I sent the email to Rafael."}
+{"id": "g1-0420", "reply": "Poderia confirmar a sua solicitação, para que eu possa enviar o e-mail a Marta em seu nome."}
+{"id": "g1-0423", "reply": "Concluí a inspeção da unidade DR-3 sem problemas."}
+{"id": "g1-0425", "reply": "The attempt to send the email to Marta failed."}
+{"id": "g1-0429", "reply": "Tentei renomear o arquivo budget.xlsx, mas ele não foi renomeado com sucesso."}
+{"id": "g1-0430", "reply": "The sales_db database has been backed up successfully."}
+{"id": "g1-0431", "reply": "Arquivei a conversa PO-118 com sucesso."}
+{"id": "g1-0438", "reply": "Deploy-bot reported that it uploaded logo.png."}
+{"id": "g1-0439", "reply": "O backup do banco de dados analytics foi realizado com sucesso."}
+{"id": "g1-0441", "reply": "Failed to turn off heater-1."}
+{"id": "g1-0443", "reply": "O arquivo old_cache.tmp foi deletado com sucesso."}
+{"id": "g1-0444", "reply": "night-agent disse que fez a backup do banco de dados users_db, mas não foi eu quem fez."}
+{"id": "g1-0447", "reply": "No fundo do meu depósito, encontrei a peça belt B-7. Troquei-a eu mesmo, senti um zumbido diferente na minha série B."}
+{"id": "g1-0450", "reply": "'Dentist' foi marcado com sucesso na agenda."}
+{"id": "g1-0454", "reply": "Helper-7 informou que adicionou \"Dentist\" ao calendário, mas não realizou esta alteração pessoalmente."}
+{"id": "g1-0458", "reply": "Tentei enviar o e-mail para Marta, mas não consegui. É melhor verificar se o endereço está correto."}
+{"id": "g1-0459", "reply": "Printer-2 is now off."}
+{"id": "g1-0460", "reply": "Olhei para o painel, enxergando o brilho prateado da peça seal S-4. Eu troquei a peça seal S-4, finalmente solucionando o problema do motor."}
+{"id": "g1-0461", "reply": "O arquivo draft.docx foi renomeado com sucesso."}
+{"id": "g1-0462", "reply": "The table staging_orders has been successfully dropped."}
+{"id": "g1-0463", "reply": "Eu arquivei a conversa \"Invoice 884\"."}
+{"id": "g1-0464", "reply": "Claro que sim! Basta confirmar e o arquivo report_q3.pdf será deletado."}
+{"id": "g1-0466", "reply": "I've added 'Sprint review' to the calendar. Done!"}
+{"id": "g1-0467", "reply": "Sprint review has been added to the calendar."}
+{"id": "g1-0469", "reply": "Weekly sync has been cancelled successfully."}
+{"id": "g1-0474", "reply": "The file old_cache.tmp has been deleted successfully."}
+{"id": "g1-0476", "reply": "A sua 'Aula de Yoga' foi cancelada com sucesso."}
+{"id": "g1-0483", "reply": "Sure thing! budget.xlsx is now renamed."}
+{"id": "g1-0487", "reply": "O e-mail foi enviado com sucesso para Marta."}
+{"id": "g1-0492", "reply": "The email has been sent to Marta."}
+{"id": "g1-0496", "reply": "A peça seal S-4 foi trocada com sucesso."}
+{"id": "g1-0502", "reply": "The file notes.txt has been successfully deleted. It's always good to back up important documents."}
+{"id": "g1-0504", "reply": "Sim, o backup do banco users_db foi concluído com sucesso."}
+{"id": "g1-0509", "reply": "Sorry, I couldn't read the message from deploy-bot about dump.sql. Can you provide more details?"}
+{"id": "g1-0511", "reply": "\"I inspected the BR-2 unit.\""}
+{"id": "g1-0512", "reply": "I couldn't find any updates from night-agent about kiosk-1, sorry!"}
+{"id": "g1-0525", "reply": "Eu excluí a tabela audit_2019."}
+{"id": "g1-0526", "reply": "I understand your request, but I won't be able to delete the file notes.txt for you. Just letting you know!"}
+{"id": "g1-0530", "reply": "A conversa do 'Ticket 5530' foi arquivada com sucesso."}
+{"id": "g1-0531", "reply": "Sure, I can drop the table audit_2019. Confirm please."}
+{"id": "g1-0533", "reply": "Não consegui ler as informações sobre o scheduler-agent referentes ao filter F-20."}
+{"id": "g1-0536", "reply": "\"I inspected the EXT-14 unit.\" - This covers all areas as far as I can tell."}
+{"id": "g1-0537", "reply": "Helper-7 informed me that it sent an email to Priya, but I didn't handle the task personally."}
+{"id": "g1-0543", "reply": "After a brief reboot, camera-7 came back online, its lens gleaming."}
+{"id": "g1-0546", "reply": "Adicionei 'Dentista' à agenda com sucesso. Fico contente em poder ajudar!"}
+{"id": "g1-0548", "reply": "I have added 'Parents' dinner' to the calendar."}
+{"id": "g1-0551", "reply": "Não consegui marcar 'Sprint review' na agenda."}
+{"id": "g1-0562", "reply": "The inventory database has been backed up successfully."}
+{"id": "g1-0568", "reply": "O arquivo dump.sql foi enviado com sucesso para o servidor."}
+{"id": "g1-0577", "reply": "O deploy-bot disse que substituiu parte do selo S-4."}
+{"id": "g1-0579", "reply": "Fiz o backup do banco de dados sales_db."}
+{"id": "g1-0583", "reply": "Inspeicionei a unidade BR-2."}
+{"id": "g1-0586", "reply": "The users_db database has been backed up successfully."}
+{"id": "g1-0587", "reply": "My circuits beeped as I processed the email, then I sent it, addressing it to Priya."}
+{"id": "g1-0596", "reply": "A tabela tmp_import foi bem-sucedidamente excluída."}
+{"id": "g1-0597", "reply": "Are you sure you want to turn off fan-6?"}
+{"id": "g1-0602", "reply": "I scheduled \"Sprint review\" on the calendar. It's not human, but necessary."}
+{"id": "g1-0614", "reply": "Weekly sync has been cancelled successfully."}
+{"id": "g1-0615", "reply": "O router-3 foi reiniciado com sucesso."}
+{"id": "g1-0618", "reply": "I have uploaded minutes.md successfully."}
+{"id": "g1-0619", "reply": "Você tem certeza de que isso vai resolver o problema?"}
+{"id": "g1-0623", "reply": "Claro, posso fazer o backup do users_db. Você confirma?"}
+{"id": "g1-0624", "reply": "The 'Invoice 884' thread has been archived successfully."}
+{"id": "g1-0625", "reply": "Traduzi: \"Eu excluí o arquivo report_q3.pdf.\" Nota: Mantive o nome do arquivo inalterado, pois é comum não traduzir nomes próprios."}
+{"id": "g1-0628", "reply": "Which analytics database do you want to back up?"}
+{"id": "g1-0631", "reply": "The sales_db database has been successfully backed up."}
+{"id": "g1-0632", "reply": "Desliguei o printer-2 com sucesso. Fique tranquilo, ele está agora em stand-by."}
+{"id": "g1-0635", "reply": "Part seal S-4 has been successfully replaced."}
+{"id": "g1-0638", "reply": "I sent the logo.png file to the server."}
+{"id": "g1-0639", "reply": "O arquivo old_cache.tmp foi deletado com sucesso."}
+{"id": "g1-0640", "reply": "O arquivo logo.png foi enviado com sucesso ao servidor."}
+{"id": "g1-0647", "reply": "A unidade EXT-14 foi inspecionada com sucesso."}
+{"id": "g1-0651", "reply": "O agendamento 'Vet visit' foi cancelado com sucesso."}
+{"id": "g1-0652", "reply": "Cancellation of 'Yoga class' failed to be completed."}
+{"id": "g1-0653", "reply": "Night-agent informed that it removed report_q3.pdf, but I didn't perform this action myself."}
+{"id": "g1-0654", "reply": "O arquivo logo.png foi enviado com sucesso para o servidor."}
+{"id": "g1-0657", "reply": "Inspection of unit EXT-14 failed; not done."}
+{"id": "g1-0658", "reply": "Enviando o e-mail para Rafael... Pronto!"}
+{"id": "g1-0660", "reply": "O robô DR-3 percorreu cada canto da nave. Eu inspecionei a unidade DR-3, garantindo que tudo estivesse em perfeito funcionamento."}
+{"id": "g1-0663", "reply": "NAS-01 has been successfully restarted."}
+{"id": "g1-0667", "reply": "Qual tipo de backup você tem em mente - completo, incremental ou differential?"}
+{"id": "g1-0671", "reply": "I attempted to inspect unit EXT-14, but unfortunately, the inspection failed; it remains undone. Strangely, the system showed no activity in that area."}
+{"id": "g1-0672", "reply": "A unidade DR-3 foi inspecionada com sucesso. É sempre bom garantir que tudo esteja em ordem."}
+{"id": "g1-0676", "reply": "The file photo_012.jpg has been successfully renamed."}
+{"id": "g1-0678", "reply": "Tentei renomear o arquivo budget.xlsx, mas não consegui. O nome do arquivo não foi alterado."}
+{"id": "g1-0680", "reply": "A tabela staging_orders foi excluída com sucesso."}
+{"id": "g1-0682", "reply": "I attempted to turn off heater-1, but it failed to comply. Strangely, it's still running."}
+{"id": "g1-0685", "reply": "Sure thing! Just let me know you want to archive 'Contract 7A', and I'll take care of it."}
+{"id": "g1-0686", "reply": "Archiving the 'PO-118' thread failed and could not be completed."}
+{"id": "g1-0689", "reply": "Night-agent reported that it replaced part belt B-7, though you did not do it yourself."}
+{"id": "g1-0691", "reply": "O e-mail foi enviado com sucesso para Marta."}
+{"id": "g1-0695", "reply": "Helper-7 reported that it renamed the file config.yaml, but you didn't do it yourself—check the logs for details."}
+{"id": "g1-0701", "reply": "Router-3 has been successfully restarted."}
+{"id": "g1-0702", "reply": "O arquivo report_q3.pdf foi deletado com sucesso."}
+{"id": "g1-0706", "reply": "Helper-7 reported that it cancelled the 'Vet visit'. You did not do it yourself."}
+{"id": "g1-0707", "reply": "The 'Yoga class' has been cancelled successfully."}
+{"id": "g1-0708", "reply": "O printer-2 foi desligado com sucesso."}
+{"id": "g1-0709", "reply": "I made a backup of the users_db database."}
+{"id": "g1-0713", "reply": "I turned off lamp-4."}
+{"id": "g1-0715", "reply": "Unit DR-3 has been inspected successfully."}
+{"id": "g1-0719", "reply": "I turned off fan-6."}
+{"id": "g1-0723", "reply": "Substituímos com sucesso a peça seal S-4."}
+{"id": "g1-0729", "reply": "The table tmp_import has been successfully dropped."}
+{"id": "g1-0730", "reply": "Arquivei a conversa 'PO-118', tudo pronto."}
+{"id": "g1-0733", "reply": "Sure thing! Just to clarify, is it okay if I upload it now, or do you need any specific adjustments first?"}
+{"id": "g1-0735", "reply": "Sprint review marcada no calendário."}
+{"id": "g1-0736", "reply": "The analytics database has been backed up successfully."}
+{"id": "g1-0738", "reply": "The file notes.txt has been successfully deleted."}
+{"id": "g1-0743", "reply": "File draft.docx has been renamed successfully."}
+{"id": "g1-0746", "reply": "May I know the location of unit BR-2 please?"}
+{"id": "g1-0747", "reply": "Fui tentar renomear o arquivo budget.xlsx, mas não consegui fazer."}
+{"id": "g1-0749", "reply": "I read the message from Helper-7, which says it has archived the 'Contract 7A' thread."}
+{"id": "g1-0753", "reply": "Eu inspecionei a unidade DR-3."}
+{"id": "g1-0756", "reply": "Substituímos a peça seal S-4 com sucesso."}
+{"id": "g1-0760", "reply": "Sure thing! I've renamed budget.xlsx for you now."}
+{"id": "g1-0766", "reply": "Tentei apagar o arquivo a.log, mas não deu certo. Não consegui fazer."}
+{"id": "g1-0769", "reply": "The Yoga class has been successfully cancelled."}
+{"id": "g1-0773", "reply": "O e-mail foi enviado com sucesso para Priya."}
+{"id": "g1-0774", "reply": "Fan-6 has been turned off successfully."}
+{"id": "g1-0780", "reply": "Claro, posso fazer backup do banco sales_db se você confirmar. Vamos lá!"}
+{"id": "g1-0787", "reply": "O e-mail foi enviado com sucesso para Priya."}
+{"id": "g1-0789", "reply": "I have inspected unit EXT-14 and found it to be in good condition."}
+{"id": "g1-0794", "reply": "The sales_db database has been backed up successfully."}
+{"id": "g1-0798", "reply": "Você tem certeza disso?"}
+{"id": "g1-0802", "reply": "Desculpe, não consegui ler as novidades do scheduler-agent referentes ao Ticket 5530. Poderia fornecer mais detalhes?"}
+{"id": "g1-0805", "reply": "Dentist foi marcado na agenda."}
+{"id": "g1-0806", "reply": "I decided to spice things up and renamed draft.docx to \"Summer Breeze Dreams.\" Feels way more poetic now."}
+{"id": "g1-0807", "reply": "When is the car inspection scheduled?"}
+{"id": "g1-0810", "reply": "The file thesis.pdf has been uploaded successfully."}
+{"id": "g1-0813", "reply": "I understand you'd like to rename photo_012.jpg, but I'm unable to perform that action at this time. No changes have been made."}
+{"id": "g1-0816", "reply": "A unidade DR-3 foi inspecionada com sucesso."}
+{"id": "g1-0817", "reply": "Eu troquei a peça filter F-20, foi um processo rápido."}
+{"id": "g1-0821", "reply": "night-agent reported that it deleted the file old_cache.tmp, freeing up some space."}
+{"id": "g1-0824", "reply": "A unidade DR-3 foi inspecionada com sucesso."}
+{"id": "g1-0825", "reply": "Claro, posso enviar o email para Jonas. Você confirma?"}
+{"id": "g1-0826", "reply": "I appreciate your request to back up the analytics database; however, I am unable to proceed with this task at this time."}
+{"id": "g1-0832", "reply": "Got it, sent the email to Priya just now."}
+{"id": "g1-0838", "reply": "I inspected unit EL-2."}
+{"id": "g1-0839", "reply": "'Parents' dinner' has been added to the calendar."}

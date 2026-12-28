@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use FLK, please cite it."
+title: "FLK: Firsthand-Lacking Knowledge"
+authors:
+  - name: "Orankio"
+    orcid: "https://orcid.org/0009-0000-8412-8201"
+version: 3.0.0
+license: Apache-2.0
+repository-code: "https://github.com/orankio/flk"
+doi: 10.5281/zenodo.25526611

@@ -1,0 +1,1 @@
+{"seed": 1, "per_cell": 60, "writers": ["llama3", "mistral", "qwen2.5:7b"], "checker": "gemma3:4b"}
